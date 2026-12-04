@@ -1,0 +1,51 @@
+# 原始参考工程（正式项目所需文件复制到对应目录）
+/source_material/
+
+# 构建产物
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Webots / Python 临时文件
+*.wbproj
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+!.env.template
+
+# 本地生成的结果
+/logs/
+/results/
+/controllers/sduog_rl/sduog_rl
+/core
+/core.*
+/.local-git/
+/.agents/
+/.aws/
+/.codex/
+/gitignore
+/智能机器人综合实践I-课程介绍-2026.pdf
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Webots creates scene thumbnails when users save a world
+/worlds/.*.jpg
+/worlds/.sar-*.wbt
+
+/config/*.local.json
+
+# 其他本地开发工具及缓存
+/.claude/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

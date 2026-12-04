@@ -1,0 +1,34 @@
+{
+  "case": "policy",
+  "passed": true,
+  "errors": [],
+  "drive_s": 5.96,
+  "distance_x_m": 0.7421306867474611,
+  "mean_forward_m_s": 0.124518571601923,
+  "drift_y_m": -0.02860120879646794,
+  "yaw_delta_rad": 0.05346619944272851,
+  "max_tilt_rad": 0.11282819548164186,
+  "height_min_m": 0.1695667766492608,
+  "height_max_m": 0.2031976946192172,
+  "height_mean_m": 0.1874643046082,
+  "independent_foot_contact_transitions": {
+    "FL": 21,
+    "FR": 22,
+    "RL": 22,
+    "RR": 21
+  },
+  "independent_diagonal_samples": {
+    "6": 66,
+    "9": 74
+  },
+  "force_diagonal_samples": {
+    "6": 55,
+    "9": 66
+  },
+  "min_knee_height_m": 0.041786164767678796,
+  "abnormal_samples": 0,
+  "max_torque_nm": 16.1194,
+  "after_handoff_distance_m": 0.7382574486222105,
+  "last_state": "completed",
+  "reason": "none"
+}

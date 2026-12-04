@@ -1,0 +1,75 @@
+{
+  "measurement_completed": true,
+  "robots": {
+    "sduog-a": {
+      "robot": "sduog-a",
+      "traversed": true,
+      "target_reached_s": 20.5,
+      "settled": true,
+      "unsafe": false,
+      "furthest_x_m": 0.9694079478182928,
+      "mean_forward_m_s": 0.11814258798758771,
+      "peak_speed_m_s": 0.31708997913781045,
+      "max_tilt_rad": 0.17310684791128947,
+      "max_drift_m": 0.13269649826608276,
+      "base_contact_samples": 0,
+      "side_contact_samples": 0,
+      "ceiling_contact_samples": 0,
+      "contact_samples": 561,
+      "max_contact_points": 5,
+      "longest_no_progress_s": 1.7999999999999998,
+      "finish": [
+        0.9590887846416222,
+        -1.0673035017339172,
+        0.34681471012284876,
+        -0.0015831948378966232
+      ],
+      "physical_traversed": true,
+      "learned_step_completed": true,
+      "policy_start_s": 6.102,
+      "policy_handoff_s": 16.702,
+      "rear_top_contact_s": 13.1,
+      "rear_clear_of_rubble_s": null,
+      "nonfoot_contact_samples": 0,
+      "policy_last_reason": "active_step_passed"
+    },
+    "rosbot-c": {
+      "robot": "rosbot-c",
+      "traversed": false,
+      "target_reached_s": null,
+      "settled": false,
+      "unsafe": true,
+      "furthest_x_m": -0.19993071353320044,
+      "mean_forward_m_s": 0.019644094377993672,
+      "peak_speed_m_s": 0.17999100779766192,
+      "max_tilt_rad": 0.000318764035656777,
+      "max_drift_m": 7.845013527685296e-09,
+      "base_contact_samples": 499,
+      "side_contact_samples": 0,
+      "ceiling_contact_samples": 0,
+      "contact_samples": 561,
+      "max_contact_points": 12,
+      "longest_no_progress_s": 49.80000000000033,
+      "finish": [
+        -0.19993071353325495,
+        1.1999999931839191,
+        -2.9354404099943276e-05,
+        1.2495569339898932e-09
+      ]
+    }
+  },
+  "kind": "step",
+  "value": 0.035,
+  "goal": 0.95,
+  "speed": 0.18,
+  "seconds": 58.0,
+  "entry_ramp": 0.0,
+  "case": "skill-step-35",
+  "seed": 42,
+  "lanes": {
+    "sduog-a": -1.2,
+    "rosbot-c": 1.2
+  },
+  "enhanced": false,
+  "step_policy": "active-step-m3r2.onnx"
+}

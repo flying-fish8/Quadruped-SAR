@@ -1,0 +1,7 @@
+{
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "provider": "auto",
+  "timeout": 28,
+  "api_key_env": "QUADRUPED_AI_API_KEY"
+}

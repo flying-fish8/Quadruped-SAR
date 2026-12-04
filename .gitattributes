@@ -1,0 +1,5 @@
+# Preserve upstream vendor files exactly, including their original whitespace.
+vendor/** -whitespace
+
+# Python CSV writers preserve standard CRLF record separators.
+*.csv whitespace=cr-at-eol

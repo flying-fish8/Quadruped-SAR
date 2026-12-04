@@ -1,0 +1,14 @@
+{
+  "profile": "passage",
+  "seed": 44,
+  "timesteps": 65536,
+  "envs": 4,
+  "rollout_steps": 256,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "epochs": 5,
+  "horizon": 300,
+  "speed_min": 0.10,
+  "speed_max": 0.20,
+  "randomize": true
+}

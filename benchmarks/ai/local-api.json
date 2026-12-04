@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "failure": null,
+  "launcher_returncode": 0,
+  "independent_observer": {},
+  "checks": [
+    "terrain_status",
+    "terrain_command_refused",
+    "terrain_handoff"
+  ]
+}

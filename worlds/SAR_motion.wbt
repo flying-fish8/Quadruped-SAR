@@ -1,0 +1,35 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "../protos/Sduog.proto"
+
+WorldInfo {
+  basicTimeStep 2
+  coordinateSystem "ENU"
+  randomSeed 42
+  title "Quadruped-SAR / Flat motion test"
+}
+Viewpoint {
+  orientation -0.246446199 0.129638215 0.960446877 2.205955969
+  position 3.8 -4.8 3.3
+  fieldOfView 0.95
+}
+Background { skyColor [ 0.15 0.18 0.23 ] }
+DirectionalLight { direction -0.5 0.4 -1 intensity 0.8 ambientIntensity 0.55 }
+Solid {
+  translation 0 0 -0.05
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.65 0.71 0.75 roughness 1 }
+      geometry DEF GROUND Box { size 8 6 0.1 }
+    }
+  ]
+  boundingObject USE GROUND
+}
+DEF SDUOG Sduog {
+  translation 0 0 0.39
+}
+Robot {
+  name "M0 observer"
+  supervisor TRUE
+  controller "m0_supervisor"
+}

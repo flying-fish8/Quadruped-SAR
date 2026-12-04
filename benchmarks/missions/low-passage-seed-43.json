@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "errors": [],
+  "world": ".sar-m23-08e93bccd6.wbt",
+  "simulation_time_s": 45.2,
+  "localization": "onboard GPS/IMU; not SLAM",
+  "perception": "RGB red marker segmentation; known 0.4 m diameter; no Recognition API",
+  "truth": [
+    {
+      "name": "far room marker",
+      "position": [
+        2.69,
+        0.73
+      ]
+    }
+  ],
+  "confirmations": {
+    "1": {
+      "time": 31.1,
+      "truth": 0,
+      "estimate": [
+        2.68086,
+        0.723857
+      ],
+      "error_m": 0.011012540533410026,
+      "physical_range_m": 1.1082081541065472,
+      "confirmation_drift_m": 0.004710728230832162
+    }
+  },
+  "metrics": {
+    "victims_total": 1,
+    "confirmed_valid": 1,
+    "confirmed_reported": 1,
+    "coverage": 0.9461152882205514,
+    "reachable_cells": 798,
+    "exploration_goals": 0,
+    "path_length_m": 3.8428562700483044,
+    "high_contacts": 0,
+    "max_tilt_rad": 0.10836811980283077
+  },
+  "low_passage": {
+    "lowered_at_s": 3.4,
+    "under_at_s": 10.3,
+    "stood_at_s": 19.6,
+    "max_trunk_top_near_roof_m": 0.24631141185960598,
+    "min_height_m": 0.169004647332391,
+    "ceiling_contact_samples": 0,
+    "trunk_overlap_samples": 0,
+    "errors": []
+  }
+}

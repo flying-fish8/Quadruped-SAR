@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quadruped-SAR · 搜救控制台</title>
+  <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+<header class="top-bar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">＋</span><strong>Quadruped-SAR</strong><span class="brand-section">搜救控制台</span></div>
+  <nav aria-label="控制台区块"><a href="#map-panel">地图</a><a href="#vision-panel" id="vision-link" hidden>相机与目标</a><a href="#ai-panel" id="ai-link" hidden>AI 指挥</a></nav>
+  <div class="connection"><span id="led"></span><span id="connection">等待控制器</span></div>
+</header>
+
+<div class="mission-head">
+  <div><h1 id="mission-title">实时导航</h1><span id="mission-context">Webots 仿真 · 机载 GPS / IMU</span></div>
+  <div class="mission-time"><span>仿真时间</span><strong id="time">—</strong></div>
+</div>
+<section id="acceptance-context" class="card acceptance" aria-label="本轮验收" hidden>
+  <p><strong>验证目的</strong> <span id="acceptance-purpose"></span></p>
+  <p><strong>通过标准</strong> <span id="acceptance-criteria"></span></p>
+  <p id="acceptance-complete" role="status" hidden></p>
+</section>
+
+<main id="dashboard">
+  <div class="map-column">
+    <section id="map-panel" class="card map-card">
+      <div class="card-head map-head">
+        <div><h2>在线搜救地图</h2><p id="map-source">等待雷达地图</p></div>
+        <div class="map-tools">
+          <button id="focus" type="button">局部</button><button id="full" type="button">全图</button><button id="follow" type="button" aria-pressed="false">跟随</button><button id="freeze" type="button" aria-pressed="false">冻结显示</button>
+        </div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="map" width="1200" height="620" aria-label="占据栅格、机器人轨迹和 Victim 观测"></canvas>
+        <div class="hint">滚轮缩放 · 拖动平移</div>
+      </div>
+      <div class="legend" aria-label="地图图例">
+        <span><i class="unknown"></i>未观测</span><span><i class="free"></i>空闲</span><span><i class="occupied"></i>障碍</span><span><i class="covered"></i>搜索覆盖</span><span><i class="terrain"></i>低矮地形</span><span class="local-layer"><i class="path"></i>当前路径</span><span><i class="pending"></i>疑似线索</span><span><i class="confirmed"></i>已确认</span>
+      </div>
+      <details class="map-layers">
+        <summary>显示图层</summary>
+        <div class="layers">
+          <label class="local-layer"><input type="checkbox" data-layer="scan" checked> 雷达返回</label>
+          <label class="local-layer"><input type="checkbox" data-layer="rays" checked> 雷达射线</label>
+          <label class="local-layer"><input type="checkbox" data-layer="inflation" checked> 尺寸膨胀</label>
+          <label class="local-layer"><input type="checkbox" data-layer="expanded" checked> A* 搜索</label>
+          <label class="local-layer"><input type="checkbox" data-layer="path" checked> 规划路径</label>
+          <label><input type="checkbox" data-layer="trail" checked> 历史轨迹</label>
+          <label><input type="checkbox" data-layer="coverage" checked> 覆盖与前沿</label>
+        </div>
+      </details>
+    </section>
+    <section id="vision-panel" class="card" hidden>
+      <div class="card-head"><div><h2 id="vision-title">相机与 Victim</h2><p id="vision-source">机载 RGB · 红色圆柱</p></div></div>
+      <div class="vision-grid" id="vision-grid">
+        <canvas id="camera" width="320" height="240" aria-label="机器人机载 RGB 相机"></canvas>
+        <div id="victims">等待机载观测</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="side-column" aria-label="现场任务和指挥">
+    <section id="team-panel" class="card" hidden>
+      <div class="card-head">
+        <h2>机器人队伍</h2>
+        <label id="robot-picker" hidden><span class="sr-only">地图视角</span><select id="robot-select"></select></label>
+      </div>
+      <div id="fleet-cards" class="fleet-cards" hidden></div>
+      <p id="coordination-note" class="note" hidden></p>
+      <details class="radio-details">
+        <summary>通信与任务分配</summary>
+        <div class="team-grid">
+          <div><strong id="team-self">—</strong><p id="team-counts">等待数据</p></div>
+          <div><strong id="team-peer">—</strong><p id="team-link">等待队友消息</p><ul id="team-clues"></ul></div>
+        </div>
+        <p id="team-assignment" class="note" hidden></p>
+        <p id="team-confirmations" class="note" hidden></p>
+      </details>
+    </section>
+
+    <section id="mission-panel" class="card">
+      <div class="card-head"><h2>任务进度</h2><span id="state" class="state-badge">初始化</span></div>
+      <div id="rescue-panel" class="progress-grid" hidden>
+        <div><span id="coverage-label">在线搜索覆盖</span><strong id="coverage">—</strong></div>
+        <div><span id="victim-count-label">已知目标</span><strong id="victim-count">—</strong></div>
+        <div id="local-confirmed-stat"><span>本机确认</span><strong id="local-confirmed">—</strong></div>
+        <div id="team-confirmed-stat" hidden><span id="team-confirmed-label">团队确认（本机已知）</span><strong id="team-confirmed">—</strong></div>
+        <div id="exploration-stat"><span>探索区域</span><strong id="exploration">—</strong></div>
+        <div><span>当前视角</span><strong id="rescue-state">—</strong></div>
+      </div>
+      <p id="search-decision" class="note decision" hidden></p>
+      <div id="skill-status" class="skill-status" hidden><span>运动技能</span><strong id="skill-detail"></strong></div>
+      <details class="readouts" id="readouts">
+        <summary>控制器读数</summary>
+        <dl><dt>位置 / 朝向</dt><dd id="pose">—</dd><dt>速度指令</dt><dd id="command">—</dd><dt>距导航目标</dt><dd id="distance">—</dd><dt>雷达帧 / 观测点</dt><dd id="scans">—</dd><dt>A* 规划 / 搜索节点</dt><dd id="plans">—</dd><dt>栅格已观测</dt><dd id="known">—</dd><dt>恢复重试</dt><dd id="retries">—</dd><dt>数据帧</dt><dd id="frame">—</dd></dl>
+        <p id="dashboard-access" class="note">此面板用于观察。</p>
+      </details>
+    </section>
+
+    <section id="ai-panel" class="card" hidden aria-labelledby="ai-title">
+      <div class="card-head">
+        <div><h2 id="ai-title">AI 指挥</h2><p id="ai-backend"></p></div>
+        <button type="button" id="ai-reset">重置聊天</button>
+      </div>
+      <div class="ai-content">
+        <div id="ai-chat" role="log" aria-live="polite"></div>
+        <div id="ai-examples" class="ai-examples">
+          <button type="button" data-prompt="汇报各机器人当前状态">查询状态</button>
+          <button type="button" data-prompt="当前有哪些已确认的 Victim？">查看目标</button>
+        </div>
+        <form id="ai-form">
+          <label class="sr-only" for="ai-message">任务或状态查询</label>
+          <div class="ai-input"><input id="ai-message" maxlength="1200" required placeholder="输入问题或高层任务"><button id="ai-send" type="submit" class="primary">发送</button></div>
+        </form>
+        <p id="ai-feedback" role="status"></p>
+        <h3>任务与回执</h3>
+        <div id="ai-tasks"></div>
+        <details class="label-options">
+          <summary>添加地图标注</summary>
+          <form id="ai-label-form">
+            <label class="sr-only" for="ai-label-name">区域名称</label>
+            <div class="ai-input"><input id="ai-label-name" maxlength="32" required placeholder="区域名称"><button type="button" id="ai-pick">选点</button><button type="submit" id="ai-save-label" disabled>保存</button></div>
+            <output id="ai-coordinate">请选择已观测空地。</output>
+          </form>
+          <div id="ai-regions"></div>
+        </details>
+      </div>
+    </section>
+  </aside>
+</main>
+<footer id="verdict">等待独立物理评分</footer>
+<script src="navigation.js"></script>
+</body>
+</html>

@@ -1,0 +1,535 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "../vendor/webots/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/lights/protos/CeilingSpotLight.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/lights/protos/CeilingLight.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/Roughcast.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/apartment_structure/protos/Window.proto"
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/MattePaint.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/apartment_structure/protos/Door.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/living_room_furniture/protos/Sofa.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/cabinet/protos/Cabinet.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/cabinet/protos/CabinetHandle.proto"
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/GlossyPaint.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/solids/protos/SolidBox.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/kitchen/components/protos/Sink.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/VarnishedPine.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/computers/protos/Monitor.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/computers/protos/Keyboard.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/chairs/protos/OfficeChair.proto"
+EXTERNPROTO "../protos/Victim.proto"
+
+EXTERNPROTO "../protos/Sduog.proto"
+
+EXTERNPROTO "../vendor/webots/projects/objects/stairs/protos/StraightStairs.proto"
+WorldInfo {
+  basicTimeStep 2
+  coordinateSystem "ENU"
+  randomSeed 42
+  title "Quadruped-SAR / Dual SDUog / M2"
+}
+Viewpoint {
+  orientation -0.415508763 0.205333055 0.886109928 2.316115052
+  position 7.4 -8.4 14.3
+  fieldOfView 1.16
+}
+
+Background { skyColor [ 0.12 0.15 0.19 ] }
+DirectionalLight { direction -0.3 -0.5 -1 intensity 0.8 ambientIntensity 0.4 }
+Floor {
+  translation 0.243 0.93 0
+  rotation 0 0 1 1.5708
+  size 7.7 12.86
+  appearance PBRAppearance { baseColor 0.76 0.80 0.83 roughness 1 metalness 0 }
+}
+
+
+# Relocated furnishing/debris from the M1 commissioning corridor.
+
+# Relocated furnishing/debris from the M1 commissioning corridor.
+
+
+Wall {
+  translation -2.65 0 0
+  size 0.05 5 1.8
+  appearance DEF SMALL_WALLS Roughcast {
+    colorOverride 0.890196 0.803922 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.65 -0.77 0
+  name "wall(1)"
+  size 0.05 3.55 1.8
+  appearance USE SMALL_WALLS
+}
+Wall {
+  translation 0 -2.52 0
+  rotation 0 0 1 1.5708
+  name "wall(2)"
+  size 0.05 5.35 1.8
+  appearance USE SMALL_WALLS
+}
+Wall {
+  translation -1.775 2.524 0
+  rotation 0 0 1 1.5708
+  name "wall(3)"
+  size 0.05 1.8 1.8
+  appearance USE SMALL_WALLS
+}
+Wall {
+  translation -0.9 3.05 0
+  rotation 0 0 1 -3.14159
+  name "wall(4)"
+  size 0.05 1 1.8
+  appearance USE SMALL_WALLS
+}
+Wall {
+  translation 0.65 3.05 0
+  rotation 0 0 1 -3.14159
+  name "wall(5)"
+  size 0.05 1 1.8
+  appearance USE SMALL_WALLS
+}
+Wall {
+  translation 2.001 2.524 0
+  rotation 0 0 1 1.5708
+  name "wall(6)"
+  size 0.05 2.75 1.8
+  appearance USE SMALL_WALLS
+}
+Wall {
+  translation 3.026 0.979 0
+  rotation 0 0 1 1.5708
+  name "wall(7)"
+  size 0.05 0.7 1.8
+  appearance USE SMALL_WALLS
+}
+Wall {
+  translation -6.17 0.92 0
+  name "wall(A)"
+  size 0.06 7.7 2.5
+  appearance DEF SIDE_WALLS Roughcast {
+    textureTransform TextureTransform {
+      scale 3 3
+    }
+  }
+}
+Wall {
+  translation -5.94 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "wall(B)1"
+  size 0.06 0.4 2.5
+  appearance DEF INTER_WALLS Roughcast {
+    textureTransform TextureTransform {
+      scale 0.3 2.2
+    }
+  }
+}
+Window {
+  translation -5.19 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "window(B)2"
+  size 0.06 1.1 2.5
+  bottomWallHeight 1
+  frameSize 0.02 0.05 0.02
+  windowSillSize 0.3 0.05
+  frameAppearance DEF WINDOWS_WOOD MattePaint {
+    baseColor 0.133333 0.0666667 0
+  }
+}
+Window {
+  translation -3.84 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "window(B)3"
+  size 0.06 1.6 2.5
+  bottomWallHeight 1
+  frameSize 0.02 0.05 0.02
+  windowSillSize 0.3 0.05
+  frameAppearance USE WINDOWS_WOOD
+}
+Wall {
+  translation -2.84 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "wall(B)4"
+  size 0.06 0.4 2.5
+  appearance USE INTER_WALLS
+}
+Window {
+  translation -2.09 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "window(B)5"
+  size 0.06 1.1 2.5
+  bottomWallHeight 1
+  frameSize 0.02 0.05 0.02
+  windowSillSize 0.3 0.05
+  frameAppearance USE WINDOWS_WOOD
+}
+Window {
+  translation -0.74 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "window(B)6"
+  size 0.06 1.6 2.5
+  bottomWallHeight 1
+  frameSize 0.02 0.05 0.02
+  windowSillSize 0.3 0.05
+  frameAppearance USE WINDOWS_WOOD
+}
+Wall {
+  translation 0.26 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "wall(B)7"
+  size 0.06 0.4 2.5
+  appearance USE INTER_WALLS
+}
+Window {
+  translation 1 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "window(B)8"
+  size 0.06 1.1 2.5
+  bottomWallHeight 1
+  frameSize 0.02 0.05 0.02
+  windowSillSize 0.3 0.05
+  frameAppearance USE WINDOWS_WOOD
+}
+Window {
+  translation 2.35 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "window(B)9"
+  size 0.06 1.6 2.5
+  bottomWallHeight 1
+  frameSize 0.02 0.05 0.02
+  windowSillSize 0.3 0.05
+  frameAppearance USE WINDOWS_WOOD
+}
+Wall {
+  translation 3.35 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "wall(B)10"
+  size 0.06 0.4 2.5
+  appearance USE INTER_WALLS
+}
+Window {
+  translation 4.1 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "window(B)11"
+  size 0.06 1.1 2.5
+  bottomWallHeight 1
+  frameSize 0.02 0.05 0.02
+  windowSillSize 0.3 0.05
+  frameAppearance USE WINDOWS_WOOD
+}
+Window {
+  translation 5.45 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "window(B)12"
+  size 0.06 1.6 2.5
+  bottomWallHeight 1
+  frameSize 0.02 0.05 0.02
+  windowSillSize 0.3 0.05
+  frameAppearance USE WINDOWS_WOOD
+}
+Wall {
+  translation 6.45 -2.9 0
+  rotation 0 0 1 -1.5708003061004252
+  name "wall(B)13"
+  size 0.06 0.4 2.5
+  appearance USE INTER_WALLS
+}
+Wall {
+  translation 6.68 0.92 0
+  name "wall(C)"
+  size 0.06 7.7 2.5
+  appearance USE SIDE_WALLS
+}
+Wall {
+  translation 3.6 4.8 0
+  rotation 0 0 1 -1.5708003061004252
+  name "wall(D)1"
+  size 0.06 6.2 2.5
+}
+Door {
+  translation 0 4.8 0
+  rotation 0 0 -1 1.5708
+  size 0.06 1 2.5
+  frameSize 0.01 0.05 0.05
+  frameAppearance MattePaint {
+    baseColor 0.133333 0.0666667 0
+  }
+}
+Wall {
+  translation -3.35 4.8 0
+  rotation 0 0 1 -1.5708003061004252
+  name "wall(D)2"
+  size 0.06 5.7 2.5
+}
+
+
+
+
+
+# Relocated furnishing/debris from the M1 commissioning corridor.
+
+
+
+
+
+
+
+
+
+
+
+Table {
+  translation -3.316 -1.318 0.000
+  rotation 0.000 0.000 1.000 -0.055
+  name "table(2)"
+  size 1 1.6 0.74
+  feetSize 0.05 0.05
+  legAppearance MattePaint {
+    baseColor 0.2 0.2 0.2
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Debris (scattered, no overlap)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SolidBox {
+name "debris(8)"
+translation -3.480 -1.258 0.132
+rotation 0.258 -0.681 -0.686 0.358
+size 0.635 0.153 0.163
+appearance Roughcast {}
+}
+
+
+
+
+
+# Relocated furnishing/debris from the M1 commissioning corridor.
+
+SolidBox {
+name "debris(12)"
+translation -2.968 0.203 0.077
+rotation 0.491 -0.595 0.636 2.896
+size 0.478 0.485 0.054
+appearance Roughcast {}
+}
+
+
+
+# Relocated furnishing/debris from the M1 commissioning corridor.
+
+
+
+SolidBox {
+name "debris(16)"
+translation -4.149 -1.110 0.105
+rotation -0.768 -0.334 0.546 2.723
+size 0.492 0.633 0.110
+appearance Roughcast {}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Victims (scattered, no overlap)
+
+Victim {
+  name "victim(1)"
+  translation -0.292 -1.494 0.850
+}
+
+Victim {
+  name "victim(2)"
+  translation 0.875 1.769 0.850
+}
+
+Victim {
+  name "victim(3)"
+  translation 4.627 1.663 0.850
+}
+
+# M2 radio commissioning on the Small rescue course.
+DEF SDUOG_A Sduog {
+  name "sduog-a"
+  translation -0.15 0.85 0.39
+  rotation 0 0 1 -1.63
+  window "navigation"
+  sensors [
+    Emitter { name "team tx" channel 21 }
+    Receiver { name "team rx" channel 22 }
+    Camera {
+      translation 0.24 0 0.20
+      name "search camera"
+      width 320
+      height 240
+      fieldOfView 1.3
+      near 0.05
+    }
+    Display { name "navigation display" width 720 height 470 }
+
+    Lidar {
+      translation 0 0 0.16
+      name "navigation lidar"
+      horizontalResolution 180
+      fieldOfView 6.283185307
+      numberOfLayers 3
+      verticalFieldOfView 0.6
+      minRange 0.1
+      maxRange 6
+      noise 0.0003
+    }
+  ]
+}
+DEF SDUOG_B Sduog {
+  name "sduog-b"
+  translation 5.65 0.15 0.39
+  rotation 0 0 1 2.16
+  window "navigation"
+  sensors [
+    Emitter { name "team tx" channel 22 }
+    Receiver { name "team rx" channel 21 }
+    Camera {
+      translation 0.24 0 0.20
+      name "search camera"
+      width 320
+      height 240
+      fieldOfView 1.3
+      near 0.05
+    }
+    Display { name "navigation display" width 720 height 470 }
+
+    Lidar {
+      translation 0 0 0.16
+      name "navigation lidar"
+      horizontalResolution 180
+      fieldOfView 6.283185307
+      numberOfLayers 3
+      verticalFieldOfView 0.6
+      minRange 0.1
+      maxRange 6
+      noise 0.0003
+    }
+  ]
+}
+Robot {
+  name "M2 observer"
+  supervisor TRUE
+  controller "team_supervisor"
+}
+
+DEF BAFFLE_1 SolidBox {
+ translation 2.6 3.15 0.325
+ name "baffle_1"
+ size 0.2 1.15 0.65
+ appearance PBRAppearance { baseColor 0.75 0.35 0.12 roughness 1 metalness 0 }
+}
+
+DEF BAFFLE_2 SolidBox {
+ translation 4.05 4.25 0.325
+ name "baffle_2"
+ size 0.2 1.05 0.65
+ appearance PBRAppearance { baseColor 0.75 0.35 0.12 roughness 1 metalness 0 }
+}
+
+# Course Map4 uses 0.2 m treads and 0.06 m risers. Commission gradually:
+# reuse the standard stairs at 0.30 m treads / 0.015 m risers, rails removed.
+DEF LOW_STAIRS StraightStairs {
+ translation 4.8 3.65 0.001
+ name "M1 low steps"
+ stepSize 0.30 1.7 0.012
+ stepRise 0.015
+ nSteps 2
+ stringerWidth 0.005
+ leftRail []
+ rightRail []
+}
+# Descending 2.9-degree ramp, top joins the 3 cm second tread at x=5.25.
+Solid {
+ translation 5.55 3.65 0.010
+ rotation 0 1 0 0.0499584
+ name "M1 gentle descent"
+ children [ Shape {
+  appearance PBRAppearance { baseColor 0.45 0.5 0.4 roughness 1 metalness 0 }
+  geometry DEF RAMP_GEOMETRY Box { size 0.601 1.7 0.010 }
+ } ]
+ boundingObject USE RAMP_GEOMETRY
+}

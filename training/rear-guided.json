@@ -1,0 +1,14 @@
+{
+  "profile": "rear-guided",
+  "curriculum": "mixed",
+  "seed": 97,
+  "timesteps": 49152,
+  "envs": 4,
+  "rollout_steps": 256,
+  "learning_rate": 0.00023,
+  "batch_size": 128,
+  "epochs": 6,
+  "horizon": 360,
+  "log_std_init": -2.5,
+  "randomize": true
+}

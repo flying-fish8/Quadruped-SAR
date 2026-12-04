@@ -1,0 +1,1822 @@
+{
+  "repository": "https://github.com/cyberbotics/webots",
+  "ref": "R2025a",
+  "commit": "c6793d8f7230a311c4bc2a3101d9f1a8bc0aa01b",
+  "files": [
+    {
+      "path": "projects/appearances/protos/BlanketFabric.proto",
+      "sha": "79b8db9f4de3e852831930813c58786adc3f0006",
+      "size": 1263
+    },
+    {
+      "path": "projects/appearances/protos/BrushedAluminium.proto",
+      "sha": "96e90942af8f62a00ae3cbb364bcebcf9570d70d",
+      "size": 1173
+    },
+    {
+      "path": "projects/appearances/protos/Cardboard.proto",
+      "sha": "527e18c5deabac71a3fe6fa7121baf302b8858aa",
+      "size": 1625
+    },
+    {
+      "path": "projects/appearances/protos/CarpetFibers.proto",
+      "sha": "c923655deddec007ac2b7ed9246b78a4664b8df6",
+      "size": 1687
+    },
+    {
+      "path": "projects/appearances/protos/CementTiles.proto",
+      "sha": "a4431a826174f38e5bbd42ef24a4d2152c324f24",
+      "size": 1242
+    },
+    {
+      "path": "projects/appearances/protos/DamascusSteel.proto",
+      "sha": "a7e71d40bbe593de84157a142ff350e01a0e6cf9",
+      "size": 1208
+    },
+    {
+      "path": "projects/appearances/protos/GlossyPaint.proto",
+      "sha": "cf8d5b2a653f110314666eaad90fdc56a9b8a367",
+      "size": 1320
+    },
+    {
+      "path": "projects/appearances/protos/HammeredCopper.proto",
+      "sha": "928294d6d0405f510762c045198ace3f9bcd1d93",
+      "size": 1224
+    },
+    {
+      "path": "projects/appearances/protos/Leather.proto",
+      "sha": "579d2a8f01c5cbe993051ff5f813697bba575657",
+      "size": 1850
+    },
+    {
+      "path": "projects/appearances/protos/LedStrip.proto",
+      "sha": "6d6788c53fb99d8d3206defcb67f05b7e8e82f56",
+      "size": 1441
+    },
+    {
+      "path": "projects/appearances/protos/Marble.proto",
+      "sha": "31a930eaaff9b70a86bccd671e8540b2a5d2d7d3",
+      "size": 1227
+    },
+    {
+      "path": "projects/appearances/protos/MarbleTiles.proto",
+      "sha": "8d3d45a458473ae8661063d8a76cdf1477b56dac",
+      "size": 1343
+    },
+    {
+      "path": "projects/appearances/protos/MattePaint.proto",
+      "sha": "c8ba018c9b20f9de38fc8b84289f57231f7c6b04",
+      "size": 1178
+    },
+    {
+      "path": "projects/appearances/protos/MetalPipePaint.proto",
+      "sha": "414eaa3256aae063437f257d4ce7dfc57ca518cb",
+      "size": 1234
+    },
+    {
+      "path": "projects/appearances/protos/OldSteel.proto",
+      "sha": "0078b7362c818aa26c54630c8a2e90784f8b646f",
+      "size": 1223
+    },
+    {
+      "path": "projects/appearances/protos/PaintedWood.proto",
+      "sha": "0bcf172c674785f1dd9e82475bb0a67a5a6f3999",
+      "size": 1200
+    },
+    {
+      "path": "projects/appearances/protos/Parquetry.proto",
+      "sha": "8f2ccbf67c1e6a03abd197e401386c12280f0504",
+      "size": 1916
+    },
+    {
+      "path": "projects/appearances/protos/Pavement.proto",
+      "sha": "d5bd1fb6252aaa1f0fd3ef0bfbfd1906cfb1a249",
+      "size": 1901
+    },
+    {
+      "path": "projects/appearances/protos/PorcelainChevronTiles.proto",
+      "sha": "13d5812015ff78827ccefa7beda74218e1190f80",
+      "size": 1337
+    },
+    {
+      "path": "projects/appearances/protos/RoughPine.proto",
+      "sha": "611138448f4d45e7c930e04698d7df5bf442b214",
+      "size": 1376
+    },
+    {
+      "path": "projects/appearances/protos/Roughcast.proto",
+      "sha": "f589538339489bc5c1232c082eaf8de2a341b0f2",
+      "size": 927
+    },
+    {
+      "path": "projects/appearances/protos/RustyMetal.proto",
+      "sha": "3616b2e6e7e6714e21ae3fbe8b416dc9ffc3e6a5",
+      "size": 1859
+    },
+    {
+      "path": "projects/appearances/protos/ShinyLeather.proto",
+      "sha": "004f3efaf4534dbc4f9b778f323f7a9fb9fc6606",
+      "size": 1490
+    },
+    {
+      "path": "projects/appearances/protos/ThreadMetalPlate.proto",
+      "sha": "7653d7f1055042b1b7e8fa2d3498302579806582",
+      "size": 1861
+    },
+    {
+      "path": "projects/appearances/protos/VarnishedPine.proto",
+      "sha": "84458a622fa896f4cd1211532ce1a8178237ec60",
+      "size": 1517
+    },
+    {
+      "path": "projects/appearances/protos/textures/blanket_fabric/blanket_fabric_base_color.jpg",
+      "sha": "a7960351b52ad47266f9d2973e218340109918f7",
+      "size": 541045
+    },
+    {
+      "path": "projects/appearances/protos/textures/blanket_fabric/blanket_fabric_normal.jpg",
+      "sha": "bda05e51a522bf313d3e8a3a978b78a49a525f01",
+      "size": 538317
+    },
+    {
+      "path": "projects/appearances/protos/textures/blanket_fabric/blanket_fabric_occlusion.jpg",
+      "sha": "f3225b05680ecd57cc334d053e1a0e47904c0538",
+      "size": 462652
+    },
+    {
+      "path": "projects/appearances/protos/textures/blanket_fabric/blanket_fabric_roughness.jpg",
+      "sha": "d3cefb0a0c0a78364f7b6ed9728ac35eaef10d28",
+      "size": 450885
+    },
+    {
+      "path": "projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg",
+      "sha": "9c7aabe5e0145342c0bc226cacc688596c99ea3b",
+      "size": 70835
+    },
+    {
+      "path": "projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg",
+      "sha": "59089111bccb89678cb81dd8a4d37d2db9979d6d",
+      "size": 246675
+    },
+    {
+      "path": "projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg",
+      "sha": "d6d5ba1f84bb6e79d3157269268368651294b915",
+      "size": 156559
+    },
+    {
+      "path": "projects/appearances/protos/textures/cement_tiles/cement_tiles_base_color.jpg",
+      "sha": "baf4b434f52913d4445f4dceec589ada797ae0f3",
+      "size": 275266
+    },
+    {
+      "path": "projects/appearances/protos/textures/cement_tiles/cement_tiles_normal.jpg",
+      "sha": "319d3838d9cde9426ec245c5cdefd25799058244",
+      "size": 56263
+    },
+    {
+      "path": "projects/appearances/protos/textures/cement_tiles/cement_tiles_occlusion.jpg",
+      "sha": "f19d9a8508e92ab6254662539e9d04b3cb39f960",
+      "size": 52892
+    },
+    {
+      "path": "projects/appearances/protos/textures/cement_tiles/cement_tiles_roughness.jpg",
+      "sha": "93846ac2ccc60b98c8100489282d5ca4c46b93f5",
+      "size": 374299
+    },
+    {
+      "path": "projects/appearances/protos/textures/damascus_steel/damascus_steel_base_color.jpg",
+      "sha": "4e312085f12a3a708326d458da4f3e25dd723a6f",
+      "size": 611135
+    },
+    {
+      "path": "projects/appearances/protos/textures/damascus_steel/damascus_steel_normal.jpg",
+      "sha": "02435eb5cc54580d1d4d5c09f21d16976a60694d",
+      "size": 30291
+    },
+    {
+      "path": "projects/appearances/protos/textures/damascus_steel/damascus_steel_roughness.jpg",
+      "sha": "3bf6759835b4d705873498ee356adc7fe56af886",
+      "size": 190482
+    },
+    {
+      "path": "projects/appearances/protos/textures/glossy_car_paint/glossy_car_paint_normal.jpg",
+      "sha": "242a8ce1df57b5047a97007fea2829104d29168d",
+      "size": 82612
+    },
+    {
+      "path": "projects/appearances/protos/textures/glossy_car_paint/glossy_car_paint_roughness.jpg",
+      "sha": "c8715fa79ddec1f3522f81204683022677f1f02f",
+      "size": 1253127
+    },
+    {
+      "path": "projects/appearances/protos/textures/hammered_copper/hammered_copper_base_color.jpg",
+      "sha": "438512e852fda6f4d002b64e3b6c21a2bab88670",
+      "size": 158506
+    },
+    {
+      "path": "projects/appearances/protos/textures/hammered_copper/hammered_copper_normal.jpg",
+      "sha": "6cbab84b9c79377629dfcaab644d5cebb8acc868",
+      "size": 141844
+    },
+    {
+      "path": "projects/appearances/protos/textures/hammered_copper/hammered_copper_roughness.jpg",
+      "sha": "097695ad7121e7dc4469a2f8fa7c0fcaa79664a6",
+      "size": 157599
+    },
+    {
+      "path": "projects/appearances/protos/textures/leather/dollaro_dark_leather_base_color.jpg",
+      "sha": "1419d73144c87fc06ae8d023838dd5c951f08fdd",
+      "size": 195961
+    },
+    {
+      "path": "projects/appearances/protos/textures/leather/dollaro_leather_normal.jpg",
+      "sha": "1c26a2ee8a61019e9e523966216875f4ae53400e",
+      "size": 407616
+    },
+    {
+      "path": "projects/appearances/protos/textures/leather/dollaro_leather_occlusion.jpg",
+      "sha": "56da14223d09adba322670a811fcd0588d51da1b",
+      "size": 230198
+    },
+    {
+      "path": "projects/appearances/protos/textures/leather/dollaro_leather_roughness.jpg",
+      "sha": "f6837e558f8f6a6e15d6f6be3624e5e2a1e4dbda",
+      "size": 403856
+    },
+    {
+      "path": "projects/appearances/protos/textures/leather/dollaro_light_leather_base_color.jpg",
+      "sha": "33806d9f00618bd847f1a0f23566135c668c1201",
+      "size": 239340
+    },
+    {
+      "path": "projects/appearances/protos/textures/leather/grain_leather_normal.jpg",
+      "sha": "52daa494c9a7cbebc68ff1c73b22c0d428904774",
+      "size": 37807
+    },
+    {
+      "path": "projects/appearances/protos/textures/leather/grain_leather_roughness.jpg",
+      "sha": "9ff8ae515f05877df9bfe782909b793642e095a5",
+      "size": 12689
+    },
+    {
+      "path": "projects/appearances/protos/textures/led_strip/led_strip_base_color.jpg",
+      "sha": "24772034c679b9c945ff559ea9c8ce16fb4457ae",
+      "size": 23004
+    },
+    {
+      "path": "projects/appearances/protos/textures/led_strip/led_strip_emissive_color.jpg",
+      "sha": "defd9c41655aa00afbd8603dc7f9d093763d79b7",
+      "size": 12935
+    },
+    {
+      "path": "projects/appearances/protos/textures/led_strip/led_strip_metalness.jpg",
+      "sha": "e09c59c9c4339f8a7f295806f5725cdc1ecb7965",
+      "size": 15546
+    },
+    {
+      "path": "projects/appearances/protos/textures/led_strip/led_strip_normal.jpg",
+      "sha": "f1d94a9bc0bec7a9c56a44f02cedc1181356be3d",
+      "size": 15690
+    },
+    {
+      "path": "projects/appearances/protos/textures/led_strip/led_strip_roughness.jpg",
+      "sha": "458243ed81ba5d72b7edd223c2a4a6b0ddfe4c31",
+      "size": 16940
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble/marble_base_color.jpg",
+      "sha": "4816fe3348698a87c7cb7d55ef0aec8eebc90b9c",
+      "size": 368794
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble/marble_normal.jpg",
+      "sha": "f645ee29a4503897b4c3ef23c3aad04fbac03a6c",
+      "size": 140807
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble/marble_occlusion.jpg",
+      "sha": "5d2b92025a0aaa62111faf0a5af90ca8374709e1",
+      "size": 44807
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble/marble_roughness.jpg",
+      "sha": "031532a1f5ffa4769e877393e72926390520cc6d",
+      "size": 87011
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble_tiles/marble_tiles_base_color.jpg",
+      "sha": "347af8c903856688533eb9667e60eaa05cc6a7cc",
+      "size": 272160
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble_tiles/marble_tiles_metalness.jpg",
+      "sha": "21cbd5a71322c10baee79b7a2ea510d827f44961",
+      "size": 113197
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble_tiles/marble_tiles_normal.jpg",
+      "sha": "8c392947c3858989078b109c0d47f37be3fc3fea",
+      "size": 60143
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble_tiles/marble_tiles_occlusion.jpg",
+      "sha": "366c4e16f5937dfb19eb15c938a6374844d76357",
+      "size": 27454
+    },
+    {
+      "path": "projects/appearances/protos/textures/marble_tiles/marble_tiles_roughness.jpg",
+      "sha": "f085d54f9fe135de41b401ec0017a8138658d73a",
+      "size": 151491
+    },
+    {
+      "path": "projects/appearances/protos/textures/matte_car_paint/matte_car_paint_base_color.jpg",
+      "sha": "938e4dfb17d1fcc66d54c525959cf86314659cfe",
+      "size": 917859
+    },
+    {
+      "path": "projects/appearances/protos/textures/matte_car_paint/matte_car_paint_roughness.jpg",
+      "sha": "6d0e3663415f902bce852403d43ea21c8c539029",
+      "size": 405812
+    },
+    {
+      "path": "projects/appearances/protos/textures/metal_pipe_paint/metal_pipe_paint_base_color.jpg",
+      "sha": "360db43a0918957d277f277513fdcde627717741",
+      "size": 116305
+    },
+    {
+      "path": "projects/appearances/protos/textures/metal_pipe_paint/metal_pipe_paint_metalness.jpg",
+      "sha": "88ab8f04b3209039b93e29a5030d511a53165c8e",
+      "size": 338452
+    },
+    {
+      "path": "projects/appearances/protos/textures/metal_pipe_paint/metal_pipe_paint_normal.jpg",
+      "sha": "76f5ea7da3745d9c6f75fc4d470691076b6d1670",
+      "size": 730952
+    },
+    {
+      "path": "projects/appearances/protos/textures/metal_pipe_paint/metal_pipe_paint_roughness.jpg",
+      "sha": "12ab611230849fa338b05598f6b44e114db723ae",
+      "size": 63654
+    },
+    {
+      "path": "projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg",
+      "sha": "b3b5e9355731ccec104aff34d6ee4a9e654647b7",
+      "size": 1651978,
+      "neutral_rgb": [
+        120,
+        125,
+        128
+      ]
+    },
+    {
+      "path": "projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg",
+      "sha": "7f4e5b9348e42652a2864eabbcf51fa097e3c324",
+      "size": 1843958
+    },
+    {
+      "path": "projects/appearances/protos/textures/old_steel/old_steel_normal.jpg",
+      "sha": "0fb445e76ffa8f528d23c99c3c5bcaae3822fe47",
+      "size": 231404
+    },
+    {
+      "path": "projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg",
+      "sha": "43c5e44bd10155725f4c71d4ec3cb556f526402c",
+      "size": 1736013
+    },
+    {
+      "path": "projects/appearances/protos/textures/painted_wood/painted_wood_normal.jpg",
+      "sha": "dfb3ca9ec78e27b50b27b63cbf14fc6116931740",
+      "size": 1131422
+    },
+    {
+      "path": "projects/appearances/protos/textures/painted_wood/painted_wood_occlusion.jpg",
+      "sha": "db1bfd6a13f1c0f9a11fb91d08ab6b3c3e1a6f93",
+      "size": 937580
+    },
+    {
+      "path": "projects/appearances/protos/textures/painted_wood/painted_wood_roughness.jpg",
+      "sha": "80f6798b405e5c7f3e234a4e5bde6ca38ee4c80a",
+      "size": 301740
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/chequered_parquetry_base_color.jpg",
+      "sha": "e14a50cafa209e5e9c38397be490fd4dc548f19c",
+      "size": 2128463
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/chequered_parquetry_normal.jpg",
+      "sha": "77a054c938850b2a65712a3383dd644bf37b029a",
+      "size": 1771537
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/chequered_parquetry_occlusion.jpg",
+      "sha": "c08e9439895c169b1a9e79c1b366b210fd529e8a",
+      "size": 1117326
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/chequered_parquetry_roughness.jpg",
+      "sha": "da6a2b8a6751895509fea385393387a84e47f208",
+      "size": 501000
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/dark_strip_parquetry_base_color.jpg",
+      "sha": "40958e1614ca10044cbd59caad22067b8cf99709",
+      "size": 831747
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/dark_strip_parquetry_normal.jpg",
+      "sha": "45b4b536b05bbda531efa32152fabab4a6ff5760",
+      "size": 1723388
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/dark_strip_parquetry_occlusion.jpg",
+      "sha": "b63f9294fe84c81b0c4748460a3cbe37c45b3c6f",
+      "size": 476640
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/light_strip_parquetry_base_color.jpg",
+      "sha": "5ae8bcf81712befa1e7160f36bac89f26ba35304",
+      "size": 457663
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/light_strip_parquetry_normal.jpg",
+      "sha": "155b204a1e5316a83f5b8e86807336b30300db1b",
+      "size": 54279
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/light_strip_parquetry_roughness.jpg",
+      "sha": "1b55f23c4c2051b2b2713f45776b5f1638b80096",
+      "size": 287114
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/mosaic_parquetry_base_color.jpg",
+      "sha": "441714f9a2e0344e3d1551ead32fca63534be38b",
+      "size": 313706
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/mosaic_parquetry_normal.jpg",
+      "sha": "3f58be836b915d16cd4ff34a808918466356778c",
+      "size": 112786
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/mosaic_parquetry_occlusion.jpg",
+      "sha": "109a21e0e2ba03da8b9d79632037ef9c0b1882ed",
+      "size": 177565
+    },
+    {
+      "path": "projects/appearances/protos/textures/parquetry/mosaic_parquetry_roughness.jpg",
+      "sha": "c57b86eab513cde48deb0654a594b86309e83d0b",
+      "size": 226727
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/black_stone_pavement_base_color.jpg",
+      "sha": "43e6e2cd1b90b8028292f99cee0af704fd9cb00b",
+      "size": 342514
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/black_stone_pavement_normal.jpg",
+      "sha": "eb726931e5b984e9cc726a33691e743583abc96d",
+      "size": 598732
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/black_stone_pavement_occlusion.jpg",
+      "sha": "420efe83769ef3a0fcbdb5a6dd9c2d9d8c00e4b7",
+      "size": 451390
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/black_stone_pavement_roughness.jpg",
+      "sha": "d569d0ece01faa6af75c711475df13bbbeec82ea",
+      "size": 610415
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/braun_square_stone_pavement_base_color.jpg",
+      "sha": "073f408c3502c15452253ecb24c0b19ac7f5e908",
+      "size": 163763
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/braun_square_stone_pavement_normal.jpg",
+      "sha": "c4b9e1f96c6519eaf5b8f714860c018b49b5341a",
+      "size": 341132
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/braun_square_stone_pavement_occlusion.jpg",
+      "sha": "42fc6dcd7f19afae80375377d5d80d3cfe0eeebf",
+      "size": 156977
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/braun_square_stone_pavement_roughness.jpg",
+      "sha": "d08a6390760ac0e8f6ff40ac1dd48fd2828563db",
+      "size": 225297
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/braun_stone_pavement_base_color.jpg",
+      "sha": "7f73e9b6d64e2f879f54a57a97edc9cb1584f2b1",
+      "size": 283462
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/braun_stone_pavement_normal.jpg",
+      "sha": "6371ff46c04c6ece383c2b10f0e637e8521cc086",
+      "size": 358944
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/braun_stone_pavement_occlusion.jpg",
+      "sha": "b7780155a320449e783164ce389e92b1794f7a55",
+      "size": 92950
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/braun_stone_pavement_roughness.jpg",
+      "sha": "bae1f4292ae97be6e5e197148cca913e7bbaea46",
+      "size": 187090
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/grid_pavement_base_color.jpg",
+      "sha": "b5cf166b74ffc885396f6bace955de98daffe290",
+      "size": 2183822
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/grid_pavement_normal.jpg",
+      "sha": "3b858344d8023475048d8d3f6aa92438d6258e8f",
+      "size": 3705390,
+      "neutral_rgb": [
+        128,
+        128,
+        255
+      ]
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/grid_pavement_occlusion.jpg",
+      "sha": "e63b6b6f9fedf787fb0c1e45306d22c982180691",
+      "size": 127184
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/slate_pavement_base_color.jpg",
+      "sha": "fec9a06beb5cb7d102bed40f8d4e046a9b417560",
+      "size": 209818
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/slate_pavement_normal.jpg",
+      "sha": "f86be0ee0fd9fc163e274aa3c3df2ea9b24fe934",
+      "size": 361470
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/slate_pavement_occlusion.jpg",
+      "sha": "aded5b91792d72980bff1acc7d520cf1e7e32db8",
+      "size": 215234
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/slate_pavement_roughness.jpg",
+      "sha": "66ccdd565027d85b0c5c76320c5ac5c5dc5d5b3d",
+      "size": 381510
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/tiles_pavement_base_color.jpg",
+      "sha": "608269a37963a0995368994476a322bff9d070a2",
+      "size": 274633
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/tiles_pavement_normal.jpg",
+      "sha": "1e0f65372ffeb399b8bd70db6878182f1c1e7694",
+      "size": 98678
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/tiles_pavement_occlusion.jpg",
+      "sha": "68630e4abe18f53e042700d58093523b5fa105ae",
+      "size": 127006
+    },
+    {
+      "path": "projects/appearances/protos/textures/pavement/tiles_pavement_roughness.jpg",
+      "sha": "edc6e3cc43d81be7d9254be6f1c83a677184e1d9",
+      "size": 229173
+    },
+    {
+      "path": "projects/appearances/protos/textures/porcelain_chevron/porcelain_chevron_tiles_base_color.jpg",
+      "sha": "63c81076ba79389bf406e0f4bfbd0e19797eb889",
+      "size": 394977
+    },
+    {
+      "path": "projects/appearances/protos/textures/porcelain_chevron/porcelain_chevron_tiles_normal.jpg",
+      "sha": "c713cc8a50c066f7dd2a725adfc601adb2989142",
+      "size": 96904
+    },
+    {
+      "path": "projects/appearances/protos/textures/porcelain_chevron/porcelain_chevron_tiles_occlusion.jpg",
+      "sha": "1065b77fed27783d34896c9a289b411f8c70a6ef",
+      "size": 217070
+    },
+    {
+      "path": "projects/appearances/protos/textures/porcelain_chevron/porcelain_chevron_tiles_roughness.jpg",
+      "sha": "b4fc581695caab370daed3e854ba03477af853f3",
+      "size": 347824
+    },
+    {
+      "path": "projects/appearances/protos/textures/rough_pine/rough_pine_base_color.jpg",
+      "sha": "8d273dce1107585302ef0b42fd4201ce5cf235a1",
+      "size": 228023
+    },
+    {
+      "path": "projects/appearances/protos/textures/rough_pine/rough_pine_normal.jpg",
+      "sha": "5a47993710a01425c2464ee6dde8fef52d3f19ba",
+      "size": 258657
+    },
+    {
+      "path": "projects/appearances/protos/textures/rough_pine/rough_pine_occlusion.jpg",
+      "sha": "6cc336d215f7b6ccf2c4f5decbfa34aa98e4ae16",
+      "size": 59377
+    },
+    {
+      "path": "projects/appearances/protos/textures/rough_pine/rough_pine_roughness.jpg",
+      "sha": "a0804bb3ad6827f301081964d709b92853ea8cd6",
+      "size": 501204
+    },
+    {
+      "path": "projects/appearances/protos/textures/roughcast/roughcast_normal.jpg",
+      "sha": "37a0fd827ece84cfe01e11e4401c470c1f825c30",
+      "size": 1845498
+    },
+    {
+      "path": "projects/appearances/protos/textures/rusty_metal/rusty_metal_occlusion.jpg",
+      "sha": "e696b0fedf25dd400250f77ac4ee86df6786ae10",
+      "size": 112079
+    },
+    {
+      "path": "projects/appearances/protos/textures/shiny_leather/shiny_leather_base_color.jpg",
+      "sha": "ca7ca01dfc590e24a196d25c51dc9fb038fb1e39",
+      "size": 231554
+    },
+    {
+      "path": "projects/appearances/protos/textures/shiny_leather/shiny_leather_normal.jpg",
+      "sha": "d6178c59eb1a916147a624cd8f930154dba4693b",
+      "size": 225363
+    },
+    {
+      "path": "projects/appearances/protos/textures/shiny_leather/shiny_leather_occlusion.jpg",
+      "sha": "1f6d2e72abd0c9a179109ba4f152ed8a51336197",
+      "size": 119675
+    },
+    {
+      "path": "projects/appearances/protos/textures/shiny_leather/shiny_leather_roughness.jpg",
+      "sha": "77b9789ad229c5d94e2f1f074b7b93cdf28a7335",
+      "size": 331385
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_base_color.jpg",
+      "sha": "31cf7306d543c4820b721d79f2df427196c3b41f",
+      "size": 243507
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_metalness.jpg",
+      "sha": "e397fe169c6930146c0e4f02f5000cdfb84984a7",
+      "size": 200424
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_normal.jpg",
+      "sha": "9cb3e76d9973b2bd6156c5fb0d31377fe9a01b40",
+      "size": 287554
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_occlusion.jpg",
+      "sha": "cf2c090affa4e5a709cee29779bcc8aa4661b7cf",
+      "size": 221456
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_roughness.jpg",
+      "sha": "c09f03174e1aa73d68b3f2712cab00e409d61834",
+      "size": 247540
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_base_color.jpg",
+      "sha": "deee300dc1349e5f62b9b1d9a680e405bf4db770",
+      "size": 406712
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_metalness.jpg",
+      "sha": "65b1e16e14bbdb0e0eb0ab590895b0e619a6f80d",
+      "size": 348704
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_normal.jpg",
+      "sha": "8adff7bd71f46985781b613f82b2f986b8e80eed",
+      "size": 431350
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_occlusion.jpg",
+      "sha": "b81ae156aaf4b56a6a0fb4341eaaab1ede494537",
+      "size": 278928
+    },
+    {
+      "path": "projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_roughness.jpg",
+      "sha": "7ecc31f7dcebfa7e32f8dcb326635d7192895794",
+      "size": 467808
+    },
+    {
+      "path": "projects/appearances/protos/textures/varnished_pine/varnished_pine_base_color.jpg",
+      "sha": "b6f37d34c8983a3ac0100322173728438b6bd750",
+      "size": 2174576
+    },
+    {
+      "path": "projects/appearances/protos/textures/varnished_pine/varnished_pine_normal.jpg",
+      "sha": "588bfc154eff65976226e187e359ef0656ca6701",
+      "size": 3248707
+    },
+    {
+      "path": "projects/appearances/protos/textures/varnished_pine/varnished_pine_occlusion.jpg",
+      "sha": "13bc193a449e41a2d87efd54dbf5362a29c56049",
+      "size": 2621676
+    },
+    {
+      "path": "projects/appearances/protos/textures/varnished_pine/varnished_pine_roughness.jpg",
+      "sha": "b4249987959dfee22a1d0736e88c56f7c926382d",
+      "size": 2312273
+    },
+    {
+      "path": "projects/bounding_objects/protos/PipeBoundingObject.proto",
+      "sha": "f7f9098f1380081d175330b2f716e98f311e1e55",
+      "size": 4672
+    },
+    {
+      "path": "projects/default/worlds/textures/checkered_parquetry.jpg",
+      "sha": "4a7d59cc8222db2a3ad6dc612a58d17a2482effe",
+      "size": 230044
+    },
+    {
+      "path": "projects/default/worlds/textures/tagged_wall.jpg",
+      "sha": "f49f8da714b4a15470a2b297b7a83b8e6d9aab1b",
+      "size": 22862
+    },
+    {
+      "path": "projects/joints/protos/HingeJointWithBacklash.proto",
+      "sha": "f0727bd7817924194f0d9b3a26810e1f801a039b",
+      "size": 3558
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/Door.proto",
+      "sha": "24f56906d48f46837536e1f019664a4a51446ae5",
+      "size": 8717
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/DoorLever.proto",
+      "sha": "f5a672130a4e8ae91fc553af4bbd277eb6ffc840",
+      "size": 6454
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/GenericDoorAppearance.proto",
+      "sha": "42b0c7dd45f642edcc67486b5b197a1da594769d",
+      "size": 637
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/Radiator.proto",
+      "sha": "686ec0c91e37f79220d74f2b05e760aceb7f9afa",
+      "size": 752528
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/Wall.proto",
+      "sha": "c790b2bcbc74ecb334b6813ee208b92ba6d66558",
+      "size": 1615
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/WallPlug.proto",
+      "sha": "9df97d8c880f49893983e8f5776280b308a495a2",
+      "size": 132922
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/Window.proto",
+      "sha": "1379938bc086dfe9cf084eca27edcbeda851be19",
+      "size": 7922
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/textures/door_base_color.jpg",
+      "sha": "c826b7d3e990208fdc1af23a7dc35a7e6717f986",
+      "size": 112383
+    },
+    {
+      "path": "projects/objects/apartment_structure/protos/textures/door_normal.jpg",
+      "sha": "0e4360d0fc06802911e20841aaf137c502b59391",
+      "size": 138168
+    },
+    {
+      "path": "projects/objects/bathroom/protos/BathroomSink.proto",
+      "sha": "f9a392d8b846a5416fde875e23f3f3c381ace6a1",
+      "size": 706287
+    },
+    {
+      "path": "projects/objects/bathroom/protos/Bathtube.proto",
+      "sha": "c996894323989a3d2412f22a01cb794fae7bb45e",
+      "size": 613552
+    },
+    {
+      "path": "projects/objects/bathroom/protos/Toilet.proto",
+      "sha": "9cd6367a5242388a0ff9dda0318752f011093bca",
+      "size": 914845
+    },
+    {
+      "path": "projects/objects/bathroom/protos/textures/toilet_scratches_roughness.jpg",
+      "sha": "6d024a2801ed9114834fb9893e0e40dc93c58819",
+      "size": 237339
+    },
+    {
+      "path": "projects/objects/bedroom/protos/Bed.proto",
+      "sha": "747ebfcf0d10319fb3f13779e456cf3f3711ee64",
+      "size": 3086
+    },
+    {
+      "path": "projects/objects/bedroom/protos/Bed/meshes/back_pillows.obj",
+      "sha": "df8c7e84b203b6dc32aeb06f100e021708a09eea",
+      "size": 150751
+    },
+    {
+      "path": "projects/objects/bedroom/protos/Bed/meshes/blanket.obj",
+      "sha": "c4a28e657fee9a3972b36cff94e23da5ffce35a7",
+      "size": 259246
+    },
+    {
+      "path": "projects/objects/bedroom/protos/Bed/meshes/frame.obj",
+      "sha": "b5678619fa5f4d7ef69580e931a728b4ba0e8fd4",
+      "size": 271167
+    },
+    {
+      "path": "projects/objects/bedroom/protos/Bed/meshes/front_pillows.obj",
+      "sha": "082a4e0b5a6010654c1f261cea9dd394ef0011ac",
+      "size": 164300
+    },
+    {
+      "path": "projects/objects/bedroom/protos/Bed/meshes/mattress.obj",
+      "sha": "b3c586ad70d0e8694a30e8a6a2bdc538908dcda0",
+      "size": 14069
+    },
+    {
+      "path": "projects/objects/bedroom/protos/Bed/meshes/screws.obj",
+      "sha": "fe1c7b27c96cc555591e748289368763f02eb76c",
+      "size": 109036
+    },
+    {
+      "path": "projects/objects/bedroom/protos/Bed/textures/duvet.jpg",
+      "sha": "5e0611b515ad6edcee34dd60c2fc33ed68ab5dc0",
+      "size": 1351087,
+      "neutral_rgb": [
+        195,
+        184,
+        160
+      ]
+    },
+    {
+      "path": "projects/objects/cabinet/protos/Cabinet.proto",
+      "sha": "7c3ae9bdd171c938c1513dbe25fd89107589c6d6",
+      "size": 11115
+    },
+    {
+      "path": "projects/objects/cabinet/protos/CabinetDoor.proto",
+      "sha": "aff97eae4b795b454f924696de730611d484f50a",
+      "size": 3168
+    },
+    {
+      "path": "projects/objects/cabinet/protos/CabinetDrawer.proto",
+      "sha": "65e910e893d6ec98dd6afdd152297894c8c4ca00",
+      "size": 4491
+    },
+    {
+      "path": "projects/objects/cabinet/protos/CabinetHandle.proto",
+      "sha": "40ceb1ffcf524c41747e7763b0cdee562620a3ee",
+      "size": 3276
+    },
+    {
+      "path": "projects/objects/chairs/protos/Chair.proto",
+      "sha": "20920cc27df7c821a2f81206a57fd1606ce68008",
+      "size": 32093
+    },
+    {
+      "path": "projects/objects/chairs/protos/OfficeChair.proto",
+      "sha": "f47803bac8138719351261eb2e99e8260d86a57c",
+      "size": 427063
+    },
+    {
+      "path": "projects/objects/chairs/protos/WoodenChair.proto",
+      "sha": "81f212fdbd4129b64abab6ae00fd861d4fe70f5a",
+      "size": 12301
+    },
+    {
+      "path": "projects/objects/computers/protos/ComputerMouse.proto",
+      "sha": "0a3d415a8ba109be208ed538c1d1288e1db13ac1",
+      "size": 39647
+    },
+    {
+      "path": "projects/objects/computers/protos/DesktopComputer.proto",
+      "sha": "34214c1761b829841540906eafa05b672d766033",
+      "size": 233851
+    },
+    {
+      "path": "projects/objects/computers/protos/Keyboard.proto",
+      "sha": "fa5c88fe3e97ade6566c2a21a790fd0f6a1fa065",
+      "size": 256853
+    },
+    {
+      "path": "projects/objects/computers/protos/Laptop.proto",
+      "sha": "5c199e11f015cfb8692b589aa02fe4f4810c87df",
+      "size": 8780
+    },
+    {
+      "path": "projects/objects/computers/protos/Monitor.proto",
+      "sha": "6ad7d1e2b7dd9cbb15a9f683b099e88ad5a21d11",
+      "size": 193810
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/computer_base_color.jpg",
+      "sha": "38d234c5b1c4415a6fa0d17fb4f8ae62647190af",
+      "size": 497882
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/computer_metalness.jpg",
+      "sha": "1f7a9c1aa732fae7b112eba8e5dcca925758e8bc",
+      "size": 58012
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/keyboard.jpg",
+      "sha": "6ff73ad3b5003077f26a7caed7ff40a91ca9399a",
+      "size": 188641
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/laptop_keyboard_base_color.jpg",
+      "sha": "0315144274e962106e1eaa8f5a13a6a440580913",
+      "size": 34264
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/laptop_keyboard_normal.jpg",
+      "sha": "5aa1c92fd91da148528a2b2b1fd4ebc68b7b58d7",
+      "size": 135914
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/laptop_keyboard_occlusion.jpg",
+      "sha": "fb2c2154be31216913a26d303b7edbe13d388255",
+      "size": 73267
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/laptop_screen_base_color.jpg",
+      "sha": "b3701c50c6ae57fb281d845dbfad75cab074d3fe",
+      "size": 5200
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/laptop_screen_normal.jpg",
+      "sha": "7b16436ad1559d56aa975c0d7aa1da322576c6ec",
+      "size": 56291
+    },
+    {
+      "path": "projects/objects/computers/protos/textures/laptop_screen_roughness.jpg",
+      "sha": "c0a1958b456ac0caa1e174e31f13e8d9aeb76319",
+      "size": 67602
+    },
+    {
+      "path": "projects/objects/drinks/protos/BeerBottle.proto",
+      "sha": "a68f7f3418ad8a5042424fe71505b30643bac49a",
+      "size": 45110
+    },
+    {
+      "path": "projects/objects/drinks/protos/Can.proto",
+      "sha": "2d2e23899101ecc82d4e1f0b12bfc6dbc24f1eee",
+      "size": 39238
+    },
+    {
+      "path": "projects/objects/drinks/protos/WaterBottle.proto",
+      "sha": "0080aab347ee442f7b5837bc4fddac2d7db8c4e4",
+      "size": 72524
+    },
+    {
+      "path": "projects/objects/drinks/protos/textures/can_base_color.jpg",
+      "sha": "c147c0afb612615d16878e3bef28eabbd9c7442f",
+      "size": 45913
+    },
+    {
+      "path": "projects/objects/drinks/protos/textures/can_roughness.jpg",
+      "sha": "fc4166e8350afcbe7aaf42cad31c43ae2fc21df5",
+      "size": 7875
+    },
+    {
+      "path": "projects/objects/drinks/protos/textures/evian.png",
+      "sha": "811a1b6bc03baaf449827a7819818c685fa6f231",
+      "size": 1512140,
+      "neutral_rgb": [
+        235,
+        245,
+        250
+      ]
+    },
+    {
+      "path": "projects/objects/drinks/protos/textures/heineken_base_color.png",
+      "sha": "cf7934463d4ea998f2ebb5eb7c09ff60a9f32fed",
+      "size": 1481931,
+      "neutral_rgb": [
+        35,
+        105,
+        48
+      ]
+    },
+    {
+      "path": "projects/objects/drinks/protos/textures/heineken_metalness.jpg",
+      "sha": "bc1955375d726b1cb7a1b9c7f13ca60e9252dd50",
+      "size": 73234
+    },
+    {
+      "path": "projects/objects/drinks/protos/textures/heineken_normal.jpg",
+      "sha": "f9e0ef8e25eaebeb2d3f90b52489c691307dae12",
+      "size": 49147
+    },
+    {
+      "path": "projects/objects/drinks/protos/textures/heineken_roughness.jpg",
+      "sha": "1fc472f95506e40b3b5645a8b19e180f35d69866",
+      "size": 55145
+    },
+    {
+      "path": "projects/objects/factory/containers/protos/CardboardBox.proto",
+      "sha": "0fd0fb57d7dbbbffbd20c06ad907d90dbb53e83d",
+      "size": 8148
+    },
+    {
+      "path": "projects/objects/factory/containers/protos/WoodenBox.proto",
+      "sha": "5da9034dc2cc225278c9c49d05b00fa703b2feed",
+      "size": 3343
+    },
+    {
+      "path": "projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg",
+      "sha": "52e48817412e52f3b339c9a4d3e826ebd2ed124c",
+      "size": 1852917
+    },
+    {
+      "path": "projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg",
+      "sha": "51d9b6fcb3c4b6fec87907ca8b7561518f0aba2f",
+      "size": 2057274
+    },
+    {
+      "path": "projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg",
+      "sha": "30d2d3ba0ac547e96cb0a115e7deb8383b84b157",
+      "size": 531298
+    },
+    {
+      "path": "projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg",
+      "sha": "f2cc70cdafac03672a5bf3e19723bc6788cba01c",
+      "size": 1930625
+    },
+    {
+      "path": "projects/objects/factory/fire_extinguisher/protos/FireExtinguisher.proto",
+      "sha": "5630161baf525dd11547c7f0e49e3717e466f6c7",
+      "size": 807928
+    },
+    {
+      "path": "projects/objects/factory/fire_extinguisher/protos/textures/fire_extinguisher_base_color.jpg",
+      "sha": "8061d7cc474b865f0761b4f52cc0d235860371fb",
+      "size": 89675
+    },
+    {
+      "path": "projects/objects/factory/fire_extinguisher/protos/textures/fire_extinguisher_normal.jpg",
+      "sha": "867f5fb0b93348746f9e44f1cb7d7be8d2403680",
+      "size": 102616
+    },
+    {
+      "path": "projects/objects/factory/pallet/protos/WoodenPallet.proto",
+      "sha": "b0b660c682c8f9d5b7c481dba847ccbb83603a9b",
+      "size": 5190
+    },
+    {
+      "path": "projects/objects/factory/pallet/protos/WoodenPalletStack.proto",
+      "sha": "95ef64ab12a588b6eb7bcaf67881210d218aff35",
+      "size": 4973
+    },
+    {
+      "path": "projects/objects/factory/pipes/protos/LJoint.proto",
+      "sha": "f1d4331003d0a152f6338a52546c418ee3f9d103",
+      "size": 30052
+    },
+    {
+      "path": "projects/objects/factory/pipes/protos/PipeSection.proto",
+      "sha": "43511513677b115badd17ca6bbb33679e0f76070",
+      "size": 1605
+    },
+    {
+      "path": "projects/objects/factory/tools/protos/Hammer.proto",
+      "sha": "aea6cf2438bd454707149c7f25cb2787b3bb03ea",
+      "size": 60092
+    },
+    {
+      "path": "projects/objects/factory/tools/protos/PaintBucket.proto",
+      "sha": "4b66469d3c746a1b536bab83ae48e213adc1b490",
+      "size": 128018
+    },
+    {
+      "path": "projects/objects/factory/tools/protos/Screwdriver.proto",
+      "sha": "a7b43aa4fda31c33ee755207072305ad27ef0a60",
+      "size": 26293
+    },
+    {
+      "path": "projects/objects/factory/tools/protos/Wrench.proto",
+      "sha": "f037e7362df296f11d799490e60b14ec8906428a",
+      "size": 96909
+    },
+    {
+      "path": "projects/objects/factory/tools/protos/textures/paint_can.jpg",
+      "sha": "ef404403bfe92983982489ea530efaf23e70a98c",
+      "size": 11655
+    },
+    {
+      "path": "projects/objects/factory/tools/protos/textures/screwdriver_handle.jpg",
+      "sha": "4a0491a392baae20b91305e1403c3ee2b2b759f4",
+      "size": 57459
+    },
+    {
+      "path": "projects/objects/factory/valves/protos/LargeValve.proto",
+      "sha": "d15a31d224d3131a61afff105fb8b2b71dbf8bfe",
+      "size": 79026
+    },
+    {
+      "path": "projects/objects/factory/valves/protos/LeverValve.proto",
+      "sha": "1ce7609dc80f5d54af04ea98ed127355e722fa7b",
+      "size": 41718
+    },
+    {
+      "path": "projects/objects/factory/valves/protos/SmallValve.proto",
+      "sha": "8b8450d847461c8d83a400bb4fa1e58aac62356c",
+      "size": 31495
+    },
+    {
+      "path": "projects/objects/factory/valves/protos/textures/valve_handle.jpg",
+      "sha": "a2253e38d9ead7aab28c3e13a132122bf8a7e17e",
+      "size": 122522
+    },
+    {
+      "path": "projects/objects/factory/valves/protos/textures/valve_handle_normal.jpg",
+      "sha": "f4680ba1266d0491a3ab25d3ed0eaf94a0470f2e",
+      "size": 120519
+    },
+    {
+      "path": "projects/objects/floors/protos/Floor.proto",
+      "sha": "6d587208332a91565dcdd005948f113b9d61c935",
+      "size": 2985
+    },
+    {
+      "path": "projects/objects/fruits/protos/Apple.proto",
+      "sha": "98ef80989cdacde5a0ac47fe7d0b68311f51fb16",
+      "size": 11609
+    },
+    {
+      "path": "projects/objects/fruits/protos/FruitBowl.proto",
+      "sha": "9ad50f697b9ebd93b646a88fb5fce41bd1d9a46e",
+      "size": 12577
+    },
+    {
+      "path": "projects/objects/fruits/protos/Orange.proto",
+      "sha": "5f0e089a2cdcaa4ade8ea6350394a3f70a9b407b",
+      "size": 8966
+    },
+    {
+      "path": "projects/objects/fruits/protos/textures/apple.jpg",
+      "sha": "9cb953a39a1366176cd07ea9c1dc7e3d757b6abd",
+      "size": 10386
+    },
+    {
+      "path": "projects/objects/fruits/protos/textures/orange_base_color.jpg",
+      "sha": "b66bc96ffe8ec59d8c07e517062947fc5b992ff1",
+      "size": 28047
+    },
+    {
+      "path": "projects/objects/fruits/protos/textures/orange_normal.jpg",
+      "sha": "18428c46278ffdb5b35a4f20374f9df7129f4c4d",
+      "size": 222288
+    },
+    {
+      "path": "projects/objects/fruits/protos/textures/orange_occlusion.jpg",
+      "sha": "4715e6d00befab68f4017589ca7fc1d41353399f",
+      "size": 127657
+    },
+    {
+      "path": "projects/objects/fruits/protos/textures/orange_roughness.jpg",
+      "sha": "ab2a1f03173f3b35dbabfd7cc936887a01a5d8b0",
+      "size": 96636
+    },
+    {
+      "path": "projects/objects/garden/protos/Barbecue.proto",
+      "sha": "539bd489d98b8a477bc30ce900943788b32e6c5d",
+      "size": 91490
+    },
+    {
+      "path": "projects/objects/garden/protos/textures/barbecue_base_color.jpg",
+      "sha": "b39092ad06afb3c7cf40cac3d980a8795e8c8757",
+      "size": 890329
+    },
+    {
+      "path": "projects/objects/garden/protos/textures/barbecue_metalness.jpg",
+      "sha": "9e0f0e2c36252b227b50f57ee68bc4d0b9b8ccb6",
+      "size": 730034
+    },
+    {
+      "path": "projects/objects/garden/protos/textures/barbecue_normal.jpg",
+      "sha": "d5a84ab37b715261d6b224a7f3943bba01d4efe7",
+      "size": 1035440,
+      "neutral_rgb": [
+        128,
+        128,
+        255
+      ]
+    },
+    {
+      "path": "projects/objects/garden/protos/textures/barbecue_occlusion.jpg",
+      "sha": "02a8d1914fbf4955fd35d9b30398e8447ed1298e",
+      "size": 355270
+    },
+    {
+      "path": "projects/objects/garden/protos/textures/barbecue_roughness.jpg",
+      "sha": "8c2bebd4a4304d084603c945ad4c7303d7369215",
+      "size": 884120
+    },
+    {
+      "path": "projects/objects/geometries/protos/TexturedBox.proto",
+      "sha": "9fbbc3eab1e68b0e5f57d41eb71eae3e81d41623",
+      "size": 2103
+    },
+    {
+      "path": "projects/objects/geometries/protos/TexturedParallelepiped.proto",
+      "sha": "e8e8911302615f6ca5a900931e550336aa881aaa",
+      "size": 9535
+    },
+    {
+      "path": "projects/objects/hospital/protos/EmergencyExitSign.proto",
+      "sha": "8785d51afc880677d2cfef7b3e76013fe838a3cc",
+      "size": 1578
+    },
+    {
+      "path": "projects/objects/hospital/protos/textures/fire_exit.jpg",
+      "sha": "f522443e47b57e30611b2c9253a2ad03e931bb19",
+      "size": 56232
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/BiscuitBox.proto",
+      "sha": "1cf9e2d26d52bcf729997bfbc0c68aa35a5d66b6",
+      "size": 11296
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/CerealBox.proto",
+      "sha": "05ea640dc4d50d9c40714c3e3b75c81b568f52a0",
+      "size": 3222
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/HoneyJar.proto",
+      "sha": "b7fe67dcd25b6ddea3caca4244bd7e65acc96d26",
+      "size": 30273
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/JamJar.proto",
+      "sha": "4cf18f1c3fbdb1038eca0f4b4166a2f73acafc41",
+      "size": 47873
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/textures/bee_lid.jpg",
+      "sha": "534c0f27ac42aa30e35160b39ea87be77693924b",
+      "size": 96873
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/textures/biscuit_box.jpg",
+      "sha": "bc9b5c1c7591f2b6381a39d5e0838c0b00e86554",
+      "size": 591609
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/textures/blue_jar_lid.jpg",
+      "sha": "4c0caf765aeb9a424bd8e01e2a5b99ecd71fcf8c",
+      "size": 31787
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/textures/cereal_box_2.jpg",
+      "sha": "9234c296543525df11492343b84a1be667fa317b",
+      "size": 1189847,
+      "neutral_rgb": [
+        205,
+        166,
+        90
+      ]
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/textures/jam_jar.jpg",
+      "sha": "04c397ee995261d41b8b3af88904d911f5c60e85",
+      "size": 35787
+    },
+    {
+      "path": "projects/objects/kitchen/breakfast/protos/textures/jam_jar_roughness.jpg",
+      "sha": "14f91f1a75bc88afe1c2a2cf12a7380bce290a46",
+      "size": 79502
+    },
+    {
+      "path": "projects/objects/kitchen/components/protos/HotPlate.proto",
+      "sha": "4e909cd1fc425ab338379ee31e38c6420977f03d",
+      "size": 3089
+    },
+    {
+      "path": "projects/objects/kitchen/components/protos/Sink.proto",
+      "sha": "42d5c7b82c467810e502232d0651a585a8d1bc50",
+      "size": 28732
+    },
+    {
+      "path": "projects/objects/kitchen/components/protos/Worktop.proto",
+      "sha": "9adf5bbdc31c92e7c7021f7d9bf5f80a4f73bc4f",
+      "size": 1246
+    },
+    {
+      "path": "projects/objects/kitchen/components/protos/textures/components.jpg",
+      "sha": "f53b90b37fee1804ee3b7d873c83317e717c04ca",
+      "size": 95089
+    },
+    {
+      "path": "projects/objects/kitchen/components/protos/textures/components_metalness.jpg",
+      "sha": "85f61edf520ddc274bb940f6000bd0790931aa33",
+      "size": 97028
+    },
+    {
+      "path": "projects/objects/kitchen/components/protos/textures/components_normal.jpg",
+      "sha": "ded19e3fd0d34179ab63d29ff11c576705041f83",
+      "size": 162194
+    },
+    {
+      "path": "projects/objects/kitchen/components/protos/textures/components_roughness.jpg",
+      "sha": "ecfbb7be76954237ddebf92f9da805a49445f841",
+      "size": 116617
+    },
+    {
+      "path": "projects/objects/kitchen/fridge/protos/Fridge.proto",
+      "sha": "54aca6c7084fd2eccebc75d4f2bb59d9b8b5e289",
+      "size": 77777
+    },
+    {
+      "path": "projects/objects/kitchen/oven/protos/Oven.proto",
+      "sha": "884d0162ffa941a13343f807b2783fb1a4c9d115",
+      "size": 17682
+    },
+    {
+      "path": "projects/objects/kitchen/oven/protos/textures/oven.jpg",
+      "sha": "04fffd29ae455bf27bc36010207b9f9a58128213",
+      "size": 16094
+    },
+    {
+      "path": "projects/objects/kitchen/oven/protos/textures/oven_metalness.jpg",
+      "sha": "86361176cae43b0b6f203f74b20c64877f2b976f",
+      "size": 3722
+    },
+    {
+      "path": "projects/objects/kitchen/oven/protos/textures/oven_roughness.jpg",
+      "sha": "69c3f98e16251399e3537bc55d0965e55d672709",
+      "size": 55607
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/Carafe.proto",
+      "sha": "92a77d32b76cb67847655dfaa2e5ef05aef512a1",
+      "size": 54521
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/Cookware.proto",
+      "sha": "410bdb917e5f70064f4d97a57f826182cf96304f",
+      "size": 24543
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/Fork.proto",
+      "sha": "b701e5aca69e6453454f3952e5de5558d8bbb0e4",
+      "size": 6522
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/Glass.proto",
+      "sha": "e8a898665a4efa745613879462719f124f2898c6",
+      "size": 19128
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/Knife.proto",
+      "sha": "338aa19591d083503cc108b85634fcb44ca57340",
+      "size": 9678
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/Lid.proto",
+      "sha": "a4a8ee75631af8aa8f806d7a9e5f6493e7a47741",
+      "size": 22712
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/Plate.proto",
+      "sha": "b3f0af29c1c1fa6d694dbda6bca4d3734c331613",
+      "size": 39451
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/Wineglass.proto",
+      "sha": "161ad150cc7c48206f8b2ae9e79190f76d0fcae2",
+      "size": 26306
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/WoodenSpoon.proto",
+      "sha": "9be7682026bc69d598c8cd2fdc655cbb04944520",
+      "size": 46281
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/textures/floral_plate.jpg",
+      "sha": "2629f07e777f2119ef73c4e1dce62d52e9d5b8b8",
+      "size": 131526
+    },
+    {
+      "path": "projects/objects/kitchen/utensils/protos/textures/wooden_spoon.jpg",
+      "sha": "12a8f21ac54be2d9f0f91eb34a008d14aecf93b6",
+      "size": 629413
+    },
+    {
+      "path": "projects/objects/lights/protos/CeilingLight.proto",
+      "sha": "7f001db3a145c1977f3a673b7453c085c5cdab19",
+      "size": 13176
+    },
+    {
+      "path": "projects/objects/lights/protos/CeilingSpotLight.proto",
+      "sha": "bd81d66c242c4a9eb1c68a593e742df203ba29ad",
+      "size": 2345
+    },
+    {
+      "path": "projects/objects/lights/protos/FloorLight.proto",
+      "sha": "ead006da3b79e1153e8a3732add8cfe0e9a6c21d",
+      "size": 17120
+    },
+    {
+      "path": "projects/objects/lights/protos/textures/light_bulb.jpg",
+      "sha": "0a0409f2123ac48ccec0484ac63078ce0e3b73e3",
+      "size": 21145
+    },
+    {
+      "path": "projects/objects/lights/protos/textures/light_support_base_color.jpg",
+      "sha": "6214923f7d22f237ee14cddd63aefabd159dc0d8",
+      "size": 10520
+    },
+    {
+      "path": "projects/objects/lights/protos/textures/light_support_metalness.jpg",
+      "sha": "0da700ec99153c684812f46eaaca4772afe1217c",
+      "size": 5942
+    },
+    {
+      "path": "projects/objects/lights/protos/textures/light_support_roughness.jpg",
+      "sha": "62351b8de0c7047ef51d412ef988104c1f959492",
+      "size": 7882
+    },
+    {
+      "path": "projects/objects/living_room_furniture/protos/Armchair.proto",
+      "sha": "c1281719b65270a4a27dc25f65ccaef963401c01",
+      "size": 57234
+    },
+    {
+      "path": "projects/objects/living_room_furniture/protos/Carpet.proto",
+      "sha": "7bf234a801a13af580cfede053430185e503676e",
+      "size": 6448
+    },
+    {
+      "path": "projects/objects/living_room_furniture/protos/Sofa.proto",
+      "sha": "e59f07d97879f42fd3c679ecb13a1e351933afab",
+      "size": 57456
+    },
+    {
+      "path": "projects/objects/living_room_furniture/protos/textures/sofa.jpg",
+      "sha": "cb751faca8c1c9f8e16eee577cfb2ab6c881a0af",
+      "size": 57644
+    },
+    {
+      "path": "projects/objects/obstacles/protos/OilBarrel.proto",
+      "sha": "c5458b0b859ab3f132c7ac7ed653c5475d15afd3",
+      "size": 3741
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_bottom_base_color.jpg",
+      "sha": "cb3a2c80e8abcf3947d11a7dd24c465ca17974e0",
+      "size": 9255
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_bottom_normal.jpg",
+      "sha": "c83eeaad7a5fc070cc8b3637d514c24e960a9ea8",
+      "size": 110047
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_bottom_occlusion.jpg",
+      "sha": "44c5d86f523ff62d5983c98d697f6c5c70e79b6c",
+      "size": 70402
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_bottom_roughness.jpg",
+      "sha": "1c92f450faa9bb0026b70cc597835b86aeff64db",
+      "size": 104745
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_side_base_color.jpg",
+      "sha": "f24e277362ca6d200fa35d306ccd35ffe6bac3c8",
+      "size": 104130
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_side_metalness.jpg",
+      "sha": "ac46821cd70565cc49932abb8e4389253f6ba2fe",
+      "size": 64327
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_side_normal.jpg",
+      "sha": "38aebcc8570ab51a224eb35065c28a47ad47a2bf",
+      "size": 152669
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_side_occlusion.jpg",
+      "sha": "81a218bb869113f2e8f8bfcd605a6fd005cc8b1e",
+      "size": 88042
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_side_roughness.jpg",
+      "sha": "c462d26595a931fb2fe6e602ce7beb3e412a9349",
+      "size": 173158
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_top_base_color.jpg",
+      "sha": "a01ea2f710ac451a675d76bd5d1d19af2ece00d3",
+      "size": 14787
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_top_metalness.jpg",
+      "sha": "b1ab1cde97f94bdaea9b5b292f1d316bc1467290",
+      "size": 29477
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_top_normal.jpg",
+      "sha": "4f42f73b5dab3f95bc30f99c5e8be6fc5331146a",
+      "size": 118002
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_top_occlusion.jpg",
+      "sha": "1970bdd4b8132da4a19aaeb21284f4d14c0a5e35",
+      "size": 109686
+    },
+    {
+      "path": "projects/objects/obstacles/protos/textures/oil_barrel_top_roughness.jpg",
+      "sha": "cd242b8af5a2333ca69196b8990cb1465dc54125",
+      "size": 125811
+    },
+    {
+      "path": "projects/objects/paintings/protos/LandscapePainting.proto",
+      "sha": "3d674fd7878bbbe1b23255fb2814ac980eab4651",
+      "size": 11828
+    },
+    {
+      "path": "projects/objects/paintings/protos/PortraitPainting.proto",
+      "sha": "aaaf194eb25733d090832ecbe940d3ed21985152",
+      "size": 7060
+    },
+    {
+      "path": "projects/objects/paintings/protos/textures/canvas_normal.jpg",
+      "sha": "6aae860f7acc7504ac34bf18d46cc9abfc673c19",
+      "size": 530648
+    },
+    {
+      "path": "projects/objects/paintings/protos/textures/canvas_occlusion.jpg",
+      "sha": "e0a1651241bf00bb4b41171d84a9bfdb12faaa7f",
+      "size": 181583
+    },
+    {
+      "path": "projects/objects/paintings/protos/textures/canvas_roughness.jpg",
+      "sha": "0a6e5a8e078a858fb89a745f95b75695c6498b5b",
+      "size": 657065
+    },
+    {
+      "path": "projects/objects/paintings/protos/textures/landscape_painting.jpg",
+      "sha": "fd01fe58ddd2551a289b73fa1e9d06452878839e",
+      "size": 79167
+    },
+    {
+      "path": "projects/objects/paintings/protos/textures/portrait_painting.jpg",
+      "sha": "862b4c0e379ef02490b1ad9c9f13b9f36d633baa",
+      "size": 60488
+    },
+    {
+      "path": "projects/objects/plants/protos/BunchOfSunFlowers.proto",
+      "sha": "8c2ded9b4df8d9be98eb18f071fcf854369b6170",
+      "size": 98465
+    },
+    {
+      "path": "projects/objects/plants/protos/textures/bunch_of_sun_flowers_flower.png",
+      "sha": "6f27b45725d4ac99435759880416f2a636cd9de2",
+      "size": 136140
+    },
+    {
+      "path": "projects/objects/plants/protos/textures/bunch_of_sun_flowers_leaves.png",
+      "sha": "948fc4362fa39d20843c7ac72982381504c70070",
+      "size": 291638
+    },
+    {
+      "path": "projects/objects/plants/protos/textures/bunch_of_sun_flowers_pot_and_stems_base_color.jpg",
+      "sha": "f985d18c6e6d72e634850023de6c6313274e337f",
+      "size": 54843
+    },
+    {
+      "path": "projects/objects/plants/protos/textures/bunch_of_sunflowers_pot_and_stems_normal.jpg",
+      "sha": "361329fb4ae02b190a3801061de24329f435d91a",
+      "size": 240102
+    },
+    {
+      "path": "projects/objects/plants/protos/textures/bunch_of_sunflowers_pot_and_stems_occlusion.jpg",
+      "sha": "653da51be3997c438b991ceceb345f09dedade1c",
+      "size": 65152
+    },
+    {
+      "path": "projects/objects/plants/protos/textures/bunch_of_sunflowers_pot_and_stems_roughness.jpg",
+      "sha": "70900d0509aa601cd34be71e871b456e0d648fc4",
+      "size": 196142
+    },
+    {
+      "path": "projects/objects/school_furniture/protos/Book.proto",
+      "sha": "cce33c060d7aef10d4ec3f0f2d3bf5a05b492060",
+      "size": 8917
+    },
+    {
+      "path": "projects/objects/school_furniture/protos/Clock.proto",
+      "sha": "bd59f550b8e42bebb6bab31f60d66ec0e50ccbf6",
+      "size": 58475
+    },
+    {
+      "path": "projects/objects/school_furniture/protos/textures/book.jpg",
+      "sha": "67240b199f089c51e898962fc6147e41e6097864",
+      "size": 36326
+    },
+    {
+      "path": "projects/objects/school_furniture/protos/textures/clock_face.jpg",
+      "sha": "7479232bc2e7b1d46ea677949a074a13680983d2",
+      "size": 25395
+    },
+    {
+      "path": "projects/objects/solids/protos/SolidBox.proto",
+      "sha": "60d5eeaec1726787d8def23e9d98376f3557ff0e",
+      "size": 6944
+    },
+    {
+      "path": "projects/objects/solids/protos/SolidPipe.proto",
+      "sha": "4abe522cfef9161c0261f00e12ca2d9307ffec71",
+      "size": 10062
+    },
+    {
+      "path": "projects/objects/stairs/protos/StraightStairs.proto",
+      "sha": "941ee62a5375661adc44ff44934e4648384723ed",
+      "size": 9179
+    },
+    {
+      "path": "projects/objects/stairs/protos/StraightStairsRail.proto",
+      "sha": "369b2055d377b7639ff20d6f6cf0b5cc11a9041d",
+      "size": 6288
+    },
+    {
+      "path": "projects/objects/tables/protos/Desk.proto",
+      "sha": "e36b9a9930f8ce9cb04190ceef4716a5604413b7",
+      "size": 52436
+    },
+    {
+      "path": "projects/objects/tables/protos/RoundTable.proto",
+      "sha": "16f2463a791a9351a01d2a5211d2353e30c5bfa5",
+      "size": 19022
+    },
+    {
+      "path": "projects/objects/tables/protos/Table.proto",
+      "sha": "2b5e03635cda46162d687b52a88054d09c74eaf2",
+      "size": 4312
+    },
+    {
+      "path": "projects/objects/tables/protos/textures/desk.jpg",
+      "sha": "062883420fadfe52a0574c5bfa7f9b26b92696e6",
+      "size": 431940
+    },
+    {
+      "path": "projects/objects/tables/protos/textures/desk_metalness.jpg",
+      "sha": "4f59964e165b11a70ac9c8e41230b2e7366a265f",
+      "size": 3773
+    },
+    {
+      "path": "projects/objects/tables/protos/textures/desk_normal.jpg",
+      "sha": "fed0b432c72b161e8e1da2799a048c4569518601",
+      "size": 75501
+    },
+    {
+      "path": "projects/objects/tables/protos/textures/desk_roughness.jpg",
+      "sha": "dce4a23820fc6c14f2accc1ff78f8bec039ce032",
+      "size": 97023
+    },
+    {
+      "path": "projects/objects/television/protos/Television.proto",
+      "sha": "a6726bfbe905b24378f96ff7ffa462d7e5e81f21",
+      "size": 8853
+    },
+    {
+      "path": "projects/objects/television/protos/textures/television.jpg",
+      "sha": "ef36b120044245ac74a87f5878cd0773dba25228",
+      "size": 11091
+    },
+    {
+      "path": "projects/objects/television/protos/textures/television_screen.jpg",
+      "sha": "143a7acdf1a4c1e6c385c2222b1eb7998df74bbc",
+      "size": 631
+    },
+    {
+      "path": "projects/objects/toys/protos/PaperBoat.proto",
+      "sha": "6624d2e2f951d28117efee728123841d87c930c0",
+      "size": 4026
+    },
+    {
+      "path": "projects/objects/toys/protos/PaperBoat/meshes/geom.obj",
+      "sha": "00c4a1c604f99518017c482b04f9bc9909ed4e4d",
+      "size": 3833
+    },
+    {
+      "path": "projects/objects/toys/protos/PaperBoat/textures/newspaper.jpg",
+      "sha": "39dd74eae2379a5962f69a09ea1425f6e5692c56",
+      "size": 128229
+    },
+    {
+      "path": "projects/objects/toys/protos/RubberDuck.proto",
+      "sha": "3b3ae47c4d330df5a19ee42dddd8b48057ceb8fc",
+      "size": 5604
+    },
+    {
+      "path": "projects/objects/toys/protos/RubberDuck/meshes/beak.obj",
+      "sha": "06c5a10b60d9a6e11f30362ac170c8313d59cad1",
+      "size": 168247
+    },
+    {
+      "path": "projects/objects/toys/protos/RubberDuck/meshes/body.obj",
+      "sha": "67f08130d3f6016750058c37ff6fd8d70ba25278",
+      "size": 485701
+    },
+    {
+      "path": "projects/objects/toys/protos/RubberDuck/meshes/eye.obj",
+      "sha": "0eaf0e5a604eb1f27be16cbcbc0dd5862b6c2fb3",
+      "size": 9636
+    },
+    {
+      "path": "projects/objects/toys/protos/RubberDuck/textures/eye.jpg",
+      "sha": "339247e2e8aef12354d316f6f1ee21ff425e958a",
+      "size": 5747
+    },
+    {
+      "path": "projects/objects/trees/protos/Cypress.proto",
+      "sha": "7b21d2bb8d17ec4d4eecdaf86deb7b1ba23bb543",
+      "size": 71848
+    },
+    {
+      "path": "projects/objects/trees/protos/textures/cypress_leaves.png",
+      "sha": "3a6d8c8f80ee65db00cf8b3be1b6ad9383fe1f61",
+      "size": 216219
+    },
+    {
+      "path": "projects/objects/trees/protos/textures/cypress_trunk.jpg",
+      "sha": "969a3f931620b64ef0899129786c6cef22bd517d",
+      "size": 160282
+    },
+    {
+      "path": "projects/objects/trees/protos/textures/cypress_trunk_normal.jpg",
+      "sha": "ec7102085f0ffca88781b8ea1bc48f3582e9e76d",
+      "size": 181715
+    },
+    {
+      "path": "projects/robots/robotis/darwin-op/protos/Darwin-op.proto",
+      "sha": "e7c698e40c1361ca8145ab843a118f06d9e0c480",
+      "size": 213130
+    },
+    {
+      "path": "projects/robots/sony/aibo/protos/AiboErs7.proto",
+      "sha": "a2794cb301fe14de9f9a06eff76befec858fe46a",
+      "size": 367697
+    },
+    {
+      "path": "projects/samples/environments/indoor/worlds/textures/rustic_veneer_wood_base_color.jpg",
+      "sha": "8570b558c077567b94214d2e17671e09b37c33b1",
+      "size": 139662
+    },
+    {
+      "path": "projects/samples/environments/indoor/worlds/textures/rustic_veneer_wood_roughness.jpg",
+      "sha": "0ea599379aaf8432f8d6fc093e635f090936e9c1",
+      "size": 73036
+    },
+    {
+      "path": "projects/samples/environments/indoor/worlds/textures/rustic_veneer_wood_normal.jpg",
+      "sha": "775c5f9203e086dc2ecb3fee361f21a11362c145",
+      "size": 4844
+    },
+    {
+      "path": "projects/default/worlds/textures/asphalt.jpg",
+      "sha": "6027cbe7c11548bb2c7a82189d1c0b6f48888b0c",
+      "size": 18609
+    },
+    {
+      "path": "projects/default/worlds/textures/ladybug.png",
+      "sha": "da0b90dbd6c58212ac4a915d56704203efb58a1a",
+      "size": 282483
+    },
+    {
+      "path": "projects/default/worlds/textures/roughcast.jpg",
+      "sha": "91def7d4e8e4e95fd0b4cd96a843c67d640cecf0",
+      "size": 48532
+    },
+    {
+      "path": "projects/default/worlds/textures/steel_floor.jpg",
+      "sha": "d06cd151cb00664ec986d2b547fd257c203d707b",
+      "size": 22584
+    },
+    {
+      "path": "projects/default/worlds/textures/wood.jpg",
+      "sha": "fee41db7d92000d6d9b8b83d5dcea8017e466b65",
+      "size": 38044
+    },
+    {
+      "path": "projects/samples/environments/indoor/worlds/textures/exhaust_hood.jpg",
+      "sha": "d89921a560da42cfb0b8215e56c5cff452e89c15",
+      "size": 99125
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+[
+  {
+    "measurement_completed": true,
+    "robots": {
+      "sduog-a": {
+        "robot": "sduog-a",
+        "traversed": false,
+        "target_reached_s": null,
+        "settled": false,
+        "unsafe": false,
+        "furthest_x_m": -0.011849915930779307,
+        "mean_forward_m_s": 0.043775396083551334,
+        "peak_speed_m_s": 0.2885683929237288,
+        "max_tilt_rad": 0.08777298314200575,
+        "max_drift_m": 0.06581676856617547,
+        "base_contact_samples": 0,
+        "side_contact_samples": 0,
+        "contact_samples": 281,
+        "max_contact_points": 6,
+        "longest_no_progress_s": 7.0,
+        "finish": [
+          -0.044479247403190626,
+          -1.1648819523584542,
+          0.31234648426337086,
+          -0.08821946504585816
+        ]
+      },
+      "rosbot-c": {
+        "robot": "rosbot-c",
+        "traversed": false,
+        "target_reached_s": null,
+        "settled": false,
+        "unsafe": true,
+        "furthest_x_m": -0.39991255400306525,
+        "mean_forward_m_s": 0.03214598016777983,
+        "peak_speed_m_s": 0.17999100779766192,
+        "max_tilt_rad": 0.0005079558672446883,
+        "max_drift_m": 6.809681041275439e-09,
+        "base_contact_samples": 230,
+        "side_contact_samples": 0,
+        "contact_samples": 281,
+        "max_contact_points": 12,
+        "longest_no_progress_s": 22.900000000000293,
+        "finish": [
+          -0.39991255400306525,
+          1.1999999933277206,
+          -2.8878158261344544e-05,
+          -1.61686944550902e-08
+        ]
+      }
+    },
+    "kind": "ridge",
+    "value": 0.085,
+    "goal": 1.65,
+    "speed": 0.18,
+    "seconds": 30.0,
+    "case": "ridge",
+    "seed": 42,
+    "lanes": {
+      "sduog-a": -1.2,
+      "rosbot-c": 1.2
+    },
+    "enhanced": true,
+    "ridge_width_m": 0.11,
+    "passage_width_m": 0.55
+  },
+  {
+    "measurement_completed": true,
+    "robots": {
+      "sduog-a": {
+        "robot": "sduog-a",
+        "traversed": true,
+        "target_reached_s": 18.900000000000002,
+        "settled": true,
+        "unsafe": false,
+        "furthest_x_m": 1.6665819112470839,
+        "mean_forward_m_s": 0.17045188150393054,
+        "peak_speed_m_s": 0.2804298680910139,
+        "max_tilt_rad": 0.03781106380490709,
+        "max_drift_m": 0.07976739122485776,
+        "base_contact_samples": 0,
+        "side_contact_samples": 0,
+        "contact_samples": 281,
+        "max_contact_points": 5,
+        "longest_no_progress_s": 0.10000000000000053,
+        "finish": [
+          1.6535329048477967,
+          -1.1212936493488712,
+          0.31300064150443285,
+          -0.006782885860548107
+        ]
+      },
+      "rosbot-c": {
+        "robot": "rosbot-c",
+        "traversed": false,
+        "target_reached_s": null,
+        "settled": false,
+        "unsafe": true,
+        "furthest_x_m": -0.3998899142639615,
+        "mean_forward_m_s": 0.03214653641563959,
+        "peak_speed_m_s": 0.179998488563926,
+        "max_tilt_rad": 0.00042993413347944346,
+        "max_drift_m": 0.02503838295341909,
+        "base_contact_samples": 230,
+        "side_contact_samples": 0,
+        "contact_samples": 281,
+        "max_contact_points": 12,
+        "longest_no_progress_s": 22.900000000000293,
+        "finish": [
+          -0.3998969790635855,
+          1.224762010757783,
+          -3.099885190915863e-05,
+          -9.11223722499745e-05
+        ]
+      }
+    },
+    "kind": "ridge",
+    "value": 0.085,
+    "goal": 1.65,
+    "speed": 0.18,
+    "seconds": 30.0,
+    "case": "ridge",
+    "seed": 43,
+    "lanes": {
+      "sduog-a": -1.2,
+      "rosbot-c": 1.2
+    },
+    "enhanced": true,
+    "ridge_width_m": 0.11,
+    "passage_width_m": 0.55
+  },
+  {
+    "measurement_completed": true,
+    "robots": {
+      "sduog-a": {
+        "robot": "sduog-a",
+        "traversed": true,
+        "target_reached_s": 24.6,
+        "settled": true,
+        "unsafe": false,
+        "furthest_x_m": 1.6681619996658479,
+        "mean_forward_m_s": 0.12735184092577376,
+        "peak_speed_m_s": 0.20948956541758318,
+        "max_tilt_rad": 0.07278805627130672,
+        "max_drift_m": 0.08972802139989722,
+        "base_contact_samples": 0,
+        "side_contact_samples": 0,
+        "contact_samples": 281,
+        "max_contact_points": 6,
+        "longest_no_progress_s": 4.5,
+        "finish": [
+          1.6656235603664085,
+          -1.1105559478248574,
+          0.3114144383724919,
+          -0.04959207932654473
+        ]
+      },
+      "rosbot-c": {
+        "robot": "rosbot-c",
+        "traversed": false,
+        "target_reached_s": null,
+        "settled": false,
+        "unsafe": true,
+        "furthest_x_m": -0.3998883118799131,
+        "mean_forward_m_s": 0.032146066926986454,
+        "peak_speed_m_s": 0.17999841275938105,
+        "max_tilt_rad": 0.0004298586562186115,
+        "max_drift_m": 0.02503849953895454,
+        "base_contact_samples": 230,
+        "side_contact_samples": 0,
+        "contact_samples": 281,
+        "max_contact_points": 12,
+        "longest_no_progress_s": 22.900000000000293,
+        "finish": [
+          -0.3999101247453725,
+          1.175237845037603,
+          -3.155379212674281e-05,
+          9.211240778825088e-05
+        ]
+      }
+    },
+    "kind": "ridge",
+    "value": 0.085,
+    "goal": 1.65,
+    "speed": 0.18,
+    "seconds": 30.0,
+    "case": "ridge",
+    "seed": 44,
+    "lanes": {
+      "sduog-a": -1.2,
+      "rosbot-c": 1.2
+    },
+    "enhanced": true,
+    "ridge_width_m": 0.11,
+    "passage_width_m": 0.55
+  }
+]

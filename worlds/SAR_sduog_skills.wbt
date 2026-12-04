@@ -1,0 +1,30 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "../protos/Sduog.proto"
+EXTERNPROTO "../vendor/webots/projects/objects/floors/protos/Floor.proto"
+
+WorldInfo {
+  basicTimeStep 2
+  coordinateSystem "ENU"
+  randomSeed 42
+  title "Quadruped-SAR / SDUog motion skills"
+}
+Viewpoint {
+  orientation -0.199962817 0.116765946 0.972820942 2.108375376
+  position 2.0 -2.8 1.65
+}
+Background { skyColor [ 0.15 0.18 0.23 ] }
+DirectionalLight { direction 0.5 0.2 -1 intensity 0.8 ambientIntensity 0.55 }
+Floor {
+  size 8 6
+  appearance PBRAppearance { baseColor 0.61 0.68 0.72 roughness 1 }
+}
+DEF SDUOG Sduog {
+  translation 0 0 0.39
+  rotation 0 0 1 0
+  name "SDUog"
+  controllerArgs [ "--skills" ]
+  sensors [
+    Display { name "skill display" width 360 height 160 }
+  ]
+}

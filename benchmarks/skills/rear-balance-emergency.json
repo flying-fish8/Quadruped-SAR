@@ -1,0 +1,18 @@
+{
+  "case": "stop-rear-balance",
+  "passed": true,
+  "errors": [],
+  "stable_rear_s": 0.0,
+  "peak_pitch_rad": 0.12277681569561183,
+  "peak_front_clearance_m": -5.3208491161808175e-05,
+  "rear_only_pose_samples": 0,
+  "rear_only_high_force_samples": 0,
+  "nonfoot_contact_samples": 0,
+  "proximal_shank_contact_samples": 0,
+  "minimum_knee_z_m": 0.06361786073142345,
+  "maximum_angular_speed_rad_s": 0.3583136788419523,
+  "maximum_torque_nm": 24.0,
+  "outcome": "emergency_stop",
+  "forward_after_handoff_m": 0.8242727151944507,
+  "termination_time_s": 17.7
+}

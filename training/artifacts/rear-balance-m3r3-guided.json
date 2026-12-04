@@ -1,0 +1,10 @@
+{
+  "contract": "sduog.rear_balance.v2",
+  "frequency_hz": 50,
+  "observations": 55,
+  "outputs": 12,
+  "onnx_sha256": "747e90fa7ad0008cb506291dad11b3efee18459f05d62ca65c8b927c607dd294",
+  "checkpoint_sha256": "532af3dc80b44982144e6f9abf79d7d7e69b936a206990ad0f197b2b8476d35f",
+  "source_proto_sha256": "39c466bbfc48c6cdc50dfaa8417c1fe94879adfa2cefb1374db2436f59821d5e",
+  "max_export_error": 2.9802322387695312e-08
+}

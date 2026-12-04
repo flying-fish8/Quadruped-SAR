@@ -1,0 +1,8 @@
+{
+  "fixture": "coordination",
+  "variant": "cooperative",
+  "seed": 44,
+  "swapped": true,
+  "launcher_returncode": 0,
+  "wall_time_s": 919.448
+}

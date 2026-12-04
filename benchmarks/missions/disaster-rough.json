@@ -1,0 +1,320 @@
+{
+  "passed": true,
+  "errors": [],
+  "mode": "coop",
+  "encounter": null,
+  "handoff_test": false,
+  "simulation_time_s": 220.0,
+  "terminal": true,
+  "robots": {
+    "sduog-a": {
+      "distance_m": 18.295557534844058,
+      "high_contacts": 0,
+      "max_tilt_rad": 0.1273463451660932,
+      "min_height_m": 0.22050641683235125,
+      "finish": [
+        1.9594091315111752,
+        1.1250500772094798
+      ],
+      "type": "legged",
+      "observed_speed_max_m_s": 0.3510599382442945,
+      "furthest_x": 2.0072648920459297
+    },
+    "sduog-b": {
+      "distance_m": 7.1549802262715145,
+      "high_contacts": 0,
+      "max_tilt_rad": 0.1443575075280677,
+      "min_height_m": 0.16793284296288669,
+      "finish": [
+        2.960890859686337,
+        -0.9893856025551706
+      ],
+      "type": "legged",
+      "observed_speed_max_m_s": 0.3721892552754795,
+      "furthest_x": 2.9775483142827843
+    },
+    "rosbot-c": {
+      "distance_m": 4.567907808335015,
+      "high_contacts": 0,
+      "max_tilt_rad": 0.004183442149458424,
+      "min_height_m": -6.0550557875599376e-05,
+      "finish": [
+        -2.5250008384061036,
+        3.72364630806679
+      ],
+      "type": "wheeled",
+      "observed_speed_max_m_s": 0.4201202637022849,
+      "furthest_x": -2.412737098160132
+    }
+  },
+  "min_separation_m": 1.7946244363617532,
+  "total_distance_m": 30.018445569450588,
+  "disaster": {
+    "robots": {
+      "sduog-a": {
+        "passage": [],
+        "step": [
+          {
+            "start_s": 12.184,
+            "rear_support_s": 18.900000000000002,
+            "end_s": 22.326
+          }
+        ],
+        "rib_crossed": true,
+        "ceiling_contacts": 0,
+        "roof_overlap": 0
+      },
+      "sduog-b": {
+        "passage": [
+          {
+            "start_s": 2.202,
+            "under_s": 9.8,
+            "stood_s": 19.1,
+            "end_s": 20.622,
+            "direction": 1
+          }
+        ],
+        "step": [],
+        "rib_crossed": false,
+        "ceiling_contacts": 0,
+        "roof_overlap": 0
+      },
+      "rosbot-c": {
+        "passage": [],
+        "step": [],
+        "rib_crossed": false,
+        "ceiling_contacts": 0,
+        "roof_overlap": 0
+      }
+    },
+    "routing": {
+      "sduog-a": {
+        "route_missing": 6,
+        "route_abandoned": 0,
+        "motion_recovery": 4,
+        "team_goal_stalled": 2,
+        "target_lost": 0,
+        "frontier": 4,
+        "frontier_observed_from_standoff": 0,
+        "deferred_work_recheck": 0,
+        "handoff_offer": 4,
+        "handoff_accept": 2,
+        "recovery_envelope_wait": 0,
+        "clue_reobservation": 1,
+        "yield_clue_corridor": 0,
+        "surface_reobserved": 2,
+        "wall_sweep_guard": 10,
+        "wall_local_rejoin": 3,
+        "wall_local_replan": 1,
+        "wall_ridge_handoff": 0,
+        "frontier_approach_exhausted": 1
+      },
+      "sduog-b": {
+        "route_missing": 5,
+        "route_abandoned": 1,
+        "motion_recovery": 3,
+        "team_goal_stalled": 2,
+        "target_lost": 0,
+        "frontier": 2,
+        "frontier_observed_from_standoff": 0,
+        "deferred_work_recheck": 0,
+        "handoff_offer": 3,
+        "handoff_accept": 0,
+        "recovery_envelope_wait": 0,
+        "clue_reobservation": 1,
+        "yield_clue_corridor": 0,
+        "surface_reobserved": 0,
+        "wall_sweep_guard": 0,
+        "wall_local_rejoin": 0,
+        "wall_local_replan": 0,
+        "wall_ridge_handoff": 0,
+        "frontier_approach_exhausted": 0
+      },
+      "rosbot-c": {
+        "route_missing": 0,
+        "route_abandoned": 0,
+        "motion_recovery": 0,
+        "team_goal_stalled": 0,
+        "target_lost": 0,
+        "frontier": 1,
+        "frontier_observed_from_standoff": 0,
+        "deferred_work_recheck": 0,
+        "handoff_offer": 0,
+        "handoff_accept": 0,
+        "recovery_envelope_wait": 0,
+        "clue_reobservation": 0,
+        "yield_clue_corridor": 1,
+        "surface_reobserved": 0,
+        "wall_sweep_guard": 0,
+        "wall_local_rejoin": 0,
+        "wall_local_replan": 0,
+        "wall_ridge_handoff": 0,
+        "frontier_approach_exhausted": 0
+      }
+    }
+  },
+  "shared_map_peak": {
+    "sduog-a": 2256,
+    "sduog-b": 2703,
+    "rosbot-c": 2070
+  },
+  "shared_coverage_peak": {
+    "sduog-a": 2880,
+    "sduog-b": 3405,
+    "rosbot-c": 1733
+  },
+  "frontier_assignments": {
+    "sduog-a": 4,
+    "sduog-b": 2,
+    "rosbot-c": 1
+  },
+  "victims_total": 4,
+  "confirmed_unique": 4,
+  "all_confirmed_at": 155.20000000000002,
+  "confirmations": [
+    {
+      "robot": "rosbot-c",
+      "track": 3,
+      "truth": 0,
+      "t": 18.400000000000002,
+      "estimate": [
+        -3.00812,
+        -1.74783
+      ],
+      "error_m": 0.0028711147660794717,
+      "distance_m": 1.138542273793351,
+      "drift_m": 0.00017207404016360593,
+      "valid": true
+    },
+    {
+      "robot": "sduog-a",
+      "track": 1,
+      "truth": 1,
+      "t": 33.8,
+      "estimate": [
+        2.46618,
+        3.31253
+      ],
+      "error_m": 0.014049672594050062,
+      "distance_m": 1.1632329831890185,
+      "drift_m": 0.0078763690302352,
+      "valid": true
+    },
+    {
+      "robot": "sduog-b",
+      "track": 1,
+      "truth": 2,
+      "t": 69.4,
+      "estimate": [
+        2.70605,
+        -0.40639
+      ],
+      "error_m": 0.04908802909060401,
+      "distance_m": 1.170975967384192,
+      "drift_m": 0.012756546698957101,
+      "valid": true
+    },
+    {
+      "robot": "sduog-a",
+      "track": 4,
+      "truth": 3,
+      "t": 155.20000000000002,
+      "estimate": [
+        2.70429,
+        0.968555
+      ],
+      "error_m": 0.005890002122240785,
+      "distance_m": 0.8782314640276702,
+      "drift_m": 0.00415661041412689,
+      "valid": true
+    }
+  ],
+  "duplicate_confirmations": 0,
+  "joint_online_coverage": 0.985224586288416,
+  "overlap_m2": 20.2,
+  "handoff_completed": false,
+  "handoff_offers": [
+    {
+      "time": "107.302",
+      "event": "handoff_offer",
+      "id": "86",
+      "x": "2.56439",
+      "y": "0.981492",
+      "robot": "sduog-a"
+    },
+    {
+      "time": "131.602",
+      "event": "handoff_offer",
+      "id": "70",
+      "x": "3.15",
+      "y": "0.85",
+      "robot": "sduog-a"
+    },
+    {
+      "time": "195.002",
+      "event": "handoff_offer",
+      "id": "70",
+      "x": "2.85",
+      "y": "1.15",
+      "robot": "sduog-a"
+    },
+    {
+      "time": "216.602",
+      "event": "handoff_offer",
+      "id": "70",
+      "x": "3.25",
+      "y": "1.15",
+      "robot": "sduog-a"
+    },
+    {
+      "time": "29.102",
+      "event": "handoff_offer",
+      "id": "86",
+      "x": "2.62657",
+      "y": "-0.390583",
+      "robot": "sduog-b"
+    },
+    {
+      "time": "97.002",
+      "event": "handoff_offer",
+      "id": "70",
+      "x": "2.85",
+      "y": "-0.25",
+      "robot": "sduog-b"
+    },
+    {
+      "time": "113.702",
+      "event": "handoff_offer",
+      "id": "70",
+      "x": "-2.95",
+      "y": "0.65",
+      "robot": "sduog-b"
+    }
+  ],
+  "handoff_accepts": [
+    {
+      "time": "37.602",
+      "event": "handoff_accept",
+      "id": "86",
+      "x": "2.62657",
+      "y": "-0.390583",
+      "robot": "sduog-a"
+    },
+    {
+      "time": "107.402",
+      "event": "handoff_accept",
+      "id": "70",
+      "x": "2.85",
+      "y": "-0.25",
+      "robot": "sduog-a"
+    }
+  ],
+  "fleet_case": "disaster-rough",
+  "pair_minimum_m": {
+    "sduog-a/sduog-b": 2.164534904711001,
+    "sduog-a/rosbot-c": 1.7946244363617532,
+    "sduog-b/rosbot-c": 1.9496573300260391
+  },
+  "covered_cells_count": 4280,
+  "reachable_cells_count": 3384
+}

@@ -1,0 +1,16 @@
+{
+  "profile": "rear",
+  "curriculum": "mixed",
+  "seed": 62,
+  "timesteps": 98304,
+  "envs": 4,
+  "rollout_steps": 256,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "epochs": 6,
+  "horizon": 400,
+  "speed_min": 0.12,
+  "speed_max": 0.20,
+  "log_std_init": -1.72,
+  "randomize": true
+}

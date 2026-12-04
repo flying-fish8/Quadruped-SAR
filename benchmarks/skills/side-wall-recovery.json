@@ -1,0 +1,157 @@
+{
+  "passed": false,
+  "errors": [
+    "Fixture did not establish an unassisted settled side pose before the decision",
+    "sduog-a: high obstacle contact or unsafe physical pose",
+    "Unexpected controller unavailable"
+  ],
+  "mode": "coop",
+  "encounter": null,
+  "handoff_test": false,
+  "simulation_time_s": 36.2,
+  "terminal": true,
+  "robots": {
+    "sduog-a": {
+      "distance_m": 0.649547073792133,
+      "high_contacts": 0,
+      "max_tilt_rad": 1.847691754929303,
+      "min_height_m": 0.08723594012417613,
+      "finish": [
+        -1.1058503419887615,
+        0.32390267804272616
+      ],
+      "type": "legged",
+      "observed_speed_max_m_s": 0.48615683085803874,
+      "furthest_x": -1.0027376140536894,
+      "disturbance_pose_samples": 131
+    },
+    "sduog-b": {
+      "distance_m": 1.199662855405946,
+      "high_contacts": 0,
+      "max_tilt_rad": 0.04350356974724406,
+      "min_height_m": 0.304613522856519,
+      "finish": [
+        -2.985250984275537,
+        -1.3436884363453039
+      ],
+      "type": "legged",
+      "observed_speed_max_m_s": 0.1900840875726895,
+      "furthest_x": -2.8412999598394446
+    },
+    "rosbot-c": {
+      "distance_m": 5.6254204715392735,
+      "high_contacts": 0,
+      "max_tilt_rad": 0.005666067746061861,
+      "min_height_m": -3.729920233740136e-05,
+      "finish": [
+        -1.9625174147882871,
+        2.0679985822125593
+      ],
+      "type": "wheeled",
+      "observed_speed_max_m_s": 0.4200958713621844,
+      "furthest_x": 2.7999393295974504
+    }
+  },
+  "min_separation_m": 1.7295359487640887,
+  "total_distance_m": 7.474630400737352,
+  "recovery": {
+    "pulse_start_s": 3.7,
+    "pulse_steps": 426,
+    "peak_roll_rad": 1.8498145473659882,
+    "peak_tilt_rad": 1.8498145473659882,
+    "min_height_m": 0.08718108610621245,
+    "blocked": false,
+    "events": [
+      {
+        "time": "3.742",
+        "event": "skill_fall_assessment",
+        "id": "0",
+        "x": "-1.02134",
+        "y": "0.262387"
+      },
+      {
+        "time": "7.214",
+        "event": "skill_unavailable",
+        "id": "0",
+        "x": "-1.10344",
+        "y": "0.331359"
+      }
+    ],
+    "side_decision": {
+      "qualification": "pose_not_qualified",
+      "first_qualified_s": null,
+      "pulse_end_s": 4.55,
+      "longest_unassisted_side_s": 0.16999999999999993,
+      "directional_event": null,
+      "recovered_gait_s": null,
+      "stopped_unavailable_s": 7.214,
+      "directional_result": "not_exercised"
+    }
+  },
+  "shared_map_peak": {
+    "sduog-a": 2073,
+    "sduog-b": 3083,
+    "rosbot-c": 2050
+  },
+  "shared_coverage_peak": {
+    "sduog-a": 607,
+    "sduog-b": 3013,
+    "rosbot-c": 1478
+  },
+  "frontier_assignments": {
+    "sduog-a": 0,
+    "sduog-b": 2,
+    "rosbot-c": 1
+  },
+  "victims_total": 1,
+  "confirmed_unique": 1,
+  "all_confirmed_at": 13.8,
+  "confirmations": [
+    {
+      "robot": "rosbot-c",
+      "track": 1,
+      "truth": 0,
+      "t": 13.8,
+      "estimate": [
+        0.449742,
+        0.249341
+      ],
+      "error_m": 0.0007077040341837888,
+      "distance_m": 1.1276675094646669,
+      "drift_m": 0.00015623584642481428,
+      "valid": true
+    }
+  ],
+  "duplicate_confirmations": 0,
+  "joint_online_coverage": 0.9909609895337773,
+  "overlap_m2": 14.71,
+  "handoff_completed": true,
+  "handoff_offers": [
+    {
+      "time": "7.302",
+      "event": "handoff_offer",
+      "id": "86",
+      "x": "0.417138",
+      "y": "0.254151",
+      "robot": "sduog-a"
+    }
+  ],
+  "handoff_accepts": [
+    {
+      "time": "8.502",
+      "event": "handoff_accept",
+      "id": "86",
+      "x": "0.417138",
+      "y": "0.254151",
+      "robot": "rosbot-c"
+    }
+  ],
+  "fleet_case": "recovery-side-single",
+  "pair_minimum_m": {
+    "sduog-a/sduog-b": 2.394001085580833,
+    "sduog-a/rosbot-c": 1.7295359487640887,
+    "sduog-b/rosbot-c": 3.5615981758008353
+  },
+  "covered_cells_count": 4934,
+  "reachable_cells_count": 4204
+}

@@ -1,0 +1,10 @@
+{
+  "contract": "sduog.active_step.v1",
+  "frequency_hz": 50,
+  "observations": 55,
+  "outputs": 12,
+  "onnx_sha256": "224b2cf8c021c692145b6cab9a9f2c2247f49a24f7c12723e9e559ca3126a173",
+  "checkpoint_sha256": "1f122ba893715105ebe8bd933d840ec428ec6253cb8b5f2d77597d05e17e0568",
+  "source_proto_sha256": "39c466bbfc48c6cdc50dfaa8417c1fe94879adfa2cefb1374db2436f59821d5e",
+  "max_export_error": 5.960464477539063e-08
+}

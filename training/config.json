@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "timesteps": 32768,
+  "envs": 4,
+  "rollout_steps": 256,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "epochs": 5,
+  "horizon": 300,
+  "speed_min": 0.11,
+  "speed_max": 0.19,
+  "randomize": true
+}

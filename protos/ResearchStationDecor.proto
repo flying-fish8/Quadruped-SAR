@@ -1,0 +1,158 @@
+#VRML_SIM R2025a utf8
+# template language: javascript
+# Spectator scenery. The fixture retains its separate physical floor and walls.
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/CementTiles.proto"
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/VarnishedPine.proto"
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/BrushedAluminium.proto"
+EXTERNPROTO "../vendor/webots/projects/appearances/protos/ThreadMetalPlate.proto"
+
+PROTO ResearchStationDecor [
+]
+{
+  %<
+    const paint = (color) => `PBRAppearance { baseColor ${color} roughness .82 metalness 0 }`;
+    const steel = paint('.25 .34 .37');
+    const slate = paint('.13 .20 .24');
+    const teal = paint('.25 .49 .49');
+    const cream = paint('.76 .79 .73');
+    const amber = paint('.79 .61 .28');
+    const trim = paint('.49 .60 .60');
+    const screen = 'PBRAppearance { baseColor .10 .24 .28 emissiveColor .14 .34 .40 emissiveIntensity .8 roughness .68 metalness 0 }';
+    const metal = 'BrushedAluminium { colorOverride .58 .65 .66 }';
+    const wood = 'VarnishedPine { colorOverride .87 .77 .62 textureTransform TextureTransform { scale 2 2 } }';
+    const cardboard = paint('.65 .48 .30');
+    const tape = paint('.78 .64 .45');
+    const tiles = 'CementTiles { colorOverride .79 .81 .79 textureTransform TextureTransform { scale 8 8 } }';
+    const plate = 'ThreadMetalPlate { colorOverride .76 .80 .81 textureTransform TextureTransform { scale 4 4 } }';
+
+    function shape(position, geometry, appearance, rotation = '0 0 1 0') {
+      return `Pose { translation ${position} rotation ${rotation} children [
+        Shape { castShadows FALSE appearance ${appearance} geometry ${geometry} }
+      ] }`;
+    }
+    function box(x, y, z, width, depth, height, appearance, yaw = 0) {
+      return shape(`${x} ${y} ${z}`, `Box { size ${width} ${depth} ${height} }`,
+        appearance, `0 0 1 ${yaw}`);
+    }
+    function assembly(x, y, z, yaw, parts) {
+      return `Pose { translation ${x} ${y} ${z} rotation 0 0 1 ${yaw} children [
+        ${parts.join('\n')}
+      ] }`;
+    }
+    function cylinder(x, y, z, radius, length, appearance, rotation = '0 0 1 0') {
+      return shape(`${x} ${y} ${z}`, `Cylinder { radius ${radius} height ${length} subdivision 16 }`,
+        appearance, rotation);
+    }
+    function workbench(x, y, z, yaw, width) {
+      const parts = [box(0, 0, .71, width, .45, .055, wood)];
+      for (const side of [-1, 1]) {
+        for (const front of [-1, 1])
+          parts.push(box(side * (width / 2 - .06), front * .16, .35, .045, .045, .70, steel));
+      }
+      parts.push(box(0, .16, .24, width - .10, .045, .065, steel));
+      return assembly(x, y, z, yaw, parts);
+    }
+    function chair(x, y, z, yaw) {
+      const legs = [];
+      for (const side of [-1, 1]) {
+        for (const front of [-1, 1])
+          legs.push(box(.145 * side, .145 * front, .20, .032, .032, .40, metal));
+      }
+      return assembly(x, y, z, yaw, [
+        ...legs, box(0, 0, .413, .34, .34, .055, teal),
+        box(0, -.148, .57, .27, .027, .30, steel), box(0, -.16, .715, .33, .065, .22, teal)
+      ]);
+    }
+    function terminal(x, y, z, yaw) {
+      return assembly(x, y, z, yaw, [
+        box(0, .04, .014, .25, .16, .027, slate), box(0, .06, .088, .047, .05, .15, steel),
+        box(0, .045, .204, .43, .045, .255, slate), box(0, .021, .209, .389, .006, .206, screen),
+        box(.065, .016, .24, .15, .008, .012, teal),
+        box(-.106, .016, .17, .082, .008, .01, cream),
+        box(0, -.115, .013, .31, .105, .024, steel),
+        ...[-.142, -.122, -.102, -.082].map(v => box(0, v, .028, .277, .008, .005, slate))
+      ]);
+    }
+    function cabinet(x, y, yaw, color) {
+      const parts = [box(0, 0, .49, .74, .37, .98, steel)];
+      for (const side of [-1, 1]) {
+        parts.push(box(side * .183, -.191, .51, .353, .025, .88, color));
+        parts.push(box(side * .055, -.218, .54, .027, .030, .13, metal));
+        for (const level of [.78, .82, .86])
+          parts.push(box(side * .18, -.208, level, .216, .008, .012, slate));
+      }
+      return assembly(x, y, 0, yaw, parts);
+    }
+    function carton(x, y, z, width, depth, height, yaw = 0) {
+      return assembly(x, y, z, yaw, [
+        box(0, 0, 0, width, depth, height, cardboard),
+        box(0, 0, height / 2 + .002, .049, depth, .003, tape),
+        box(0, -depth / 2 - .002, height * .37, .049, .004, height * .25, tape),
+        box(-width * .24, -depth / 2 - .003, 0, .076, .004, .045, cream)
+      ]);
+    }
+    function rack(x, y, yaw) {
+      const parts = [];
+      for (const side of [-1, 1]) {
+        for (const front of [-1, 1])
+          parts.push(box(.49 * side, .173 * front, .62, .037, .038, 1.24, steel));
+      }
+      for (const level of [.075, .43, .82, 1.23])
+        parts.push(box(0, 0, level, 1.02, .365, .038, level === 1.23 ? plate : trim));
+      for (const item of [[-.23, .192, .37, .22, .195], [.24, .189, .29, .27, .188],
+                          [-.25, .554, .41, .25, .21], [.24, .955, .32, .235, .23]]) {
+        const [offset, height, width, depth, tall] = item;
+        parts.push(carton(offset, 0, height, width, depth, tall));
+      }
+      return assembly(x, y, 0, yaw, parts);
+    }
+    function sign(file, x, y, z, width, height, angle = 0) {
+      const face = `PBRAppearance { baseColorMap ImageTexture { url "textures/research_station/${file}.png" }
+        roughness 1 metalness 0 emissiveColor .08 .10 .11 }`;
+      return shape(`${x} ${y} ${z}`, `Plane { size ${width} ${height} }`, face, `1 0 0 ${angle}`);
+    }
+    const horizontal = '0 1 0 1.570796';
+    const props = [
+      // A thin finish over the original floor. No extra contact surface.
+      shape('0 .01 .0015', 'Plane { size 7.96 7.96 }', tiles),
+      shape('1.71 2.78 .027', 'Plane { size 3.41 3.29 }',
+        'CementTiles { colorOverride .68 .77 .77 textureTransform TextureTransform { scale 4 4 } }'),
+      // Laboratory benches and movable chairs, tucked against the perimeter.
+      workbench(2.35, 4.12, .025, 0, 1.52),
+      terminal(2.02, 4.14, .764, 0),
+      box(2.81, 4.07, .86, .33, .26, .20, steel),
+      box(2.81, 3.937, .88, .27, .009, .12, teal),
+      chair(2.98, 3.65, .025, -.15),
+      workbench(-3.15, 2.44, 0, 1.570796, 1.11),
+      terminal(-3.13, 2.43, .74, 1.570796),
+      cabinet(-3.17, 3.53, 1.570796, teal),
+      cabinet(3.23, .88, -1.570796, cream),
+      box(3.20, .99, 1.06, .23, .32, .14, slate),
+      rack(-1.99, -2.29, 3.141593),
+      rack(1.67, -2.28, 3.141593),
+      carton(-1.15, -2.28, .13, .38, .36, .26, .10),
+      carton(-1.11, -2.29, .35, .28, .28, .18, -.12),
+      carton(3.08, -2.28, .135, .35, .31, .27, .16),
+      carton(3.12, -2.30, .34, .25, .23, .14, -.07),
+      // Service headers, couplings and small floor markings.
+      cylinder(-.82, -2.61, 1.185, .044, 4.10, amber, horizontal),
+      cylinder(-1.83, -2.61, 1.302, .034, 2.08, teal, horizontal),
+      cylinder(-2.90, -2.61, .79, .044, .77, amber),
+      cylinder(1.21, -2.61, .972, .044, .42, amber),
+      cylinder(2.32, 4.44, 1.153, .035, 1.83, teal, horizontal),
+      ...[-2.52, -1.50, -.45, .67].map(x => cylinder(x, -2.61, 1.185, .063, .076, steel, horizontal)),
+      ...[-2.42, -2.24, -2.06, -1.88].map(x => box(x, -1.93, .003, .082, .035, .002, amber, .72)),
+      ...[1.29, 1.47, 1.65, 1.83].map(x => box(x, -1.98, .003, .082, .035, .002, amber, .72)),
+      sign('station', -.18, -3.12, .22, 2.84, .78, .23),
+      sign('north_lab', 1.72, 4.32, 1.27, 1.40, .385, .65),
+      sign('instrument_bay', 2.38, 1.64, 1.20, 1.37, .377, .64),
+      sign('materials', -1.99, -2.15, 1.31, 1.17, .322, .67),
+      sign('service', 1.71, -2.12, 1.31, 1.17, .322, .67),
+    ];
+  >%
+  Group {
+    children [
+      %<= props.join('\n') >%
+    ]
+  }
+}

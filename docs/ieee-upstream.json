@@ -1,0 +1,130 @@
+{
+  "repository": "https://github.com/IEEE-SMCS/2025-ieee-smcs-competition-phase-1",
+  "commit": "ea41783fceac35277164ffd99f7102469f53a4ad",
+  "method": "GitHub connector, Git blob SHA-1 verified",
+  "omitted": [
+    "sar_example.png (documentation screenshot; binary download unavailable)"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "452b27b3aee41b032ede311e4c0bcb5355942c3e",
+      "size": 5298
+    },
+    {
+      "path": ".vscode/settings.json",
+      "sha": "8c06d41607c483358bd8166d962876c741b66711",
+      "size": 139
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha": "5bbf18a3e1dee6272cf5c19af26a5ef2d195a631",
+      "size": 1215
+    },
+    {
+      "path": "README.md",
+      "sha": "b6e97f47d4a40c6f27bb9cff06638482b88c8503",
+      "size": 35346
+    },
+    {
+      "path": "controllers/proposed_solution/proposed_solution.py",
+      "sha": "c2021e1d62d728b0f3251fbb08a408b4256b1b81",
+      "size": 83
+    },
+    {
+      "path": "controllers/rosbot_sensors_actuators_example/rosbot_sensors_actuators_example.py",
+      "sha": "ccfa0f501e8c8bb2eae12c97ecb2649dad8f15ba",
+      "size": 13493
+    },
+    {
+      "path": "controllers/sar_human_supervisor/sar_human_supervisor.py",
+      "sha": "1e196d3c1e750c5094a81e62c0b81a3f5977d387",
+      "size": 15860
+    },
+    {
+      "path": "controllers/simple_rosbot_sar/simple_rosbot_sar.py",
+      "sha": "bc6d1502963eb188e9102738db009f832fe7d3a6",
+      "size": 17202
+    },
+    {
+      "path": "protos/Rosbot.proto",
+      "sha": "bb28b527bc553cceda7a0b7892e0dc74178bb51c",
+      "size": 22362
+    },
+    {
+      "path": "protos/Victim.proto",
+      "sha": "514f28e4f0fab8a1a74272930121c85307755528",
+      "size": 546
+    },
+    {
+      "path": "protos/meshes/black_ports.obj",
+      "sha": "ae818ab91da2d8c2e73755a3b8ab8ae7cb409299",
+      "size": 127439
+    },
+    {
+      "path": "protos/meshes/body.obj",
+      "sha": "b6c4d0eed9aecf1f6044abd98f8652114c5bd44f",
+      "size": 735820
+    },
+    {
+      "path": "protos/meshes/cover.obj",
+      "sha": "4a5b492823a0b417e00001812897e0c251c08fdd",
+      "size": 44474
+    },
+    {
+      "path": "protos/meshes/metallic_connections.obj",
+      "sha": "a3df6a5ff5247fc780a8cee63c9268ea41dff2ba",
+      "size": 65187
+    },
+    {
+      "path": "protos/meshes/proximity_sensors.obj",
+      "sha": "4f5b305d94c32a4802a706fa4fa5a8efc0a0cc83",
+      "size": 110520
+    },
+    {
+      "path": "protos/meshes/screw.obj",
+      "sha": "f5d931f8603ec86e654d7ce22b73af3bd5aa0474",
+      "size": 481057
+    },
+    {
+      "path": "protos/meshes/wheel_rim.obj",
+      "sha": "9afacb57706866f9262910cfd2565b145da480cc",
+      "size": 29200
+    },
+    {
+      "path": "protos/meshes/wheel_tire.obj",
+      "sha": "a8c2f5810a4b24d5320cea2eb5e70eed938e8545",
+      "size": 300670
+    },
+    {
+      "path": "sar_example.png",
+      "sha": "ec5c1ce4c9ad1146974dc1134f84fc746ff6a144",
+      "size": 1346733
+    },
+    {
+      "path": "worlds/SAR_large_disaster.wbt",
+      "sha": "b5c5bdb65b9dbc8e093f1ebf74c441866923e06c",
+      "size": 24153
+    },
+    {
+      "path": "worlds/SAR_medium_disaster.wbt",
+      "sha": "6c2db711e6a785d8d4ce4fd71ad4de750adc2d49",
+      "size": 56069
+    },
+    {
+      "path": "worlds/SAR_small_disaster.wbt",
+      "sha": "dbceb760b7f358c7873b276868133ade62379042",
+      "size": 34914
+    },
+    {
+      "path": "worlds/basic_example.wbt",
+      "sha": "413ed36ee2b3f898829a71ee4ff140724dbc92fe",
+      "size": 29149
+    },
+    {
+      "path": "worlds/basic_example_sar.wbt",
+      "sha": "ec8c59cdd66e7a549c9db1e2b001e32be73fb78f",
+      "size": 34986
+    }
+  ]
+}

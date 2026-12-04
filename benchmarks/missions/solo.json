@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "errors": [],
+  "world": "SAR_small_rescue.wbt",
+  "simulation_time_s": 242.20000000000002,
+  "localization": "onboard GPS/IMU; not SLAM",
+  "perception": "RGB red marker segmentation; known 0.4 m diameter; no Recognition API",
+  "truth": [
+    {
+      "name": "victim(1)",
+      "position": [
+        -0.292,
+        -1.494
+      ]
+    },
+    {
+      "name": "victim(2)",
+      "position": [
+        0.875,
+        1.769
+      ]
+    },
+    {
+      "name": "victim(3)",
+      "position": [
+        4.627,
+        1.663
+      ]
+    }
+  ],
+  "confirmations": {
+    "2": {
+      "time": 45.1,
+      "truth": 1,
+      "estimate": [
+        0.869445,
+        1.77854
+      ],
+      "error_m": 0.011039457640663409,
+      "physical_range_m": 1.1302103054235106,
+      "confirmation_drift_m": 0.008267556414519428
+    },
+    "1": {
+      "time": 63.1,
+      "truth": 0,
+      "estimate": [
+        -0.285474,
+        -1.48004
+      ],
+      "error_m": 0.015410070603342443,
+      "physical_range_m": 1.174028455216981,
+      "confirmation_drift_m": 0.006672708085635612
+    },
+    "3": {
+      "time": 130.7,
+      "truth": 2,
+      "estimate": [
+        4.62023,
+        1.66677
+      ],
+      "error_m": 0.007748922505741917,
+      "physical_range_m": 1.171025294784242,
+      "confirmation_drift_m": 0.006057406646151054
+    }
+  },
+  "metrics": {
+    "victims_total": 3,
+    "confirmed_valid": 3,
+    "confirmed_reported": 3,
+    "coverage": 0.9819494584837545,
+    "reachable_cells": 5263,
+    "exploration_goals": 7,
+    "path_length_m": 24.031462481464796,
+    "high_contacts": 0,
+    "max_tilt_rad": 0.09962701636724564
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "measurement_completed": true,
+  "robots": {
+    "sduog-a": {
+      "robot": "sduog-a",
+      "traversed": false,
+      "target_reached_s": null,
+      "settled": false,
+      "unsafe": false,
+      "furthest_x_m": -0.5262877376267882,
+      "mean_forward_m_s": 0.021722110046095262,
+      "peak_speed_m_s": 0.21165052716557695,
+      "max_tilt_rad": 0.017623413607157867,
+      "max_drift_m": 0.06120516919534014,
+      "base_contact_samples": 0,
+      "side_contact_samples": 0,
+      "ceiling_contact_samples": 0,
+      "contact_samples": 341,
+      "max_contact_points": 4,
+      "longest_no_progress_s": 0.6999999999999993,
+      "finish": [
+        -0.5316385961753889,
+        -1.1402885132015346,
+        0.31229393000936073,
+        0.00026023359181501205
+      ]
+    },
+    "rosbot-c": {
+      "robot": "rosbot-c",
+      "traversed": true,
+      "target_reached_s": 15.4,
+      "settled": true,
+      "unsafe": false,
+      "furthest_x_m": 1.1619152726470985,
+      "mean_forward_m_s": 0.17987393792060935,
+      "peak_speed_m_s": 0.17999100779766192,
+      "max_tilt_rad": 0.005642004461084128,
+      "max_drift_m": 4.0854148952718106e-09,
+      "base_contact_samples": 0,
+      "side_contact_samples": 0,
+      "ceiling_contact_samples": 0,
+      "contact_samples": 341,
+      "max_contact_points": 8,
+      "longest_no_progress_s": 0.0,
+      "finish": [
+        1.161915272644527,
+        1.200000001341417,
+        -3.015381945692397e-05,
+        -6.656271550746105e-08
+      ]
+    }
+  },
+  "kind": "tunnel",
+  "value": 0.215,
+  "goal": 1.16,
+  "speed": 0.18,
+  "seconds": 36.0,
+  "entry_ramp": 0.0,
+  "case": "skill-tunnel-low",
+  "seed": 42,
+  "lanes": {
+    "sduog-a": -1.2,
+    "rosbot-c": 1.2
+  },
+  "enhanced": false,
+  "low_passage_policy": "low-gait.onnx"
+}

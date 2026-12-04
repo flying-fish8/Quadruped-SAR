@@ -1,0 +1,10 @@
+{
+  "contract": "sduog.low_gait.v2",
+  "frequency_hz": 50,
+  "observations": 55,
+  "outputs": 12,
+  "onnx_sha256": "305bf55b79493c0caa0c7ed749b6cef13ada35f9ebe5eee9718fba96049a753e",
+  "checkpoint_sha256": "28ea8da319d7d852d33c00f354b89e05d40a3f765a90a74143e615a435ca531f",
+  "source_proto_sha256": "39c466bbfc48c6cdc50dfaa8417c1fe94879adfa2cefb1374db2436f59821d5e",
+  "max_export_error": 5.960464477539063e-08
+}

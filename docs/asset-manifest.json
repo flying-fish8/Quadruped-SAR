@@ -1,0 +1,2807 @@
+{
+  "schema": 1,
+  "ieee_commit": "ea41783fceac35277164ffd99f7102469f53a4ad",
+  "webots_commit": "c6793d8f7230a311c4bc2a3101d9f1a8bc0aa01b",
+  "files": [
+    {
+      "path": "controllers/sduog_rl/models/policy.onnx",
+      "sha256": "205a0bbf033d78d5a60f754808f0cba94a0882477ca1061b3a25be5d7a4d73c0",
+      "bytes": 1892839,
+      "origin": "SDUog course RL_controller/models/policy.onnx"
+    },
+    {
+      "path": "protos/Sduog.proto",
+      "sha256": "39c466bbfc48c6cdc50dfaa8417c1fe94879adfa2cefb1374db2436f59821d5e",
+      "bytes": 9731354
+    },
+    {
+      "path": "protos/Victim.proto",
+      "sha256": "84fe2fb5c5717d0401b0ea47d57a95f3976c21479f93edc3dc379c3667aac7de",
+      "bytes": 586
+    },
+    {
+      "path": "protos/ResearchStationDecor.proto",
+      "sha256": "ef45669184ff966ee87f5c126a1861f7a2b751c83d55c8092a771a31368aab0f",
+      "bytes": 7772
+    },
+    {
+      "path": "protos/textures/research_station/instrument_bay.png",
+      "sha256": "054aeaa4f3d3abd449a2525540c1c1943d9536c5529f8d58e4aa1782ff60b12b",
+      "bytes": 17021
+    },
+    {
+      "path": "protos/textures/research_station/materials.png",
+      "sha256": "b56c07dd859c30202e8e88827c401663092bbf7894070748b8bb3fb2be1cfb25",
+      "bytes": 13485
+    },
+    {
+      "path": "protos/textures/research_station/north_lab.png",
+      "sha256": "f797c6326c95158722609203f6c92729ce4b5b66d303f078e77564b5017b4b4a",
+      "bytes": 13447
+    },
+    {
+      "path": "protos/textures/research_station/service.png",
+      "sha256": "760995933111a1319b9bcc31b7500498f933fcbcdc02bbb71128d8039e042862",
+      "bytes": 11281
+    },
+    {
+      "path": "protos/textures/research_station/station.png",
+      "sha256": "63d7b9d26de9f3fd8ed627ca7120b6ebdca0af84ea1193eee7876d1e516851a1",
+      "bytes": 22100
+    },
+    {
+      "path": "protos/EarthquakeStationDecor.proto",
+      "sha256": "9363c2149b64331c4e1ae8abde9f9c753209528380326bbee547671e7417e7ad",
+      "bytes": 3245
+    },
+    {
+      "path": "protos/textures/research_station/quake_warning.png",
+      "sha256": "d12002ca9fc134fd404fceb8b1e1ff44d85539e3af37972de0e264b4029f9f86",
+      "bytes": 7942
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/GIT_COMMIT_ID",
+      "sha256": "b4697badd7fd1716adaa9bae7f336c2e3509b875925ca30ff58a2b022da8f6c8",
+      "bytes": 41
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/LICENSE",
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+      "bytes": 1073
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/Privacy.md",
+      "sha256": "9a15f9fd9d4c7b6dfc35f237f461863f84f8f73cf6189e330818a674d3828871",
+      "bytes": 2469
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/README.md",
+      "sha256": "0134739bf13939c22581b9a077e5dc1d0e65efe5399f069d171fce83ecfcafbf",
+      "bytes": 6695
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/ThirdPartyNotices.txt",
+      "sha256": "cf7342f7ba482ef715ae58f5f497a8d3564fa255164175aea324cd293c5701a0",
+      "bytes": 338538
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/VERSION_NUMBER",
+      "sha256": "e1c7e65a18da18a6d1673796e2f01affdf337744a3bd040a004a1df69683671b",
+      "bytes": 7
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/core/providers/custom_op_context.h",
+      "sha256": "c1f2a96c0de1978b0f2fbf60bf1b2d50c6412d487c1f5d68ac5ffa8e01b46ee4",
+      "bytes": 296
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/core/providers/resource.h",
+      "sha256": "7ee6117bffd2aad1f6a4865d88c0a2ae39964c757be0693b8569ac7000a1d13c",
+      "bytes": 360
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/cpu_provider_factory.h",
+      "sha256": "0de52d129c718c07ee71a16b4953d8d483df019746a11caad77a0650a2f4ed47",
+      "bytes": 397
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/onnxruntime_c_api.h",
+      "sha256": "573a117ae6b83ead7f53da6cedaa0d7b7d9cdb45c0ba4726bac9081e67696a82",
+      "bytes": 218187
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/onnxruntime_cxx_api.h",
+      "sha256": "1f5b8bcde589106bdf5f0e35dea25f8794bec1288d8aa83d875801b321cdf127",
+      "bytes": 111526
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/onnxruntime_cxx_inline.h",
+      "sha256": "45cb911ad364e61c038e3f01d324b27b15871e0c7cc80435007e4d3f5a70c43a",
+      "bytes": 81172
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/onnxruntime_float16.h",
+      "sha256": "6c4db3d1954b266c4febe413351af86cac922e3448538e7e452e51d646e56a4a",
+      "bytes": 17860
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/onnxruntime_lite_custom_op.h",
+      "sha256": "967e36eb375e975a3b88e599129394317f790a987f266d522fbe3d02c5211fd3",
+      "bytes": 62225
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/onnxruntime_run_options_config_keys.h",
+      "sha256": "730910e9e78af536d0a4a5a72d408ab793bbe232054a5a4596c8200e45f3c99c",
+      "bytes": 2806
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/onnxruntime_session_options_config_keys.h",
+      "sha256": "a8fb19e4ddaab339e0be13ac21f2644aa517184ffe8c327dd03128bf2a8cbdff",
+      "bytes": 18714
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/include/provider_options.h",
+      "sha256": "cb7206ffd06ba31b9f7e5f6089a6206f0c720c10c3adcc61db7f829c86691cfc",
+      "bytes": 480
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/cmake/onnxruntime/onnxruntimeConfig.cmake",
+      "sha256": "880b8c3ceae1ac013b7442b852ae4f7674a439803a2f8dcb875f5043913e62bc",
+      "bytes": 939
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/cmake/onnxruntime/onnxruntimeConfigVersion.cmake",
+      "sha256": "018e354deea52cb649ee44b7e90c9d3fd354fa9c8d953d37b0f14a473036da16",
+      "bytes": 2765
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/cmake/onnxruntime/onnxruntimeTargets-release.cmake",
+      "sha256": "6a1a2314e3000489af229918e781181b6930ed321448b6c73147bb0df60d24ca",
+      "bytes": 921
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/cmake/onnxruntime/onnxruntimeTargets.cmake",
+      "sha256": "6e16942df08d41b24bb712215375b6f818f12e9321d048532a454e480ecf51f9",
+      "bytes": 4226
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/libonnxruntime.so",
+      "sha256": "a5faaf78a37590d3fe640f887620e74f6022d34550172b91ad2131bf0ad77d64",
+      "bytes": 16559416
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/libonnxruntime.so.1",
+      "sha256": "a5faaf78a37590d3fe640f887620e74f6022d34550172b91ad2131bf0ad77d64",
+      "bytes": 16559416
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/libonnxruntime.so.1.20.1",
+      "sha256": "a5faaf78a37590d3fe640f887620e74f6022d34550172b91ad2131bf0ad77d64",
+      "bytes": 16559416
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/libonnxruntime_providers_shared.so",
+      "sha256": "3ea04bfcb26b5e0f3e8d2237de6cb7012f247bdb359b54622d12add00941a278",
+      "bytes": 14632
+    },
+    {
+      "path": "vendor/onnxruntime-linux-x64-1.20.1/lib/pkgconfig/libonnxruntime.pc",
+      "sha256": "e5f1b95a0128fc78af05676192277e813ab9b5bc98803b5dd708c4c411007b6d",
+      "bytes": 332
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/BlanketFabric.proto",
+      "sha256": "71d11ee030ca9bac6e2bf77d759a998000f7e48ac1d8de51aa7c17b245672fde",
+      "bytes": 1263,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "79b8db9f4de3e852831930813c58786adc3f0006"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/BrushedAluminium.proto",
+      "sha256": "d2a2cd1c15c69d62ae9add8ff79f413ae5177c12a981dcaeb8002a11cc04d4ad",
+      "bytes": 1173,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "96e90942af8f62a00ae3cbb364bcebcf9570d70d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/Cardboard.proto",
+      "sha256": "64eafe6633a671da6cabc098880d2d129ba001e8932c7fb1d15412ba7551d673",
+      "bytes": 1625,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "527e18c5deabac71a3fe6fa7121baf302b8858aa"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/CarpetFibers.proto",
+      "sha256": "0df408ee0a16915e4d671210940dd550af04b060410d61e87def5e9a729944de",
+      "bytes": 1687,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c923655deddec007ac2b7ed9246b78a4664b8df6"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/CementTiles.proto",
+      "sha256": "0dee4ab15e9dac95c075cc16a8c8ed5d39f1cf982d38cf674b6d04f7ffb7326d",
+      "bytes": 1242,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a4431a826174f38e5bbd42ef24a4d2152c324f24"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/DamascusSteel.proto",
+      "sha256": "d6b1800d4f70b9015112553f5216362af4631f962da53b0fedfd9a11f9365ff4",
+      "bytes": 1208,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a7e71d40bbe593de84157a142ff350e01a0e6cf9"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/GlossyPaint.proto",
+      "sha256": "ffe28363cb674d9d3d10861e8df9304e78c25154b146a5902c46b7b7b7aa7b38",
+      "bytes": 1320,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "cf8d5b2a653f110314666eaad90fdc56a9b8a367"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/HammeredCopper.proto",
+      "sha256": "07ca2b4f09894c5af25240a1ec94e87da72d5f6810be157b93886a2265864f32",
+      "bytes": 1224,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "928294d6d0405f510762c045198ace3f9bcd1d93"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/Leather.proto",
+      "sha256": "4d73e86b3fdfcd65083f2750fc718bb153ed9372901a18441b409ac457e02b14",
+      "bytes": 1850,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "579d2a8f01c5cbe993051ff5f813697bba575657"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/LedStrip.proto",
+      "sha256": "470581c0894f4a7e893c8cb9310536f925e983d960571100dfe81acc0d823051",
+      "bytes": 1441,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6d6788c53fb99d8d3206defcb67f05b7e8e82f56"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/Marble.proto",
+      "sha256": "0035f3026fcf73b9f60e1eb632daee35ea782ef8f0c95e98d75cae05882d4ef1",
+      "bytes": 1227,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "31a930eaaff9b70a86bccd671e8540b2a5d2d7d3"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/MarbleTiles.proto",
+      "sha256": "25bbb24fae1c9d193724e3879e903e77f6356123d46dbae4c0a9322d42ab5cd6",
+      "bytes": 1343,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8d3d45a458473ae8661063d8a76cdf1477b56dac"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/MattePaint.proto",
+      "sha256": "65911291cb96c9dfd9e43cd216fd4622fc077333c980f1a742c55859f4b51000",
+      "bytes": 1178,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c8ba018c9b20f9de38fc8b84289f57231f7c6b04"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/MetalPipePaint.proto",
+      "sha256": "c4dec74ea82dc7d774cf381b42631087749e856d8e1f0b31befb068841bb75af",
+      "bytes": 1234,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "414eaa3256aae063437f257d4ce7dfc57ca518cb"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/OldSteel.proto",
+      "sha256": "1e1b15289f8c4171284074f4c48c4ed269b4961a4a09bb4d1b1c1b345c311be8",
+      "bytes": 1223,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0078b7362c818aa26c54630c8a2e90784f8b646f"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/PaintedWood.proto",
+      "sha256": "f17d891125c38c0fb746b560447d05ba7d3a2780405f3882da0055259360a4f3",
+      "bytes": 1200,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0bcf172c674785f1dd9e82475bb0a67a5a6f3999"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/Parquetry.proto",
+      "sha256": "0a7d8f9a7e99908bc32c439f40204887d1aecd27a6c897d723df7b1e048c6785",
+      "bytes": 1916,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8f2ccbf67c1e6a03abd197e401386c12280f0504"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/Pavement.proto",
+      "sha256": "04db80c9e9c62bca5b9cd3d42e02688cfde4966e3979998511a4091d67bd700d",
+      "bytes": 1901,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d5bd1fb6252aaa1f0fd3ef0bfbfd1906cfb1a249"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/PorcelainChevronTiles.proto",
+      "sha256": "4c626fd73443bc84d7e8631063755a117e7bca9f77f35882a42ac428f8f69281",
+      "bytes": 1337,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "13d5812015ff78827ccefa7beda74218e1190f80"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/RoughPine.proto",
+      "sha256": "6c1e4598bd1b9d418f2a1124c44c5bd755cd73d9f953ee1bd3d4f1319d302c45",
+      "bytes": 1376,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "611138448f4d45e7c930e04698d7df5bf442b214"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/Roughcast.proto",
+      "sha256": "8fde202185edf87c0c7e85725d2740a61fb6a331b58a2349d0e180a87f49b291",
+      "bytes": 927,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f589538339489bc5c1232c082eaf8de2a341b0f2"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/RustyMetal.proto",
+      "sha256": "81c282cfcdb0edef2ae5b86e72226333e64d19eb7f07918690441f1441d59499",
+      "bytes": 1859,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "3616b2e6e7e6714e21ae3fbe8b416dc9ffc3e6a5"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/ShinyLeather.proto",
+      "sha256": "bcfa697f09eb2d7275675dbb6b5d4828086ec99ae77129dcb8a3f36aa259a13c",
+      "bytes": 1490,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "004f3efaf4534dbc4f9b778f323f7a9fb9fc6606"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/ThreadMetalPlate.proto",
+      "sha256": "a09393c7d6eefa5f033fe478dcb2b416c3f49274c42ec07ce725f643a5522512",
+      "bytes": 1861,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7653d7f1055042b1b7e8fa2d3498302579806582"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/VarnishedPine.proto",
+      "sha256": "cdc57c3ac49138b50fd53d455ee8c16fb95068d84e048d0b706b751ae1553f3f",
+      "bytes": 1517,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "84458a622fa896f4cd1211532ce1a8178237ec60"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/blanket_fabric/blanket_fabric_base_color.jpg",
+      "sha256": "afe41f19411a30d1dc632d565a9325d1d961665f7d3b4e2858140fb6468a4ddc",
+      "bytes": 541045,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a7960351b52ad47266f9d2973e218340109918f7"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/blanket_fabric/blanket_fabric_normal.jpg",
+      "sha256": "21c9ddb386147b4c82a9ab2dbeef1aa60ffcad9faa71834be9c9a3d56a2f561b",
+      "bytes": 538317,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "bda05e51a522bf313d3e8a3a978b78a49a525f01"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/blanket_fabric/blanket_fabric_occlusion.jpg",
+      "sha256": "68bd7c8cc9d01157d758793ca4cb08824899c410e03eb862d7b88e6d5e1bed01",
+      "bytes": 462652,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f3225b05680ecd57cc334d053e1a0e47904c0538"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/blanket_fabric/blanket_fabric_roughness.jpg",
+      "sha256": "98abf8fc5609a9b1336e089e0a4f916588cde8e0c12029aed5cd37b4ec92cfb1",
+      "bytes": 450885,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d3cefb0a0c0a78364f7b6ed9728ac35eaef10d28"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg",
+      "sha256": "02ac2298bf255e55b66e90f329fa3437b4460982bf14277640cbf17307c478f1",
+      "bytes": 70835,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9c7aabe5e0145342c0bc226cacc688596c99ea3b"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg",
+      "sha256": "e184e5b17cce514c5afa9efacd020d07f69da6caf20670220b2d46747e8c2e6d",
+      "bytes": 246675,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "59089111bccb89678cb81dd8a4d37d2db9979d6d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg",
+      "sha256": "b5bc119049432c574651c0a90b3431fc7ab9abc5688e34d31a77ae89d53fdb16",
+      "bytes": 156559,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d6d5ba1f84bb6e79d3157269268368651294b915"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/cement_tiles/cement_tiles_base_color.jpg",
+      "sha256": "4fd3d816885d90a7090f44f719dec94c94e6c0a0281e4e43edc02264172abd06",
+      "bytes": 275266,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "baf4b434f52913d4445f4dceec589ada797ae0f3"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/cement_tiles/cement_tiles_normal.jpg",
+      "sha256": "9bd3ce50373650eb4f68f2e31e5159c5aa32c7fee0986c9d70d54e2564e05aca",
+      "bytes": 56263,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "319d3838d9cde9426ec245c5cdefd25799058244"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/cement_tiles/cement_tiles_occlusion.jpg",
+      "sha256": "54e62457eb7e3afc5abb2965533a058ca74e6ae45b2d5d0a6e2600c548a35438",
+      "bytes": 52892,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f19d9a8508e92ab6254662539e9d04b3cb39f960"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/cement_tiles/cement_tiles_roughness.jpg",
+      "sha256": "449e3e0090ac05e2078d2d1fbbf72ad14920ea1e706f440ed88e8db301f4ee75",
+      "bytes": 374299,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "93846ac2ccc60b98c8100489282d5ca4c46b93f5"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/damascus_steel/damascus_steel_base_color.jpg",
+      "sha256": "43f3e82243307e5faed5541cfe53c6541b7e7dbf574e7f37c09be90e89a76f69",
+      "bytes": 611135,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4e312085f12a3a708326d458da4f3e25dd723a6f"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/damascus_steel/damascus_steel_normal.jpg",
+      "sha256": "8bc921cf01fc7026c2bee8e4760ba954babf577cd123124e40844e87cabe8796",
+      "bytes": 30291,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "02435eb5cc54580d1d4d5c09f21d16976a60694d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/damascus_steel/damascus_steel_roughness.jpg",
+      "sha256": "116d396cb0a7e14800b24c3563ba1d693a910b9c59881ae310429a8a48f02f28",
+      "bytes": 190482,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "3bf6759835b4d705873498ee356adc7fe56af886"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/glossy_car_paint/glossy_car_paint_normal.jpg",
+      "sha256": "08034a3cd5a03e5532c2731ad2ccec87e30510a693156060471e6416f90d2f90",
+      "bytes": 82612,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "242a8ce1df57b5047a97007fea2829104d29168d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/glossy_car_paint/glossy_car_paint_roughness.jpg",
+      "sha256": "4a4eac37b077adf22ce3eebde87911c419bee99df20dbf668d465df35943b5a3",
+      "bytes": 1253127,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c8715fa79ddec1f3522f81204683022677f1f02f"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/hammered_copper/hammered_copper_base_color.jpg",
+      "sha256": "1d978b8149f62092ac4dec74e3ed6df66fd4c5722aa5a0d1760bcfd3f7d5ff97",
+      "bytes": 158506,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "438512e852fda6f4d002b64e3b6c21a2bab88670"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/hammered_copper/hammered_copper_normal.jpg",
+      "sha256": "e66ba4a4b56ff8552a701deb1cd992ab9e3ca5bd408da7c1538c817ce29362c2",
+      "bytes": 141844,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6cbab84b9c79377629dfcaab644d5cebb8acc868"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/hammered_copper/hammered_copper_roughness.jpg",
+      "sha256": "3dd40f15291b83bbc4b11bb1cc5d303da91f9b8d7a328bf0586df338fb7285ac",
+      "bytes": 157599,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "097695ad7121e7dc4469a2f8fa7c0fcaa79664a6"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/leather/dollaro_dark_leather_base_color.jpg",
+      "sha256": "a94c6d8b3c2cc2055dcd3c62a66253b280290e1c3f433e63cddfc9bf7823a226",
+      "bytes": 195961,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1419d73144c87fc06ae8d023838dd5c951f08fdd"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/leather/dollaro_leather_normal.jpg",
+      "sha256": "e0ef8e2c1e35820c8d65e35da0fa6c38da313b8089307eca6730aaa7035c490d",
+      "bytes": 407616,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1c26a2ee8a61019e9e523966216875f4ae53400e"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/leather/dollaro_leather_occlusion.jpg",
+      "sha256": "52232b1b759fca05dc2eb9a7bbdda3cd42ba9f3644befab8c05c5541978e3c1c",
+      "bytes": 230198,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "56da14223d09adba322670a811fcd0588d51da1b"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/leather/dollaro_leather_roughness.jpg",
+      "sha256": "1f849377d1610d3229001dbd3534598956d5b7ea5d18ff3b2e3a25e923815bc4",
+      "bytes": 403856,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f6837e558f8f6a6e15d6f6be3624e5e2a1e4dbda"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/leather/dollaro_light_leather_base_color.jpg",
+      "sha256": "d94a68cdefaa08fa96822e3df826c01852b3c70a3728d351915e81d500b6fdb6",
+      "bytes": 239340,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "33806d9f00618bd847f1a0f23566135c668c1201"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/leather/grain_leather_normal.jpg",
+      "sha256": "71c0878b26e9c8c4a967af783e76750df7dbd614ff4937fc21bfc516866f20ff",
+      "bytes": 37807,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "52daa494c9a7cbebc68ff1c73b22c0d428904774"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/leather/grain_leather_roughness.jpg",
+      "sha256": "d5b1d86de3f0e39e62e7dda20afdadd2d8bceb326d8543b277c83f84cdc2c1a7",
+      "bytes": 12689,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9ff8ae515f05877df9bfe782909b793642e095a5"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/led_strip/led_strip_base_color.jpg",
+      "sha256": "e632cc082e93e3f5837525ea3cf12f61de6a2dbdb0db138693bb53f76d4ee3f8",
+      "bytes": 23004,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "24772034c679b9c945ff559ea9c8ce16fb4457ae"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/led_strip/led_strip_emissive_color.jpg",
+      "sha256": "16c48bb0387011fcec696f54068d237fccaddef3e8b1b50383f9a7f719c62515",
+      "bytes": 12935,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "defd9c41655aa00afbd8603dc7f9d093763d79b7"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/led_strip/led_strip_metalness.jpg",
+      "sha256": "d18558e1a41043765b21f407317e71a3171570f0064b7482d6de5ae231dbe2df",
+      "bytes": 15546,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e09c59c9c4339f8a7f295806f5725cdc1ecb7965"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/led_strip/led_strip_normal.jpg",
+      "sha256": "90792fc3871b620c833b27e772467072af8765a12d7a2b201b885ab054f79303",
+      "bytes": 15690,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f1d94a9bc0bec7a9c56a44f02cedc1181356be3d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/led_strip/led_strip_roughness.jpg",
+      "sha256": "5871fe9e63f0a75c2a7f1402770175c6ef219fd69bd44010597923f101aa1560",
+      "bytes": 16940,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "458243ed81ba5d72b7edd223c2a4a6b0ddfe4c31"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble/marble_base_color.jpg",
+      "sha256": "4fdcac4c4d968a86c8342debfe4e7e97dcf45909b8d4d4fb917af5d923afa761",
+      "bytes": 368794,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4816fe3348698a87c7cb7d55ef0aec8eebc90b9c"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble/marble_normal.jpg",
+      "sha256": "180aa3357e7c0f4c9ff5b702233b6a0036a9fda60505466854f4c42c819318a6",
+      "bytes": 140807,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f645ee29a4503897b4c3ef23c3aad04fbac03a6c"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble/marble_occlusion.jpg",
+      "sha256": "2de81da6c288cadc63de555b2e406bd5ffbe311819df08e90cf4a37197f78371",
+      "bytes": 44807,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "5d2b92025a0aaa62111faf0a5af90ca8374709e1"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble/marble_roughness.jpg",
+      "sha256": "856dd580e5f2b8c4edd365dd497af9f506358de65a24c970db024fa1facbd4c2",
+      "bytes": 87011,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "031532a1f5ffa4769e877393e72926390520cc6d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble_tiles/marble_tiles_base_color.jpg",
+      "sha256": "14a08d3cd11242067d559f68788722e575b9b220e0539cebdb96d6c075299d5a",
+      "bytes": 272160,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "347af8c903856688533eb9667e60eaa05cc6a7cc"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble_tiles/marble_tiles_metalness.jpg",
+      "sha256": "ec3d8437b0e68b23eeef65a3207ef1117832ed546ef0ae93fee544c9e03347d7",
+      "bytes": 113197,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "21cbd5a71322c10baee79b7a2ea510d827f44961"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble_tiles/marble_tiles_normal.jpg",
+      "sha256": "f5380bdd255938685e7545fe95919be6043d255081c6c1b91fcafbc4b0022c6a",
+      "bytes": 60143,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8c392947c3858989078b109c0d47f37be3fc3fea"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble_tiles/marble_tiles_occlusion.jpg",
+      "sha256": "bae10d3a29d4e98f07032a18422ad186695372a83c8e6361fe162d0cc032ad43",
+      "bytes": 27454,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "366c4e16f5937dfb19eb15c938a6374844d76357"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/marble_tiles/marble_tiles_roughness.jpg",
+      "sha256": "f605a063429ee19eb478eb4b2abe406b1d48d5a73cb192d22baf8aaa14dbd4a3",
+      "bytes": 151491,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f085d54f9fe135de41b401ec0017a8138658d73a"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_base_color.jpg",
+      "sha256": "c2364d95b565f27664f09cd06878497e86d8a5a147c43ca1636fbf3a81f2c305",
+      "bytes": 917859,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "938e4dfb17d1fcc66d54c525959cf86314659cfe"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_roughness.jpg",
+      "sha256": "0369c04c58d217621de852dad09c5d6e0c0fc2e99797853e28632811eb4cf759",
+      "bytes": 405812,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6d0e3663415f902bce852403d43ea21c8c539029"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/metal_pipe_paint/metal_pipe_paint_base_color.jpg",
+      "sha256": "d1c07924f32a8cffe9d8b7009abdfa7ead5b707f935dcaf04f8a59689bbabfc2",
+      "bytes": 116305,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "360db43a0918957d277f277513fdcde627717741"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/metal_pipe_paint/metal_pipe_paint_metalness.jpg",
+      "sha256": "496f199c4eca9f3f5473ad831a21de919213049d5cc16b3a4f70136261086959",
+      "bytes": 338452,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "88ab8f04b3209039b93e29a5030d511a53165c8e"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/metal_pipe_paint/metal_pipe_paint_normal.jpg",
+      "sha256": "9680f0d1e1129b4f71044e1ed3f3aea51dd9530f773a3f7fdd2e67bfd70cde2f",
+      "bytes": 730952,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "76f5ea7da3745d9c6f75fc4d470691076b6d1670"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/metal_pipe_paint/metal_pipe_paint_roughness.jpg",
+      "sha256": "3e14cdfd8885fea2ce3e610f02321467373857e8acd3cb0d5916670e48b25e79",
+      "bytes": 63654,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "12ab611230849fa338b05598f6b44e114db723ae"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg",
+      "sha256": "3120de02aaef5b5b80f9ac52b3986f0b08f2e4637e991c10110b09bc1562b6d3",
+      "bytes": 630,
+      "origin": "generated-neutral-texture",
+      "upstream_git_sha": "b3b5e9355731ccec104aff34d6ee4a9e654647b7"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg",
+      "sha256": "de80c5afea7a1f445f0d2bc7f83b3757f9eb616b0f6fcd59675d56882fc653c4",
+      "bytes": 1843958,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7f4e5b9348e42652a2864eabbcf51fa097e3c324"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/old_steel/old_steel_normal.jpg",
+      "sha256": "7b62dc4ae5bd2fc4c297157c463c2836fd1ea1611e743c680f33c725265ef435",
+      "bytes": 231404,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0fb445e76ffa8f528d23c99c3c5bcaae3822fe47"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg",
+      "sha256": "8397d0de9496e78ebcd7b218b4816d5d8fa383c9a9f1765d931fc0df5932b0b0",
+      "bytes": 1736013,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "43c5e44bd10155725f4c71d4ec3cb556f526402c"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/painted_wood/painted_wood_normal.jpg",
+      "sha256": "cb488cb9934bc5b3efc1bb567f866fa4f217c9aa4f8af9ffc606bddd33cac59e",
+      "bytes": 1131422,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "dfb3ca9ec78e27b50b27b63cbf14fc6116931740"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/painted_wood/painted_wood_occlusion.jpg",
+      "sha256": "e87fba28da2b3afb57dd3fa8e7490601b868fb596c75c23331f257194b0888ab",
+      "bytes": 937580,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "db1bfd6a13f1c0f9a11fb91d08ab6b3c3e1a6f93"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/painted_wood/painted_wood_roughness.jpg",
+      "sha256": "73a7f09bd0dac381f32cc662b887d53bf361f418b91b212ec8b6c17f8a2f49a0",
+      "bytes": 301740,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "80f6798b405e5c7f3e234a4e5bde6ca38ee4c80a"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/chequered_parquetry_base_color.jpg",
+      "sha256": "e8743835bcc4919913a8c08269e8966d206ac55436043d307a4c652863d6f9fd",
+      "bytes": 2128463,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e14a50cafa209e5e9c38397be490fd4dc548f19c"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/chequered_parquetry_normal.jpg",
+      "sha256": "a6b0afa30a90f5e81bf2122ae945e4644b3e48a77f39ea2e50a13293aee06173",
+      "bytes": 1771537,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "77a054c938850b2a65712a3383dd644bf37b029a"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/chequered_parquetry_occlusion.jpg",
+      "sha256": "ed8035831dba336f506ded7a64e6aaf20ed41bfc9c58fb6d5bd63536bc7867e3",
+      "bytes": 1117326,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c08e9439895c169b1a9e79c1b366b210fd529e8a"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/chequered_parquetry_roughness.jpg",
+      "sha256": "a4ff9820d8e1fdfff9d5facb0df650bfd528537d36b52dbd8f0973c5cd5601db",
+      "bytes": 501000,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "da6a2b8a6751895509fea385393387a84e47f208"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/dark_strip_parquetry_base_color.jpg",
+      "sha256": "d72b8cb01820adab89bc7a31818422fbb35b3eab9813794ee89ccab146ffe145",
+      "bytes": 831747,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "40958e1614ca10044cbd59caad22067b8cf99709"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/dark_strip_parquetry_normal.jpg",
+      "sha256": "8c4ede164ebf4cc78360afce8df27bdfe406c24ab606a9a9342b795170ba362c",
+      "bytes": 1723388,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "45b4b536b05bbda531efa32152fabab4a6ff5760"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/dark_strip_parquetry_occlusion.jpg",
+      "sha256": "56b5fa67b345673d580005a77777ba91c92e14804bbe9840abc0e7fcd9d24905",
+      "bytes": 476640,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b63f9294fe84c81b0c4748460a3cbe37c45b3c6f"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/light_strip_parquetry_base_color.jpg",
+      "sha256": "f0b9ef441d33e1e7ab3a9c2a8f97fd21c24c16c2ff22f5b1c4e224930ee0aa7a",
+      "bytes": 457663,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "5ae8bcf81712befa1e7160f36bac89f26ba35304"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/light_strip_parquetry_normal.jpg",
+      "sha256": "1b8147f4ef0ed2c926de547319c2ee4b4a6971c66b9b28fee55e71e2ceb6819b",
+      "bytes": 54279,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "155b204a1e5316a83f5b8e86807336b30300db1b"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/light_strip_parquetry_roughness.jpg",
+      "sha256": "2e65ecb750d355052fea181a5bf62f90d71d08dc3ed0066a869db3f03a6ec140",
+      "bytes": 287114,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1b55f23c4c2051b2b2713f45776b5f1638b80096"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/mosaic_parquetry_base_color.jpg",
+      "sha256": "28f970434f3046cdac21ca123665a9cf83220f83cb5708b7720bbd6bc979eb77",
+      "bytes": 313706,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "441714f9a2e0344e3d1551ead32fca63534be38b"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/mosaic_parquetry_normal.jpg",
+      "sha256": "e43a944eb9ffb263eb36495550b6098fda018f36c86b14810f596cce169875bc",
+      "bytes": 112786,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "3f58be836b915d16cd4ff34a808918466356778c"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/mosaic_parquetry_occlusion.jpg",
+      "sha256": "483ccc321cabb13b144b6f1552915c50028fa8d65f475466f9ad76fa7e6f37e3",
+      "bytes": 177565,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "109a21e0e2ba03da8b9d79632037ef9c0b1882ed"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/parquetry/mosaic_parquetry_roughness.jpg",
+      "sha256": "c69c1cd3044be3fc3a2561f97f961cbcd7c3fe938502cd829a4980549ca4f8d1",
+      "bytes": 226727,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c57b86eab513cde48deb0654a594b86309e83d0b"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/black_stone_pavement_base_color.jpg",
+      "sha256": "c3373a1d96479e7da3ffb4c3290e243ee31b958e060426789ef48f3aac772c18",
+      "bytes": 342514,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "43e6e2cd1b90b8028292f99cee0af704fd9cb00b"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/black_stone_pavement_normal.jpg",
+      "sha256": "ab7d1a68410d562217601c8282b6a2e507a3f0af5523437bee9bfc445cb15b45",
+      "bytes": 598732,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "eb726931e5b984e9cc726a33691e743583abc96d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/black_stone_pavement_occlusion.jpg",
+      "sha256": "78d3a52f1c596dc9129b4bd69e19c13e092e851cc4bb9a05e1847ed155f838ff",
+      "bytes": 451390,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "420efe83769ef3a0fcbdb5a6dd9c2d9d8c00e4b7"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/black_stone_pavement_roughness.jpg",
+      "sha256": "552052da3819e66d306559cf3df91688f13999b140f093df1cfa6bf468bee529",
+      "bytes": 610415,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d569d0ece01faa6af75c711475df13bbbeec82ea"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_base_color.jpg",
+      "sha256": "b1ae12c02cdea61df4abb2adaeceddd710cb628692456c7f5f2d224d83bf8a90",
+      "bytes": 163763,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "073f408c3502c15452253ecb24c0b19ac7f5e908"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_normal.jpg",
+      "sha256": "f580db9ce1afe6e6e29e0c2fb0cee974f2fe2aa5fc62fadb48422e8200800614",
+      "bytes": 341132,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c4b9e1f96c6519eaf5b8f714860c018b49b5341a"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_occlusion.jpg",
+      "sha256": "98c602b4c9186d9a07fcbeadfc7c015729d378cce8e889e803dbc70fce0ce2ac",
+      "bytes": 156977,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "42fc6dcd7f19afae80375377d5d80d3cfe0eeebf"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_roughness.jpg",
+      "sha256": "3b37bceef8be84a5979cf5633f106fbcab3b9f5ace095b5c3353733ce2f092d5",
+      "bytes": 225297,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d08a6390760ac0e8f6ff40ac1dd48fd2828563db"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/braun_stone_pavement_base_color.jpg",
+      "sha256": "053290eba26d7ff23a8f1d0f74c8cfa7ef02f26428cd8cc046f8b8ab9bcd8091",
+      "bytes": 283462,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7f73e9b6d64e2f879f54a57a97edc9cb1584f2b1"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/braun_stone_pavement_normal.jpg",
+      "sha256": "6dba9e9a49b9269b712388acf3a124b26a17a72b5c104d853891c20671a3f68c",
+      "bytes": 358944,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6371ff46c04c6ece383c2b10f0e637e8521cc086"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/braun_stone_pavement_occlusion.jpg",
+      "sha256": "ad9af96701fb167a604a8a96929202f6c0ab49ab0bf56d247783cec960035450",
+      "bytes": 92950,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b7780155a320449e783164ce389e92b1794f7a55"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/braun_stone_pavement_roughness.jpg",
+      "sha256": "d7a18f100f13ff71ed7d7bc8b61c63f797649e022820db4b769460d552456fd7",
+      "bytes": 187090,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "bae1f4292ae97be6e5e197148cca913e7bbaea46"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/grid_pavement_base_color.jpg",
+      "sha256": "bacdfe2e9b28a3ca77d0de85e9b87f68c70d1bc3c40f08273e5ad741795393aa",
+      "bytes": 2183822,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b5cf166b74ffc885396f6bace955de98daffe290"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/grid_pavement_normal.jpg",
+      "sha256": "2835d5ce098e50e7daef4c92558d8f13dc72e842ae9275f1db099f9c7250ef5a",
+      "bytes": 633,
+      "origin": "generated-neutral-texture",
+      "upstream_git_sha": "3b858344d8023475048d8d3f6aa92438d6258e8f"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/grid_pavement_occlusion.jpg",
+      "sha256": "2bfcc0bbb97363908a23a31cce6eee5374f90a8fd5298073f05c1c9d82a64bf0",
+      "bytes": 127184,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e63b6b6f9fedf787fb0c1e45306d22c982180691"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/slate_pavement_base_color.jpg",
+      "sha256": "4da9717166cea523811c929b597a642924939fb6a846b6520d408262684d13b8",
+      "bytes": 209818,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "fec9a06beb5cb7d102bed40f8d4e046a9b417560"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/slate_pavement_normal.jpg",
+      "sha256": "fbb8e5c322e15b7f3d2b0bde144aa6de4fe36093d250019589cd2b0e11a820a7",
+      "bytes": 361470,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f86be0ee0fd9fc163e274aa3c3df2ea9b24fe934"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/slate_pavement_occlusion.jpg",
+      "sha256": "baaed662adb4d5f7e0eae5ad4b01f38f99142b9ff394fbdbb488478be3044b05",
+      "bytes": 215234,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "aded5b91792d72980bff1acc7d520cf1e7e32db8"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/slate_pavement_roughness.jpg",
+      "sha256": "92cd6883651d47d7b3d41b4361134efb11fbc0e83b1d287ed33c0b8a6e2c6f07",
+      "bytes": 381510,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "66ccdd565027d85b0c5c76320c5ac5c5dc5d5b3d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/tiles_pavement_base_color.jpg",
+      "sha256": "71ef5f764eeaf5cd5e2b9a2ef09360d04f2977d34b79972da0b10714d83fe75b",
+      "bytes": 274633,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "608269a37963a0995368994476a322bff9d070a2"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/tiles_pavement_normal.jpg",
+      "sha256": "e806d962a3dc797d4d8e0ca9c416bb487ec93a0780809fe18747c42c7eab7b02",
+      "bytes": 98678,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1e0f65372ffeb399b8bd70db6878182f1c1e7694"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/tiles_pavement_occlusion.jpg",
+      "sha256": "6064df29ebcac4be2773662bd1fb099b8fafaf8d8edb309e8357ebfecfc0671b",
+      "bytes": 127006,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "68630e4abe18f53e042700d58093523b5fa105ae"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/pavement/tiles_pavement_roughness.jpg",
+      "sha256": "380da4a2e73be712d577485fb91f67237514ef5c519ba5a43e32abd9f75e6990",
+      "bytes": 229173,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "edc6e3cc43d81be7d9254be6f1c83a677184e1d9"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/porcelain_chevron/porcelain_chevron_tiles_base_color.jpg",
+      "sha256": "4c9cee9b5415be735fe185d3a1aaa09e6ded2b7b1f38ecbf64083af9558861f8",
+      "bytes": 394977,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "63c81076ba79389bf406e0f4bfbd0e19797eb889"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/porcelain_chevron/porcelain_chevron_tiles_normal.jpg",
+      "sha256": "25e0a3f0b470f7eed89d5de75e1e9161f34daf4cf2422a090ed287f49f407913",
+      "bytes": 96904,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c713cc8a50c066f7dd2a725adfc601adb2989142"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/porcelain_chevron/porcelain_chevron_tiles_occlusion.jpg",
+      "sha256": "2bfcd92a814c20da93542e69873c3aa1fbc7eedbc6a70e915182fa1cfbca47d5",
+      "bytes": 217070,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1065b77fed27783d34896c9a289b411f8c70a6ef"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/porcelain_chevron/porcelain_chevron_tiles_roughness.jpg",
+      "sha256": "484287bb172f107b328e9e4e868379e152c826813a7abaad8c44bd7124a2a3e5",
+      "bytes": 347824,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b4fc581695caab370daed3e854ba03477af853f3"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/rough_pine/rough_pine_base_color.jpg",
+      "sha256": "d790ac7e3d1c22191773a8d2dc0b257ad32afe429c875d9679f6ce6e9a17fb2c",
+      "bytes": 228023,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8d273dce1107585302ef0b42fd4201ce5cf235a1"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/rough_pine/rough_pine_normal.jpg",
+      "sha256": "95744dc62bff411f932d296dc4de53b2669d16c0264018077cd15bd457685468",
+      "bytes": 258657,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "5a47993710a01425c2464ee6dde8fef52d3f19ba"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/rough_pine/rough_pine_occlusion.jpg",
+      "sha256": "c3932440595b0c37094075ffc85bb71d52b96d20d9a69fdaa8a05d0914eeda5a",
+      "bytes": 59377,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6cc336d215f7b6ccf2c4f5decbfa34aa98e4ae16"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/rough_pine/rough_pine_roughness.jpg",
+      "sha256": "012ac9da61616873bda1e2afd697032ca756240d4f37fb2f92c3a5ded7cebb61",
+      "bytes": 501204,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a0804bb3ad6827f301081964d709b92853ea8cd6"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg",
+      "sha256": "8fef4c4fd8cbd37e1d6b68918630cca0d9b50f6d298293c4c28dd1e66a603c5c",
+      "bytes": 1845498,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "37a0fd827ece84cfe01e11e4401c470c1f825c30"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/rusty_metal/rusty_metal_occlusion.jpg",
+      "sha256": "d7e74a700ddd873f9cf4f6ff1884b5729c0fae614b449adc50d054425b8775f0",
+      "bytes": 112079,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e696b0fedf25dd400250f77ac4ee86df6786ae10"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/shiny_leather/shiny_leather_base_color.jpg",
+      "sha256": "272a86d1bd2066da6f5fdb20db14575ad1234856c480ac30895bd84b14167d74",
+      "bytes": 231554,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ca7ca01dfc590e24a196d25c51dc9fb038fb1e39"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/shiny_leather/shiny_leather_normal.jpg",
+      "sha256": "3ff1d8311cb440f54f28f2fbca8d95502073786d3edf47932cb3125ff512a9d8",
+      "bytes": 225363,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d6178c59eb1a916147a624cd8f930154dba4693b"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/shiny_leather/shiny_leather_occlusion.jpg",
+      "sha256": "14daa9243673552e341df92d5ba1a660de620eab147548350a66eb5606e0ff50",
+      "bytes": 119675,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1f6d2e72abd0c9a179109ba4f152ed8a51336197"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/shiny_leather/shiny_leather_roughness.jpg",
+      "sha256": "b1ab7293a1782216e1cc0065627da1353539c14a50ef71df062067ec6f4a2278",
+      "bytes": 331385,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "77b9789ad229c5d94e2f1f074b7b93cdf28a7335"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_base_color.jpg",
+      "sha256": "a3441fecb8d8f5f0c2bdcee701641ffbdf4127c1c4a2ac771bbe7d8b5aee6976",
+      "bytes": 243507,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "31cf7306d543c4820b721d79f2df427196c3b41f"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_metalness.jpg",
+      "sha256": "191a19d1fedf7c203b1a575bbc774062200d26a8581cfb960a7bc5889060dc32",
+      "bytes": 200424,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e397fe169c6930146c0e4f02f5000cdfb84984a7"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_normal.jpg",
+      "sha256": "f29f300e74a6ce274b17388b5992da016b0a960cdc26d2432c1f68cee866d538",
+      "bytes": 287554,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9cb3e76d9973b2bd6156c5fb0d31377fe9a01b40"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_occlusion.jpg",
+      "sha256": "070960d3b2a860d9d90e0d4be79cdef111543a69aff16f06676aec6da33e698b",
+      "bytes": 221456,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "cf2c090affa4e5a709cee29779bcc8aa4661b7cf"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/oval_thread_metal_plate_roughness.jpg",
+      "sha256": "bfdb1a9f9e2ff71b44fbc4243078f26f33dec9f3838ee6e1ac8bb808caa20f98",
+      "bytes": 247540,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c09f03174e1aa73d68b3f2712cab00e409d61834"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_base_color.jpg",
+      "sha256": "c7a6166f71552a3031b835abff77c451ad4de141624bc7f7a9f718b266f9ed1c",
+      "bytes": 406712,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "deee300dc1349e5f62b9b1d9a680e405bf4db770"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_metalness.jpg",
+      "sha256": "7012cc4352d55fd50013b3acea4c1df8bd2bc13619892583b6e9d32ce1042053",
+      "bytes": 348704,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "65b1e16e14bbdb0e0eb0ab590895b0e619a6f80d"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_normal.jpg",
+      "sha256": "8056f4bc52f7544a54ceecd28934045cfebd2fa6c275763cf4516f4078997bb6",
+      "bytes": 431350,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8adff7bd71f46985781b613f82b2f986b8e80eed"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_occlusion.jpg",
+      "sha256": "a1422bdc3c498b4c818a4ab6a550237f4b929d3e6a700002fc1c12f72fedf959",
+      "bytes": 278928,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b81ae156aaf4b56a6a0fb4341eaaab1ede494537"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/thread_metal_plate/square_thread_metal_plate_roughness.jpg",
+      "sha256": "9d0abe7ced0e3f3548bac997bd03288d9eba9fe312d5069798353c4b90a33c26",
+      "bytes": 467808,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7ecc31f7dcebfa7e32f8dcb326635d7192895794"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/varnished_pine/varnished_pine_base_color.jpg",
+      "sha256": "0f9620440d38e45f36b5fbbfbc250b9516ac16b31d88358d60b4a4073749bbe4",
+      "bytes": 2174576,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b6f37d34c8983a3ac0100322173728438b6bd750"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/varnished_pine/varnished_pine_normal.jpg",
+      "sha256": "9e74a1cd669cd35830484e0837777f5fda0f42b24bff191ff9df0a1cd866eeea",
+      "bytes": 3248707,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "588bfc154eff65976226e187e359ef0656ca6701"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/varnished_pine/varnished_pine_occlusion.jpg",
+      "sha256": "cc391f9b958d5312a5ad6f59f28b0157fea8fe5acfefa252036f4790677bbed0",
+      "bytes": 2621676,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "13bc193a449e41a2d87efd54dbf5362a29c56049"
+    },
+    {
+      "path": "vendor/webots/projects/appearances/protos/textures/varnished_pine/varnished_pine_roughness.jpg",
+      "sha256": "3809e0a7ac5d678323d499d0e64f04fb439f3bb6514c6306e3b6ed5476066cde",
+      "bytes": 2312273,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b4249987959dfee22a1d0736e88c56f7c926382d"
+    },
+    {
+      "path": "vendor/webots/projects/bounding_objects/protos/PipeBoundingObject.proto",
+      "sha256": "3dd737cbbd667d65e96b5c0bbf0ac4b62254b8dfa318aa47b32e7d04c4a4a2c8",
+      "bytes": 4672,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f7f9098f1380081d175330b2f716e98f311e1e55"
+    },
+    {
+      "path": "vendor/webots/projects/default/worlds/textures/asphalt.jpg",
+      "sha256": "0824252e232319981d7a24bf1a60e7426f14ed8bbdea06a25f4ecb3bfa8ebe44",
+      "bytes": 18609,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6027cbe7c11548bb2c7a82189d1c0b6f48888b0c"
+    },
+    {
+      "path": "vendor/webots/projects/default/worlds/textures/checkered_parquetry.jpg",
+      "sha256": "df4c127c2bfb61373ee3eabc48528e473f5b9ec31108200efb873dd3712999af",
+      "bytes": 230044,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4a7d59cc8222db2a3ad6dc612a58d17a2482effe"
+    },
+    {
+      "path": "vendor/webots/projects/default/worlds/textures/ladybug.png",
+      "sha256": "4558f733e3af905e9df206b73aa5c1ed2e793fd206ed7005d614ca4a78967e89",
+      "bytes": 282483,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "da0b90dbd6c58212ac4a915d56704203efb58a1a"
+    },
+    {
+      "path": "vendor/webots/projects/default/worlds/textures/roughcast.jpg",
+      "sha256": "e22ef434e583cbe1614905a3bcdbfdf8c26a96a4f316874829d449b4799cc640",
+      "bytes": 48532,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "91def7d4e8e4e95fd0b4cd96a843c67d640cecf0"
+    },
+    {
+      "path": "vendor/webots/projects/default/worlds/textures/steel_floor.jpg",
+      "sha256": "7226d5d3463c4ba63fab16e859dd2531be90c24272dbd4470ef2d5528174c816",
+      "bytes": 22584,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d06cd151cb00664ec986d2b547fd257c203d707b"
+    },
+    {
+      "path": "vendor/webots/projects/default/worlds/textures/tagged_wall.jpg",
+      "sha256": "b1b8157f5e9654789048254f6887ab3a8be1ca0b22776c2397bf8b7adfa5f5ec",
+      "bytes": 22862,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f49f8da714b4a15470a2b297b7a83b8e6d9aab1b"
+    },
+    {
+      "path": "vendor/webots/projects/default/worlds/textures/wood.jpg",
+      "sha256": "3105231630d9215927d72bb66857a6bd7c7d13712b136c02b6c8b070ff37d152",
+      "bytes": 38044,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "fee41db7d92000d6d9b8b83d5dcea8017e466b65"
+    },
+    {
+      "path": "vendor/webots/projects/joints/protos/HingeJointWithBacklash.proto",
+      "sha256": "f9d467ccc84780d77d49efeca3128d298f7c4d7c0f2a8706b705d628e439dccf",
+      "bytes": 3558,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f0727bd7817924194f0d9b3a26810e1f801a039b"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/Door.proto",
+      "sha256": "a34213363d79163d671c8e5cfcdc614d01034fc27c359f0e6e61e87fbcd63f68",
+      "bytes": 8659,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "24f56906d48f46837536e1f019664a4a51446ae5"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/DoorLever.proto",
+      "sha256": "437ba05a837c83cb29175997d20aa724ede54a51f0a108211c4c11c8d218087f",
+      "bytes": 6445,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f5a672130a4e8ae91fc553af4bbd277eb6ffc840"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/GenericDoorAppearance.proto",
+      "sha256": "1b4f51197be422793dd2e32644894df34c3a77b419d1cb6d89195bc8b50462cd",
+      "bytes": 637,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "42b0c7dd45f642edcc67486b5b197a1da594769d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/Radiator.proto",
+      "sha256": "e373a6bc82e616cae1006e2d8779024a73975f4ae8bfc16f69ecdc5a01c45b40",
+      "bytes": 752501,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "686ec0c91e37f79220d74f2b05e760aceb7f9afa"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/Wall.proto",
+      "sha256": "9ddd5d7750e70805935a640ee5ab193721bb3f0e98e7005b4c2abf62b1adfa93",
+      "bytes": 1606,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c790b2bcbc74ecb334b6813ee208b92ba6d66558"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/WallPlug.proto",
+      "sha256": "6b6524ffd3150bdf9e8c72469aa35be71868100cee66dffc73854a0057157374",
+      "bytes": 132913,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9df97d8c880f49893983e8f5776280b308a495a2"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/Window.proto",
+      "sha256": "abd566278859b04b574af4abd2d9961dc877516308243a474e7f725eb936e6fc",
+      "bytes": 7884,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1379938bc086dfe9cf084eca27edcbeda851be19"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/textures/door_base_color.jpg",
+      "sha256": "5f77bc27250fefd8411ff6a2c5b834a50757bc85064b65550046ba80e4b65259",
+      "bytes": 112383,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c826b7d3e990208fdc1af23a7dc35a7e6717f986"
+    },
+    {
+      "path": "vendor/webots/projects/objects/apartment_structure/protos/textures/door_normal.jpg",
+      "sha256": "3eaaca8907384d8457801eb9c6fc18bb463afab76cc61bbd2825c7170ecf1acc",
+      "bytes": 138168,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0e4360d0fc06802911e20841aaf137c502b59391"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bathroom/protos/BathroomSink.proto",
+      "sha256": "306201a0e60c29c094f40fd3e165600d34638de665d87846a31d4cc330421101",
+      "bytes": 706269,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f9a392d8b846a5416fde875e23f3f3c381ace6a1"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bathroom/protos/Bathtube.proto",
+      "sha256": "9ba395c7dd138ed9b6fca244e17b89769f257369918ec4cdfe45630112d3f899",
+      "bytes": 613552,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c996894323989a3d2412f22a01cb794fae7bb45e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bathroom/protos/Toilet.proto",
+      "sha256": "6f3f87a1aec8555470d79c57daa6ccdf7e44a571022b1a1c83518b52fc93f689",
+      "bytes": 914836,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9cd6367a5242388a0ff9dda0318752f011093bca"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bathroom/protos/textures/toilet_scratches_roughness.jpg",
+      "sha256": "5ad1fc1469eb071d30c195b22169c098b716444ac8f501c385792dca1a3b2e31",
+      "bytes": 237339,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6d024a2801ed9114834fb9893e0e40dc93c58819"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bedroom/protos/Bed/meshes/back_pillows.obj",
+      "sha256": "20c8e8502422c06dcc4783e22b636521732e8d07035f7f5e92f9c65273b8ef9c",
+      "bytes": 150751,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "df8c7e84b203b6dc32aeb06f100e021708a09eea"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bedroom/protos/Bed/meshes/blanket.obj",
+      "sha256": "572065ebc1729bebe5355d4f9716aa823316d42847719503e7362ed345cb5d06",
+      "bytes": 259246,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c4a28e657fee9a3972b36cff94e23da5ffce35a7"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bedroom/protos/Bed/meshes/frame.obj",
+      "sha256": "06a10c56e8c39c67a93dc2baea7ef0989f8c997d90b33fa247a5355786e5631c",
+      "bytes": 271167,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b5678619fa5f4d7ef69580e931a728b4ba0e8fd4"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bedroom/protos/Bed/meshes/front_pillows.obj",
+      "sha256": "fad6f621a9a9da9a804e4daa5bda7b9bc8bc8727ec8afc91ce24c7486d27dad0",
+      "bytes": 164300,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "082a4e0b5a6010654c1f261cea9dd394ef0011ac"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bedroom/protos/Bed/meshes/mattress.obj",
+      "sha256": "f83a353e3ff87fdde95fa83709050cc6703f03cacce0eec225273f1a92b81415",
+      "bytes": 14069,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b3c586ad70d0e8694a30e8a6a2bdc538908dcda0"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bedroom/protos/Bed/meshes/screws.obj",
+      "sha256": "a13f4e57f9399f6cf3ea979815b6a0fb9c173c9fb463dcf4598469f1b10468be",
+      "bytes": 109036,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "fe1c7b27c96cc555591e748289368763f02eb76c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bedroom/protos/Bed/textures/duvet.jpg",
+      "sha256": "1875a882ff83bc5c8a99754d1506d65798deadbfa49ea45695b11e637de9e3c9",
+      "bytes": 632,
+      "origin": "generated-neutral-texture",
+      "upstream_git_sha": "5e0611b515ad6edcee34dd60c2fc33ed68ab5dc0"
+    },
+    {
+      "path": "vendor/webots/projects/objects/bedroom/protos/Bed.proto",
+      "sha256": "df6f0e17b7b1b20f74faa3bdcd7858f191ba6616161d94bf43fdbec358a213fd",
+      "bytes": 3068,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "747ebfcf0d10319fb3f13779e456cf3f3711ee64"
+    },
+    {
+      "path": "vendor/webots/projects/objects/cabinet/protos/Cabinet.proto",
+      "sha256": "5576d6b2ca85e7f62b152658b35c57e0a24eb000b20bb42c2c9c75125d7be3d6",
+      "bytes": 11086,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7c3ae9bdd171c938c1513dbe25fd89107589c6d6"
+    },
+    {
+      "path": "vendor/webots/projects/objects/cabinet/protos/CabinetDoor.proto",
+      "sha256": "616c24058bf4b8974c67ac3dbff30130500a8588a89b886227eff8db051f4f64",
+      "bytes": 3148,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "aff97eae4b795b454f924696de730611d484f50a"
+    },
+    {
+      "path": "vendor/webots/projects/objects/cabinet/protos/CabinetDrawer.proto",
+      "sha256": "738ae2c32a2fc31882b6f42d33130f1caca76bdd085f29304d1ebe0b291dfef0",
+      "bytes": 4471,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "65e910e893d6ec98dd6afdd152297894c8c4ca00"
+    },
+    {
+      "path": "vendor/webots/projects/objects/cabinet/protos/CabinetHandle.proto",
+      "sha256": "f8712f42552c95e347349e67b05f22b7b40ff51ccbbe03d71bbac4a55a1634a4",
+      "bytes": 3276,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "40ceb1ffcf524c41747e7763b0cdee562620a3ee"
+    },
+    {
+      "path": "vendor/webots/projects/objects/chairs/protos/Chair.proto",
+      "sha256": "d4b13620684715eb64b37f5a1f30a53600945ce260b7b615a8940234e54e72ca",
+      "bytes": 32075,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "20920cc27df7c821a2f81206a57fd1606ce68008"
+    },
+    {
+      "path": "vendor/webots/projects/objects/chairs/protos/OfficeChair.proto",
+      "sha256": "dfc039c254833bafdf7b9db8f8c00a98ec01991191fd05342fc9e5c21f51e3c3",
+      "bytes": 427045,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f47803bac8138719351261eb2e99e8260d86a57c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/chairs/protos/WoodenChair.proto",
+      "sha256": "5ac879645312affe75cb54e0c18d8817ea4ab032535cc98c3c84733ad18ac8e4",
+      "bytes": 12292,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "81f212fdbd4129b64abab6ae00fd861d4fe70f5a"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/ComputerMouse.proto",
+      "sha256": "b0c77ad9d9c1a3e0fa89cfe50a5aa3e2ff820b539c3f8b6eda15e99f626031fc",
+      "bytes": 39647,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0a3d415a8ba109be208ed538c1d1288e1db13ac1"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/DesktopComputer.proto",
+      "sha256": "26dcf42b0b2a7f7140389272c08af20bfa13a553e7582a2d3c4cf7a1bd03aa8b",
+      "bytes": 233851,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "34214c1761b829841540906eafa05b672d766033"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/Keyboard.proto",
+      "sha256": "1493f110db65cc07afd2f036a1de61a8b83d557a5afac4cdc184ccc5f1a362c9",
+      "bytes": 256853,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "fa5c88fe3e97ade6566c2a21a790fd0f6a1fa065"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/Laptop.proto",
+      "sha256": "f2bed59d2add2666f6927a3fd9b41ef7350dc4d45b6fbffdba32833cc85b58db",
+      "bytes": 8780,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "5c199e11f015cfb8692b589aa02fe4f4810c87df"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/Monitor.proto",
+      "sha256": "6130a1b9f0d9956bfe3d5b8c1036b2d0ee20b8632679529e9ad67011ff889ff5",
+      "bytes": 193810,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6ad7d1e2b7dd9cbb15a9f683b099e88ad5a21d11"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/computer_base_color.jpg",
+      "sha256": "e729629a91cce77b3f17ffc369ad508c6cf0be75dffa78d5d5af6e3ee975bc82",
+      "bytes": 497882,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "38d234c5b1c4415a6fa0d17fb4f8ae62647190af"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/computer_metalness.jpg",
+      "sha256": "2e0eaad1e606650143af161498ebde17ebc81eecbd4d3f040e73e285be51342e",
+      "bytes": 58012,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1f7a9c1aa732fae7b112eba8e5dcca925758e8bc"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/keyboard.jpg",
+      "sha256": "2738bdfdd87936fee1d99d20ee51537d2dc392935e16c66a4bb9dad8ddf3926b",
+      "bytes": 188641,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6ff73ad3b5003077f26a7caed7ff40a91ca9399a"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/laptop_keyboard_base_color.jpg",
+      "sha256": "69b6c66142ac246843cc0b92cbc1bdeade3cee70ca351d3dd3c99144d5896ec0",
+      "bytes": 34264,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0315144274e962106e1eaa8f5a13a6a440580913"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/laptop_keyboard_normal.jpg",
+      "sha256": "54b2bd4d592900c35aba316aa1a24a6353c06cc2694df1fd52f7e4574b7f928c",
+      "bytes": 135914,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "5aa1c92fd91da148528a2b2b1fd4ebc68b7b58d7"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/laptop_keyboard_occlusion.jpg",
+      "sha256": "b16ed6aba6f2b619d16e72c971ba7cdd4ba643060f826011b48e986cac694b4d",
+      "bytes": 73267,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "fb2c2154be31216913a26d303b7edbe13d388255"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/laptop_screen_base_color.jpg",
+      "sha256": "f5477d2ac9930db595c8b648925f19feee87036729582547b515a02ad81d03d5",
+      "bytes": 5200,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b3701c50c6ae57fb281d845dbfad75cab074d3fe"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/laptop_screen_normal.jpg",
+      "sha256": "b4286cf3e3f0d1909c71dc57ee54f96f299cdc0d73b5d113a48b8cff833552b4",
+      "bytes": 56291,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7b16436ad1559d56aa975c0d7aa1da322576c6ec"
+    },
+    {
+      "path": "vendor/webots/projects/objects/computers/protos/textures/laptop_screen_roughness.jpg",
+      "sha256": "7c49699a989fbdf9c03dc9f4a64203966c7581ecdcc67f368e79b9bbcd3dec2b",
+      "bytes": 67602,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c0a1958b456ac0caa1e174e31f13e8d9aeb76319"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/BeerBottle.proto",
+      "sha256": "5a23af80118f526b32cf54d4b6bba38541b732f29829ec5cc12ebd13a1455d55",
+      "bytes": 45110,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a68f7f3418ad8a5042424fe71505b30643bac49a"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/Can.proto",
+      "sha256": "d7dfa3fa8665520f4d00bc9044233b95b57218db6c7789d21dd1a194a1fe7593",
+      "bytes": 39238,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "2d2e23899101ecc82d4e1f0b12bfc6dbc24f1eee"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/WaterBottle.proto",
+      "sha256": "9841be0465cd5e4bafbd4bf9c563805879d16f109ffefb4ebd55811f96d06af0",
+      "bytes": 72524,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0080aab347ee442f7b5837bc4fddac2d7db8c4e4"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/textures/can_base_color.jpg",
+      "sha256": "e5afadc308ba44777c8b92fcfcf7959267455eeec66c1a9c1468b586e079ca25",
+      "bytes": 45913,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c147c0afb612615d16878e3bef28eabbd9c7442f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/textures/can_roughness.jpg",
+      "sha256": "0a90dee4956c88522cb09676119e7cef1e09c21cb2902d14895a7c0b488429ed",
+      "bytes": 7875,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "fc4166e8350afcbe7aaf42cad31c43ae2fc21df5"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/textures/evian.png",
+      "sha256": "aec3aa5f1bc0b5ceac5fb865655b90da6e54e119d6324658f2d8a7e73bbfc9ae",
+      "bytes": 78,
+      "origin": "generated-neutral-texture",
+      "upstream_git_sha": "811a1b6bc03baaf449827a7819818c685fa6f231"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/textures/heineken_base_color.png",
+      "sha256": "67686124eb5e503154aeeea1b81ad6685a2da0f8f5d645fa356ab404ef5e532c",
+      "bytes": 77,
+      "origin": "generated-neutral-texture",
+      "upstream_git_sha": "cf7934463d4ea998f2ebb5eb7c09ff60a9f32fed"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/textures/heineken_metalness.jpg",
+      "sha256": "a3688df47996777cadb02145b9103d6019e6ba81f12028ca6593f724ef39b5c9",
+      "bytes": 73234,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "bc1955375d726b1cb7a1b9c7f13ca60e9252dd50"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/textures/heineken_normal.jpg",
+      "sha256": "79f44d2eb8b1959ae053e21b68d65c4979df935b575f22d2767623fa3c54bf96",
+      "bytes": 49147,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f9e0ef8e25eaebeb2d3f90b52489c691307dae12"
+    },
+    {
+      "path": "vendor/webots/projects/objects/drinks/protos/textures/heineken_roughness.jpg",
+      "sha256": "fc9561ec8673f145dcf97f3105764d5fcfb36c0764c627f6b1b640be5c19cad6",
+      "bytes": 55145,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1fc472f95506e40b3b5645a8b19e180f35d69866"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/containers/protos/CardboardBox.proto",
+      "sha256": "291d59c47b565473187e1c170b802885032d00c9b96ef930f48d00326e753cae",
+      "bytes": 8142,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0fd0fb57d7dbbbffbd20c06ad907d90dbb53e83d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/containers/protos/WoodenBox.proto",
+      "sha256": "418d0209031249a47a5b12f359d8a8e4078d9f021762fdce846f2d07f8b6687c",
+      "bytes": 3343,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "5da9034dc2cc225278c9c49d05b00fa703b2feed"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg",
+      "sha256": "e0ad80bb664477dc840eb37bb5919424902892e77ae36e6c4fc807be3f6c7ac0",
+      "bytes": 1852917,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "52e48817412e52f3b339c9a4d3e826ebd2ed124c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg",
+      "sha256": "72e0c438a895cb315be88612818183865355925cd1983db7b4a2bc413d283480",
+      "bytes": 2057274,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "51d9b6fcb3c4b6fec87907ca8b7561518f0aba2f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg",
+      "sha256": "4116961d1e8ca073815f83210bb5338fbe904f6915cf36b0d514db5ea45a59f9",
+      "bytes": 531298,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "30d2d3ba0ac547e96cb0a115e7deb8383b84b157"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg",
+      "sha256": "10b0fc3b3df937d7fae2281ed95a39e1de28fabbe8420b2c5895fae317dda215",
+      "bytes": 1930625,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f2cc70cdafac03672a5bf3e19723bc6788cba01c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/fire_extinguisher/protos/FireExtinguisher.proto",
+      "sha256": "b296d36c4cf0c0ab7cbbadb796cb8d70bd329d17be9c42ead7af19aac0153bbc",
+      "bytes": 807928,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "5630161baf525dd11547c7f0e49e3717e466f6c7"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/fire_extinguisher/protos/textures/fire_extinguisher_base_color.jpg",
+      "sha256": "980a09ae73b864d41d84638981a6c5d761038b0eb882b684b2048ae49f4f6a5d",
+      "bytes": 89675,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8061d7cc474b865f0761b4f52cc0d235860371fb"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/fire_extinguisher/protos/textures/fire_extinguisher_normal.jpg",
+      "sha256": "a715a6cf2e7615925d0c92fa48cd57fc2c0d51409fb8de1c44f951deb32b7a5c",
+      "bytes": 102616,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "867f5fb0b93348746f9e44f1cb7d7be8d2403680"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/pallet/protos/WoodenPallet.proto",
+      "sha256": "ac74bbb485f43b8c51b697a427b03e67858527eab15e4851be2ec656ab81e2ed",
+      "bytes": 5184,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b0b660c682c8f9d5b7c481dba847ccbb83603a9b"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/pallet/protos/WoodenPalletStack.proto",
+      "sha256": "9bbfff15ac8825187bbbb3c29c427d4fd009ee0887bac61a9801b422a93ee353",
+      "bytes": 4973,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "95ef64ab12a588b6eb7bcaf67881210d218aff35"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/pipes/protos/LJoint.proto",
+      "sha256": "1fda5975fa75760ce5a09cbd3ecab8e61d7fdc5646142a2f2b3235a540a524e7",
+      "bytes": 30046,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f1d4331003d0a152f6338a52546c418ee3f9d103"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/pipes/protos/PipeSection.proto",
+      "sha256": "c24a4c6637e021f442d81e3b7da54ca1811c29664788917585f4cc4a0f84a953",
+      "bytes": 1599,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "43511513677b115badd17ca6bbb33679e0f76070"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/tools/protos/Hammer.proto",
+      "sha256": "6bc462667d659122cda7c91d6b9df8961652b0e55848ac5cba18983592b71695",
+      "bytes": 60086,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "aea6cf2438bd454707149c7f25cb2787b3bb03ea"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/tools/protos/PaintBucket.proto",
+      "sha256": "0f9833dfa1fdf03ea884e9d4946246624ca627b7441b0c6b1bd502daa15853a5",
+      "bytes": 128012,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4b66469d3c746a1b536bab83ae48e213adc1b490"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/tools/protos/Screwdriver.proto",
+      "sha256": "75145f54d0e3b7ad108aa127033355fc84371406d9817f55fb1f22a94cc0c80a",
+      "bytes": 26293,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a7b43aa4fda31c33ee755207072305ad27ef0a60"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/tools/protos/Wrench.proto",
+      "sha256": "394c49193044bcefcb77e4d363e9dfc11c58d1105f0244d9c94eb47288fbe6c6",
+      "bytes": 96903,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f037e7362df296f11d799490e60b14ec8906428a"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/tools/protos/textures/paint_can.jpg",
+      "sha256": "112bde7667818d29f67638d7c9b15f44a152b542d2f795f363cb4f1db4426e81",
+      "bytes": 11655,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ef404403bfe92983982489ea530efaf23e70a98c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/tools/protos/textures/screwdriver_handle.jpg",
+      "sha256": "d3bbcc743a270bb62c35fe4d71c92be1a1d8d0d2fa36b2cb4c23b0bcd6d2a51a",
+      "bytes": 57459,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4a0491a392baae20b91305e1403c3ee2b2b759f4"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/valves/protos/LargeValve.proto",
+      "sha256": "e21bf9861b802425c1aa719c4b6fd3b23826ef260fcab0e0b89307b1c967f5dd",
+      "bytes": 79020,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d15a31d224d3131a61afff105fb8b2b71dbf8bfe"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/valves/protos/LeverValve.proto",
+      "sha256": "15cb38e4f403cef50a07120a680930506ded9d0ed7217451c38b0eb4634a71f8",
+      "bytes": 41712,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1ce7609dc80f5d54af04ea98ed127355e722fa7b"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/valves/protos/SmallValve.proto",
+      "sha256": "494ca12fee2df8978525c20699bec6a6ee2a84c351dc9372e89f96d83e16e7d3",
+      "bytes": 31489,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8b8450d847461c8d83a400bb4fa1e58aac62356c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/valves/protos/textures/valve_handle.jpg",
+      "sha256": "addad8868266bc8589d6aac9743932498955eaa556dc33e97fd98995237fa6a4",
+      "bytes": 122522,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a2253e38d9ead7aab28c3e13a132122bf8a7e17e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/factory/valves/protos/textures/valve_handle_normal.jpg",
+      "sha256": "86a7e2159228d08cd6980d9afdcd7133400fb1dc5b4d9f77ca1a07b40ec558ae",
+      "bytes": 120519,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f4680ba1266d0491a3ab25d3ed0eaf94a0470f2e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/floors/protos/Floor.proto",
+      "sha256": "964494862b55843579d7a1de35eb0955b498424c87111dfd5a37b96c35c061cb",
+      "bytes": 2967,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6d587208332a91565dcdd005948f113b9d61c935"
+    },
+    {
+      "path": "vendor/webots/projects/objects/fruits/protos/Apple.proto",
+      "sha256": "86535a2243d9ee303e57292c134d4fdf4e24f1ee9fd34d536c4da208781e3c2e",
+      "bytes": 11609,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "98ef80989cdacde5a0ac47fe7d0b68311f51fb16"
+    },
+    {
+      "path": "vendor/webots/projects/objects/fruits/protos/FruitBowl.proto",
+      "sha256": "f40723f05733853ec33416080f8b143a530b643d216b7a9385bd006bc0e521be",
+      "bytes": 12577,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9ad50f697b9ebd93b646a88fb5fce41bd1d9a46e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/fruits/protos/Orange.proto",
+      "sha256": "835acc5242d585d1f51ab581ecdd3cec1f7ee47da4b73b02d0e08705f2aa6a83",
+      "bytes": 8966,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "5f0e089a2cdcaa4ade8ea6350394a3f70a9b407b"
+    },
+    {
+      "path": "vendor/webots/projects/objects/fruits/protos/textures/apple.jpg",
+      "sha256": "3b7cfbc6154b7d47f987d7929b993321d35e842a64258d2c5461ebc994d12540",
+      "bytes": 10386,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9cb953a39a1366176cd07ea9c1dc7e3d757b6abd"
+    },
+    {
+      "path": "vendor/webots/projects/objects/fruits/protos/textures/orange_base_color.jpg",
+      "sha256": "84d768ea64b0113a3768d2fd477009f26dd39de169d35936df5e1ef64cb35c39",
+      "bytes": 28047,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b66bc96ffe8ec59d8c07e517062947fc5b992ff1"
+    },
+    {
+      "path": "vendor/webots/projects/objects/fruits/protos/textures/orange_normal.jpg",
+      "sha256": "3cb7fd4ebeb12e613f169905bd1eb3c00642809b17c367dcbaaedfaa977ed145",
+      "bytes": 222288,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "18428c46278ffdb5b35a4f20374f9df7129f4c4d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/fruits/protos/textures/orange_occlusion.jpg",
+      "sha256": "e3f2a19272b2b2a3ff9ba2a14104c54112b88e1bb7727e0cbc859f392224da09",
+      "bytes": 127657,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4715e6d00befab68f4017589ca7fc1d41353399f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/fruits/protos/textures/orange_roughness.jpg",
+      "sha256": "4c2b7527896343bd41db156d2d2dc9dc7a94ef9fff421d257102d702a21eec6e",
+      "bytes": 96636,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ab2a1f03173f3b35dbabfd7cc936887a01a5d8b0"
+    },
+    {
+      "path": "vendor/webots/projects/objects/garden/protos/Barbecue.proto",
+      "sha256": "38038fbdcf9594039278afcabab3fafe9faf0b3342052771686325841d79905e",
+      "bytes": 91490,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "539bd489d98b8a477bc30ce900943788b32e6c5d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/garden/protos/textures/barbecue_base_color.jpg",
+      "sha256": "4a23d79b5d9048442be3757ca4fba34cf005980941d4ddb5fb1bda51a419ad1b",
+      "bytes": 890329,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b39092ad06afb3c7cf40cac3d980a8795e8c8757"
+    },
+    {
+      "path": "vendor/webots/projects/objects/garden/protos/textures/barbecue_metalness.jpg",
+      "sha256": "a9b1b3c812fb3811c77e7dfbdf109339495184f2ce7760d1579aec65b5076915",
+      "bytes": 730034,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9e0f0e2c36252b227b50f57ee68bc4d0b9b8ccb6"
+    },
+    {
+      "path": "vendor/webots/projects/objects/garden/protos/textures/barbecue_normal.jpg",
+      "sha256": "2835d5ce098e50e7daef4c92558d8f13dc72e842ae9275f1db099f9c7250ef5a",
+      "bytes": 633,
+      "origin": "generated-neutral-texture",
+      "upstream_git_sha": "d5a84ab37b715261d6b224a7f3943bba01d4efe7"
+    },
+    {
+      "path": "vendor/webots/projects/objects/garden/protos/textures/barbecue_occlusion.jpg",
+      "sha256": "c0ddcbad197efb830da8afa3c09da95cacd21c4868384c19e3e80e88a8ee4d23",
+      "bytes": 355270,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "02a8d1914fbf4955fd35d9b30398e8447ed1298e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/garden/protos/textures/barbecue_roughness.jpg",
+      "sha256": "5b970a73668873a1bc380e53f7773a77f7663ed2c7718983caba1b4855868cff",
+      "bytes": 884120,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8c2bebd4a4304d084603c945ad4c7303d7369215"
+    },
+    {
+      "path": "vendor/webots/projects/objects/geometries/protos/TexturedBox.proto",
+      "sha256": "65972ff895d402037485e0ff75affea3392ae8ec0406d3eb7e272ae5f3d8ca64",
+      "bytes": 2103,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9fbbc3eab1e68b0e5f57d41eb71eae3e81d41623"
+    },
+    {
+      "path": "vendor/webots/projects/objects/geometries/protos/TexturedParallelepiped.proto",
+      "sha256": "74f0fc4863c8762fbd0ada6ed4941c0b26915ba0dfcfc02c9420d2c0a4328600",
+      "bytes": 9535,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e8e8911302615f6ca5a900931e550336aa881aaa"
+    },
+    {
+      "path": "vendor/webots/projects/objects/hospital/protos/EmergencyExitSign.proto",
+      "sha256": "cb9c6b85854eb4b6d98de1bd86da3197921b8fb954903e1e9add8d8642a1f5e6",
+      "bytes": 1569,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8785d51afc880677d2cfef7b3e76013fe838a3cc"
+    },
+    {
+      "path": "vendor/webots/projects/objects/hospital/protos/textures/fire_exit.jpg",
+      "sha256": "b56b516059146af060afa1554c999f8f64119a176d75999159544e47c5ede0cf",
+      "bytes": 56232,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f522443e47b57e30611b2c9253a2ad03e931bb19"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/BiscuitBox.proto",
+      "sha256": "1119ecb95fdb4bcb2f0d8e759bae683fb6588135d47ca043f4523dfff8e67f86",
+      "bytes": 11296,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1cf9e2d26d52bcf729997bfbc0c68aa35a5d66b6"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/CerealBox.proto",
+      "sha256": "bb3cd5feb9704fdea265542ccbff88212f4428bf6f5453fe21bc4153c3fc21bb",
+      "bytes": 3222,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "05ea640dc4d50d9c40714c3e3b75c81b568f52a0"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/HoneyJar.proto",
+      "sha256": "bceb2117914179030996557e2d473959636f8713a73435b7d149249b22d473d7",
+      "bytes": 30273,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b7fe67dcd25b6ddea3caca4244bd7e65acc96d26"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/JamJar.proto",
+      "sha256": "f401bfcc6b10ad1646fe2b7428b3d6fe6db16a9b04c7c05d81f907d18d288f84",
+      "bytes": 47873,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4cf18f1c3fbdb1038eca0f4b4166a2f73acafc41"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/textures/bee_lid.jpg",
+      "sha256": "0a138c9f2ea8f5e4b0188f1504af755817e938942f134893cca75930adb44624",
+      "bytes": 96873,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "534c0f27ac42aa30e35160b39ea87be77693924b"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/textures/biscuit_box.jpg",
+      "sha256": "61ae2c3dd356e7d266c3622a399cd5a6c45be61fe0c0bb411035e51965393884",
+      "bytes": 591609,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "bc9b5c1c7591f2b6381a39d5e0838c0b00e86554"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/textures/blue_jar_lid.jpg",
+      "sha256": "7c3b61db831340e1bfa9103977f046440d2c36d52e79e4c1015b44d98476b83c",
+      "bytes": 31787,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4c0caf765aeb9a424bd8e01e2a5b99ecd71fcf8c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/textures/cereal_box_2.jpg",
+      "sha256": "be43677d1de6891d393c97454077785ae5fb7de329a8c4d32507a5152a948c08",
+      "bytes": 633,
+      "origin": "generated-neutral-texture",
+      "upstream_git_sha": "9234c296543525df11492343b84a1be667fa317b"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/textures/jam_jar.jpg",
+      "sha256": "fcec1495a58f495833741599180b67c01847c04b666fa497ca4eb2032a242540",
+      "bytes": 35787,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "04c397ee995261d41b8b3af88904d911f5c60e85"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/breakfast/protos/textures/jam_jar_roughness.jpg",
+      "sha256": "c3dec543dc65cf0c25c1a0fee9abcc8510c23d8906f8fd95a04440727785b401",
+      "bytes": 79502,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "14f91f1a75bc88afe1c2a2cf12a7380bce290a46"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/components/protos/HotPlate.proto",
+      "sha256": "9a9b863137f89201403009f6677493d02c04eb296bc267f4aaab83e134ee0816",
+      "bytes": 3089,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4e909cd1fc425ab338379ee31e38c6420977f03d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/components/protos/Sink.proto",
+      "sha256": "8e21afd2c67461384048971b1c6ca033d9a74ebbe2a9adf3cf8e6d96ef81443e",
+      "bytes": 28732,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "42d5c7b82c467810e502232d0651a585a8d1bc50"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/components/protos/Worktop.proto",
+      "sha256": "2e0255c0979ad0c092ff0cbe7c78de5c8771926c88053450c22193c68e878e4d",
+      "bytes": 1223,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9adf5bbdc31c92e7c7021f7d9bf5f80a4f73bc4f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/components/protos/textures/components.jpg",
+      "sha256": "afda8504c3cce6d4e798b301e58c87ab5eb66544301530a786c6a34af2c0fa4e",
+      "bytes": 95089,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f53b90b37fee1804ee3b7d873c83317e717c04ca"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/components/protos/textures/components_metalness.jpg",
+      "sha256": "b4576883d3b8c570f207a9cb0b8b3f84590889d9e84a70f2aa0900107d93a5cf",
+      "bytes": 97028,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "85f61edf520ddc274bb940f6000bd0790931aa33"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/components/protos/textures/components_normal.jpg",
+      "sha256": "eb9026dc204dda805fa50e1019ddfdbeca827b76ca2415a50040c0b03871e3f2",
+      "bytes": 162194,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ded19e3fd0d34179ab63d29ff11c576705041f83"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/components/protos/textures/components_roughness.jpg",
+      "sha256": "2f9ffa293501863bc201f499b81eee82826e27d8a4cd57051bcf91c60aaee473",
+      "bytes": 116617,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ecfbb7be76954237ddebf92f9da805a49445f841"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/fridge/protos/Fridge.proto",
+      "sha256": "09f407d1fb34937fc604c46f30875cb6a75c03a36f1e3dd7e062fb747334d63a",
+      "bytes": 77771,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "54aca6c7084fd2eccebc75d4f2bb59d9b8b5e289"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/oven/protos/Oven.proto",
+      "sha256": "1021fcd27661a674f1426b4a96abc45cd9dc6364ec072a808148ebd957bc31cf",
+      "bytes": 17682,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "884d0162ffa941a13343f807b2783fb1a4c9d115"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/oven/protos/textures/oven.jpg",
+      "sha256": "63ede156196b6dccfea2f1d9f34e9b6ccbfe608b9cfd8939f8c7253249753434",
+      "bytes": 16094,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "04fffd29ae455bf27bc36010207b9f9a58128213"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/oven/protos/textures/oven_metalness.jpg",
+      "sha256": "5b85f35d1912f9f227994b09e4a3d60c28fcba50aaffbc006250c0fd1f4319aa",
+      "bytes": 3722,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "86361176cae43b0b6f203f74b20c64877f2b976f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/oven/protos/textures/oven_roughness.jpg",
+      "sha256": "6f92fc3ecd8a4a2a5162e7cd7dce7c987207dc4d8b7899cb6439ef2991acdd52",
+      "bytes": 55607,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "69c3f98e16251399e3537bc55d0965e55d672709"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/Carafe.proto",
+      "sha256": "2b0012c8038962244e72b9f1d6ce83f690d35c3b7d4c741a8957245b80521c33",
+      "bytes": 54521,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "92a77d32b76cb67847655dfaa2e5ef05aef512a1"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/Cookware.proto",
+      "sha256": "c2d6659f3448f6449417e22b53e91af789464789d4408b85ac480461904cf63a",
+      "bytes": 24543,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "410bdb917e5f70064f4d97a57f826182cf96304f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/Fork.proto",
+      "sha256": "2df16144ea6e986160a7184eb5810b62583a48f8b25608bc91c84971720873f6",
+      "bytes": 6522,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b701e5aca69e6453454f3952e5de5558d8bbb0e4"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/Glass.proto",
+      "sha256": "39f92b3704d0d5b113887576533406b09ed4cd64635d914da10e568a6443e6bd",
+      "bytes": 19128,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e8a898665a4efa745613879462719f124f2898c6"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/Knife.proto",
+      "sha256": "64d8310d62cfbacc7f2e2f8d806542fef7129fdcb4f26e5cf4f81531851f32ea",
+      "bytes": 9678,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "338aa19591d083503cc108b85634fcb44ca57340"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/Lid.proto",
+      "sha256": "531980224ec2b7d31de970a070472e8e62716b76f30c1a8072dbd77e01dd70e5",
+      "bytes": 22712,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a4a8ee75631af8aa8f806d7a9e5f6493e7a47741"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/Plate.proto",
+      "sha256": "242bc6057d8fb918ce10cbb7e7ac206b062524112d60af946a3cb64edb0212ed",
+      "bytes": 39451,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b3f0af29c1c1fa6d694dbda6bca4d3734c331613"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/Wineglass.proto",
+      "sha256": "7b73cd7e15ae7eb39df592b9399221b86613a58163c92082f4ccf6a0dbb8835f",
+      "bytes": 26306,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "161ad150cc7c48206f8b2ae9e79190f76d0fcae2"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/WoodenSpoon.proto",
+      "sha256": "19793b12e108fb4e2c6c0cbec197631de237af14f82f2a56a2de578c99448c46",
+      "bytes": 46281,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "9be7682026bc69d598c8cd2fdc655cbb04944520"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/textures/floral_plate.jpg",
+      "sha256": "6a7d7f6b1eff9c08188c7ff2a0bd813607c8171cb23c6b3fa7667e098ef5758c",
+      "bytes": 131526,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "2629f07e777f2119ef73c4e1dce62d52e9d5b8b8"
+    },
+    {
+      "path": "vendor/webots/projects/objects/kitchen/utensils/protos/textures/wooden_spoon.jpg",
+      "sha256": "6321af96dfc02e33709a225a5d6c11a7b2cb88910763870429d04e2936564e65",
+      "bytes": 629413,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "12a8f21ac54be2d9f0f91eb34a008d14aecf93b6"
+    },
+    {
+      "path": "vendor/webots/projects/objects/lights/protos/CeilingLight.proto",
+      "sha256": "5369a1ce9ff37f3aa1394998369d39c5b86f72012ad42640d7376f0243524244",
+      "bytes": 13176,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7f001db3a145c1977f3a673b7453c085c5cdab19"
+    },
+    {
+      "path": "vendor/webots/projects/objects/lights/protos/CeilingSpotLight.proto",
+      "sha256": "d549a7b99bb59d4889fe9f942f5e3a82fbcdd2df6dbd9465a4362a8def2f66c8",
+      "bytes": 2307,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "bd81d66c242c4a9eb1c68a593e742df203ba29ad"
+    },
+    {
+      "path": "vendor/webots/projects/objects/lights/protos/FloorLight.proto",
+      "sha256": "f426e86bfd9f3f9edf51cf9a7ba31de9eddfca30a35f6cfb7f8e2b195c88cbf4",
+      "bytes": 17120,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ead006da3b79e1153e8a3732add8cfe0e9a6c21d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/lights/protos/textures/light_bulb.jpg",
+      "sha256": "78839c03486fd704f950c39bdee0f6f4ee4519e004d178a8cbdf4de0b33af7f7",
+      "bytes": 21145,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0a0409f2123ac48ccec0484ac63078ce0e3b73e3"
+    },
+    {
+      "path": "vendor/webots/projects/objects/lights/protos/textures/light_support_base_color.jpg",
+      "sha256": "6886da7736587e73062fe38f4cd993901695df36c2b52668f5e7ef1c054cbf4f",
+      "bytes": 10520,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6214923f7d22f237ee14cddd63aefabd159dc0d8"
+    },
+    {
+      "path": "vendor/webots/projects/objects/lights/protos/textures/light_support_metalness.jpg",
+      "sha256": "792404c9a4b228d7599231beb946580b29ee18f65cc7059fe815ac651cd87af0",
+      "bytes": 5942,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0da700ec99153c684812f46eaaca4772afe1217c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/lights/protos/textures/light_support_roughness.jpg",
+      "sha256": "35a835972e88355c17e20d3ea229ce12f26ceaaef5e1d9d959fc7e06b39e9fc7",
+      "bytes": 7882,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "62351b8de0c7047ef51d412ef988104c1f959492"
+    },
+    {
+      "path": "vendor/webots/projects/objects/living_room_furniture/protos/Armchair.proto",
+      "sha256": "354d8adeb3da0fdf180b3507f4122743793693a2e7080062908a5514305f84a3",
+      "bytes": 57234,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c1281719b65270a4a27dc25f65ccaef963401c01"
+    },
+    {
+      "path": "vendor/webots/projects/objects/living_room_furniture/protos/Carpet.proto",
+      "sha256": "9014b63f13ad3b6d45ba31ee476277bbfc3df1914afb3db6539ad2cc34f171da",
+      "bytes": 6439,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7bf234a801a13af580cfede053430185e503676e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/living_room_furniture/protos/Sofa.proto",
+      "sha256": "bc3821a973b2c026fa2fa4d1c36535944992926be940e38af7932c2d8bfea077",
+      "bytes": 57456,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e59f07d97879f42fd3c679ecb13a1e351933afab"
+    },
+    {
+      "path": "vendor/webots/projects/objects/living_room_furniture/protos/textures/sofa.jpg",
+      "sha256": "5feb8a287a4629755a5ea7eee7c3131801b69c83ea49ad66694f84f660db3b6e",
+      "bytes": 57644,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "cb751faca8c1c9f8e16eee577cfb2ab6c881a0af"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/OilBarrel.proto",
+      "sha256": "5479a019876e6aa1fe56c25ac38b698cec9abc364594982fd44fbf822f1b4643",
+      "bytes": 3741,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c5458b0b859ab3f132c7ac7ed653c5475d15afd3"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_bottom_base_color.jpg",
+      "sha256": "897d796bf9b2d9b6094330e0e101cd246910570b23866c8003f119ae62438986",
+      "bytes": 9255,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "cb3a2c80e8abcf3947d11a7dd24c465ca17974e0"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_bottom_normal.jpg",
+      "sha256": "24480c6110dafa50e218b60ec0692522065e4a09755d8c2952d21312e24b4a5c",
+      "bytes": 110047,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c83eeaad7a5fc070cc8b3637d514c24e960a9ea8"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_bottom_occlusion.jpg",
+      "sha256": "238f272daa11f9c39fcf351a7d532a615827ce234f471e5268cb21001a0a05e6",
+      "bytes": 70402,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "44c5d86f523ff62d5983c98d697f6c5c70e79b6c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_bottom_roughness.jpg",
+      "sha256": "7567978c6bcee523f9b51ac57cddada3b0112eb1c19da75928d01d45726c786e",
+      "bytes": 104745,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1c92f450faa9bb0026b70cc597835b86aeff64db"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_side_base_color.jpg",
+      "sha256": "c2213743047811c6ffdb0cdf2e35d84b7226c5804ee964b19149032eff5d4f91",
+      "bytes": 104130,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f24e277362ca6d200fa35d306ccd35ffe6bac3c8"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_side_metalness.jpg",
+      "sha256": "7c5202ca44a6f755eb9838d5331c3ec2fe4d5f1da90124dbb4061a2ba5b89112",
+      "bytes": 64327,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ac46821cd70565cc49932abb8e4389253f6ba2fe"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_side_normal.jpg",
+      "sha256": "e69a9a62f71d0d08b5843fa8c35e07d5630939145614ac16edaa24de1fc7e9b4",
+      "bytes": 152669,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "38aebcc8570ab51a224eb35065c28a47ad47a2bf"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_side_occlusion.jpg",
+      "sha256": "2c1207426b02d0c5031bd66d578e8a3b3dbaf89b826c71927eb6efbbc2b2b07f",
+      "bytes": 88042,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "81a218bb869113f2e8f8bfcd605a6fd005cc8b1e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_side_roughness.jpg",
+      "sha256": "44c7c681455d772668a57ae6aac635e6361cb87763aff38dc395325c395509d6",
+      "bytes": 173158,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "c462d26595a931fb2fe6e602ce7beb3e412a9349"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_top_base_color.jpg",
+      "sha256": "234cdf6e66c0987094aa236bef6dda3c31d53705b9f211fe8f6c6e28e9c85700",
+      "bytes": 14787,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a01ea2f710ac451a675d76bd5d1d19af2ece00d3"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_top_metalness.jpg",
+      "sha256": "0f821a97b2a9b4bb2e124edf3aabe5dd268a201313c2df2527890f07220dbe36",
+      "bytes": 29477,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "b1ab1cde97f94bdaea9b5b292f1d316bc1467290"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_top_normal.jpg",
+      "sha256": "c1fb1f59bd054bc0a54c466de4ab08a075fa60886112f8fcc383b82113a80da1",
+      "bytes": 118002,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4f42f73b5dab3f95bc30f99c5e8be6fc5331146a"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_top_occlusion.jpg",
+      "sha256": "94f1265576d031868236002d6e10e15784a91613769f14b896e2e7eb30b840eb",
+      "bytes": 109686,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "1970bdd4b8132da4a19aaeb21284f4d14c0a5e35"
+    },
+    {
+      "path": "vendor/webots/projects/objects/obstacles/protos/textures/oil_barrel_top_roughness.jpg",
+      "sha256": "bf60407a43accacaa730568e7837250054c5f548f7c973a9eaa8fcb59057f111",
+      "bytes": 125811,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "cd242b8af5a2333ca69196b8990cb1465dc54125"
+    },
+    {
+      "path": "vendor/webots/projects/objects/paintings/protos/LandscapePainting.proto",
+      "sha256": "e198974a1b07feaae119139be3dc46937def2968c08b327e5bf08445ff566797",
+      "bytes": 11828,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "3d674fd7878bbbe1b23255fb2814ac980eab4651"
+    },
+    {
+      "path": "vendor/webots/projects/objects/paintings/protos/PortraitPainting.proto",
+      "sha256": "9e0f5cb6aa77ddebc81651f20b14e56c4a4636b37f6ddf1c23aae6ca275c216e",
+      "bytes": 7051,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "aaaf194eb25733d090832ecbe940d3ed21985152"
+    },
+    {
+      "path": "vendor/webots/projects/objects/paintings/protos/textures/canvas_normal.jpg",
+      "sha256": "cd047fa5f00d302d127acc1415340939126e912c12bff283230413e6b19e4849",
+      "bytes": 530648,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6aae860f7acc7504ac34bf18d46cc9abfc673c19"
+    },
+    {
+      "path": "vendor/webots/projects/objects/paintings/protos/textures/canvas_occlusion.jpg",
+      "sha256": "3e9c45108e0bb475af4ac3a99b7e4d37313f5b4c189b5cc9e0d7ff34fe139fcb",
+      "bytes": 181583,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e0a1651241bf00bb4b41171d84a9bfdb12faaa7f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/paintings/protos/textures/canvas_roughness.jpg",
+      "sha256": "c788308b130eafcc0cb0035f66f015f1c836fd3a1ea645497a8bb3c355f331d3",
+      "bytes": 657065,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0a6e5a8e078a858fb89a745f95b75695c6498b5b"
+    },
+    {
+      "path": "vendor/webots/projects/objects/paintings/protos/textures/landscape_painting.jpg",
+      "sha256": "c8cdb0cb3db3aa5784fc5b6ffaf12175e821d2379a48821b9bf40a2d00590600",
+      "bytes": 79167,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "fd01fe58ddd2551a289b73fa1e9d06452878839e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/paintings/protos/textures/portrait_painting.jpg",
+      "sha256": "f210b4f4b7620daca0785fdfa25ca8ac4aad92c4b7a5ce37cd668b23d2b1c580",
+      "bytes": 60488,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "862b4c0e379ef02490b1ad9c9f13b9f36d633baa"
+    },
+    {
+      "path": "vendor/webots/projects/objects/plants/protos/BunchOfSunFlowers.proto",
+      "sha256": "98f30b38b9ee4bd39b7070d140221d66ea9ecdb336bc8b113ffeaead9b1717c4",
+      "bytes": 98465,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8c2ded9b4df8d9be98eb18f071fcf854369b6170"
+    },
+    {
+      "path": "vendor/webots/projects/objects/plants/protos/textures/bunch_of_sun_flowers_flower.png",
+      "sha256": "f31f73b430d64d73b6f06ebaa3c2ea62d72c3b1b00c3c2816f0627f805f9d710",
+      "bytes": 136140,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6f27b45725d4ac99435759880416f2a636cd9de2"
+    },
+    {
+      "path": "vendor/webots/projects/objects/plants/protos/textures/bunch_of_sun_flowers_leaves.png",
+      "sha256": "2bb976b27b4e3c97d12cae5298ac007519ef486551f99d4e073a77d8275972cb",
+      "bytes": 291638,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "948fc4362fa39d20843c7ac72982381504c70070"
+    },
+    {
+      "path": "vendor/webots/projects/objects/plants/protos/textures/bunch_of_sun_flowers_pot_and_stems_base_color.jpg",
+      "sha256": "a719d3c14ee56a7d2ce2aa92f011da622e0b013f1b249475237742f1b51c903f",
+      "bytes": 54843,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "f985d18c6e6d72e634850023de6c6313274e337f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/plants/protos/textures/bunch_of_sunflowers_pot_and_stems_normal.jpg",
+      "sha256": "f6de8808d69fa6747880214e290ac8a4f8dc8f6fda2a15b348a91ae259d8665d",
+      "bytes": 240102,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "361329fb4ae02b190a3801061de24329f435d91a"
+    },
+    {
+      "path": "vendor/webots/projects/objects/plants/protos/textures/bunch_of_sunflowers_pot_and_stems_occlusion.jpg",
+      "sha256": "5b6dcf1ae835acf4d6e336081dcf97d70cbc36e4c49248e17473bf6bd6a58cd0",
+      "bytes": 65152,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "653da51be3997c438b991ceceb345f09dedade1c"
+    },
+    {
+      "path": "vendor/webots/projects/objects/plants/protos/textures/bunch_of_sunflowers_pot_and_stems_roughness.jpg",
+      "sha256": "5aee1b749b702e169231efa318a749669a29038b0a901df3a447b4c86cdb8af6",
+      "bytes": 196142,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "70900d0509aa601cd34be71e871b456e0d648fc4"
+    },
+    {
+      "path": "vendor/webots/projects/objects/school_furniture/protos/Book.proto",
+      "sha256": "91c9f280c493e63ef581e0ab7438a5d1f8371b7ed5516ae008e8c56ec2069375",
+      "bytes": 8917,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "cce33c060d7aef10d4ec3f0f2d3bf5a05b492060"
+    },
+    {
+      "path": "vendor/webots/projects/objects/school_furniture/protos/Clock.proto",
+      "sha256": "96d7b87f9c2953d86660fb760707280fbaf12014d79b99d963410ecd2e8ba6d2",
+      "bytes": 58475,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "bd59f550b8e42bebb6bab31f60d66ec0e50ccbf6"
+    },
+    {
+      "path": "vendor/webots/projects/objects/school_furniture/protos/textures/book.jpg",
+      "sha256": "4a85234e9fe6af2ced2146460dcc1c6ebe0b02c4bf199deaf5894acd2e43b6fc",
+      "bytes": 36326,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "67240b199f089c51e898962fc6147e41e6097864"
+    },
+    {
+      "path": "vendor/webots/projects/objects/school_furniture/protos/textures/clock_face.jpg",
+      "sha256": "059cf03d9554e6f5f372923ac73875b522ff45e9da5839c07dea4d5daea26936",
+      "bytes": 25395,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7479232bc2e7b1d46ea677949a074a13680983d2"
+    },
+    {
+      "path": "vendor/webots/projects/objects/solids/protos/SolidBox.proto",
+      "sha256": "0753b9dee8cbc9b0824ed03424bdbee9b569bf8fbfb859e49d98f5e23bdacb17",
+      "bytes": 6935,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "60d5eeaec1726787d8def23e9d98376f3557ff0e"
+    },
+    {
+      "path": "vendor/webots/projects/objects/solids/protos/SolidPipe.proto",
+      "sha256": "7e87ef061760f38d3051832c6d8f03bab5f2213b11be7825a7e2f1dbfcfb3e9d",
+      "bytes": 10044,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4abe522cfef9161c0261f00e12ca2d9307ffec71"
+    },
+    {
+      "path": "vendor/webots/projects/objects/stairs/protos/StraightStairs.proto",
+      "sha256": "67be1d0fece8712a48a0402bbd65a67daea219023cb33c04b32099c8a1969302",
+      "bytes": 9150,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "941ee62a5375661adc44ff44934e4648384723ed"
+    },
+    {
+      "path": "vendor/webots/projects/objects/stairs/protos/StraightStairsRail.proto",
+      "sha256": "d0669701cf021d1245086f9c01c039a8fe17e750c761669036af8d7cd303cc93",
+      "bytes": 6259,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "369b2055d377b7639ff20d6f6cf0b5cc11a9041d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/tables/protos/Desk.proto",
+      "sha256": "429d9eb588544a26c3cb914dbdaeb925d95203e7af81b464fdc62d190e96bc11",
+      "bytes": 52436,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e36b9a9930f8ce9cb04190ceef4716a5604413b7"
+    },
+    {
+      "path": "vendor/webots/projects/objects/tables/protos/RoundTable.proto",
+      "sha256": "598c437ca33f873bcb12c9f0bad3473313d26371444d6e01e2a72a5f37a8dfb5",
+      "bytes": 19013,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "16f2463a791a9351a01d2a5211d2353e30c5bfa5"
+    },
+    {
+      "path": "vendor/webots/projects/objects/tables/protos/Table.proto",
+      "sha256": "37a2446ff7ad8a4d61646f3e582dd64da2112c083e219337d5af62f9d0febc16",
+      "bytes": 4283,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "2b5e03635cda46162d687b52a88054d09c74eaf2"
+    },
+    {
+      "path": "vendor/webots/projects/objects/tables/protos/textures/desk.jpg",
+      "sha256": "b0c9ba5cfa9020c9a2ecdbb03c4c984f866f352fd13907f93a2da4c2690207e7",
+      "bytes": 431940,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "062883420fadfe52a0574c5bfa7f9b26b92696e6"
+    },
+    {
+      "path": "vendor/webots/projects/objects/tables/protos/textures/desk_metalness.jpg",
+      "sha256": "e8a48c0528ec2f34d5238189b41ac845fd4d60800c18d74b4f4db7bce17404c8",
+      "bytes": 3773,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "4f59964e165b11a70ac9c8e41230b2e7366a265f"
+    },
+    {
+      "path": "vendor/webots/projects/objects/tables/protos/textures/desk_normal.jpg",
+      "sha256": "5f626bf69d0e6f42f9e3c15e392d3c1d8adac64312c3336ba944b81ebe3dfd66",
+      "bytes": 75501,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "fed0b432c72b161e8e1da2799a048c4569518601"
+    },
+    {
+      "path": "vendor/webots/projects/objects/tables/protos/textures/desk_roughness.jpg",
+      "sha256": "cdf6f7047011e5700f8f4659f3b453f317714b43978cb93e985f4ec288735659",
+      "bytes": 97023,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "dce4a23820fc6c14f2accc1ff78f8bec039ce032"
+    },
+    {
+      "path": "vendor/webots/projects/objects/television/protos/Television.proto",
+      "sha256": "e1b7e2be73497905bd7a29c386b6f0b6306c0ab5d8ab77ae36a027f72a26be3a",
+      "bytes": 8853,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a6726bfbe905b24378f96ff7ffa462d7e5e81f21"
+    },
+    {
+      "path": "vendor/webots/projects/objects/television/protos/textures/television.jpg",
+      "sha256": "61f4b0c23b06f9cdc8d314fd2dae918e2077df1edd247a185055a0146ee740bb",
+      "bytes": 11091,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ef36b120044245ac74a87f5878cd0773dba25228"
+    },
+    {
+      "path": "vendor/webots/projects/objects/television/protos/textures/television_screen.jpg",
+      "sha256": "78c6f1cec996cfe0a99f3ace618ef09b77b934be1f64ae3d3a40f50810bccbda",
+      "bytes": 631,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "143a7acdf1a4c1e6c385c2222b1eb7998df74bbc"
+    },
+    {
+      "path": "vendor/webots/projects/objects/toys/protos/PaperBoat/meshes/geom.obj",
+      "sha256": "3dbc84afcf6ffd4e52c58d38df2e2a892b88333d1abcf2e698de97d0d4fb74e7",
+      "bytes": 3833,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "00c4a1c604f99518017c482b04f9bc9909ed4e4d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/toys/protos/PaperBoat/textures/newspaper.jpg",
+      "sha256": "61a95105f2783919a70175ccd70663d0e31140d6d3e8845b8c907dee70d2d3cc",
+      "bytes": 128229,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "39dd74eae2379a5962f69a09ea1425f6e5692c56"
+    },
+    {
+      "path": "vendor/webots/projects/objects/toys/protos/PaperBoat.proto",
+      "sha256": "46d5b7be3b49becd234cc74a011f79fb08117f91862619726a21efcaeb60dd03",
+      "bytes": 4026,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "6624d2e2f951d28117efee728123841d87c930c0"
+    },
+    {
+      "path": "vendor/webots/projects/objects/toys/protos/RubberDuck/meshes/beak.obj",
+      "sha256": "902d1a5b6fe51c5802c8f86d2b53b542a2c31dbeacd9af9d9a6c0ef41fa4b374",
+      "bytes": 168247,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "06c5a10b60d9a6e11f30362ac170c8313d59cad1"
+    },
+    {
+      "path": "vendor/webots/projects/objects/toys/protos/RubberDuck/meshes/body.obj",
+      "sha256": "ff96e8a7ec8ede24492af9d072e8e5da57a0bb4423e2b66f93c6bf4520985ae3",
+      "bytes": 485701,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "67f08130d3f6016750058c37ff6fd8d70ba25278"
+    },
+    {
+      "path": "vendor/webots/projects/objects/toys/protos/RubberDuck/meshes/eye.obj",
+      "sha256": "dc1488fa676402054d7fff18daa15709579fbafad8cf179a21d75b803c1c9d5c",
+      "bytes": 9636,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0eaf0e5a604eb1f27be16cbcbc0dd5862b6c2fb3"
+    },
+    {
+      "path": "vendor/webots/projects/objects/toys/protos/RubberDuck/textures/eye.jpg",
+      "sha256": "0033a61dceb6d3bebeca6e5ef108889bc05ec051289b81f91639a14049edc9e9",
+      "bytes": 5747,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "339247e2e8aef12354d316f6f1ee21ff425e958a"
+    },
+    {
+      "path": "vendor/webots/projects/objects/toys/protos/RubberDuck.proto",
+      "sha256": "5e75e361bf323b89902b181443014294d2162c6265e3c2a9372d82512735a8dd",
+      "bytes": 5604,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "3b3ae47c4d330df5a19ee42dddd8b48057ceb8fc"
+    },
+    {
+      "path": "vendor/webots/projects/objects/trees/protos/Cypress.proto",
+      "sha256": "e9faf91901fd7ba453a73594aa1921de248b32a25aa57e4afb204d42fd0b7860",
+      "bytes": 71848,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "7b21d2bb8d17ec4d4eecdaf86deb7b1ba23bb543"
+    },
+    {
+      "path": "vendor/webots/projects/objects/trees/protos/textures/cypress_leaves.png",
+      "sha256": "1d75f58372ed4bf9a9d275e9397c8af056189af8df2e7d6641f19667b0732f30",
+      "bytes": 216219,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "3a6d8c8f80ee65db00cf8b3be1b6ad9383fe1f61"
+    },
+    {
+      "path": "vendor/webots/projects/objects/trees/protos/textures/cypress_trunk.jpg",
+      "sha256": "250e6ec8526290b76af280834d145130daedd346c4e244148c6fe89cf6deda9c",
+      "bytes": 160282,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "969a3f931620b64ef0899129786c6cef22bd517d"
+    },
+    {
+      "path": "vendor/webots/projects/objects/trees/protos/textures/cypress_trunk_normal.jpg",
+      "sha256": "417352a6af0af14bde72dd7afc820db6acfbfcd3a04dda044dff299f56911d42",
+      "bytes": 181715,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "ec7102085f0ffca88781b8ea1bc48f3582e9e76d"
+    },
+    {
+      "path": "vendor/webots/projects/robots/robotis/darwin-op/protos/Darwin-op.proto",
+      "sha256": "eeffcbf22d25f1aff09f79b5b07f64212cd34c43e38ee173da0c21847dab3cfe",
+      "bytes": 213124,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "e7c698e40c1361ca8145ab843a118f06d9e0c480"
+    },
+    {
+      "path": "vendor/webots/projects/robots/sony/aibo/protos/AiboErs7.proto",
+      "sha256": "9af0ce633503d234e149e2ba6bf6ae4783298a55d02b347727793b59b48414ef",
+      "bytes": 367697,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "a2794cb301fe14de9f9a06eff76befec858fe46a"
+    },
+    {
+      "path": "vendor/webots/projects/samples/environments/indoor/worlds/textures/exhaust_hood.jpg",
+      "sha256": "8730d8fc126d3c57e8a99eaf074abe495b7b7e6cc2152f074998359dc129d6b7",
+      "bytes": 99125,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "d89921a560da42cfb0b8215e56c5cff452e89c15"
+    },
+    {
+      "path": "vendor/webots/projects/samples/environments/indoor/worlds/textures/rustic_veneer_wood_base_color.jpg",
+      "sha256": "b01dbd499719b2afff75f6fe7dd561cc669944495baf51c32409a447e6946cfb",
+      "bytes": 139662,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "8570b558c077567b94214d2e17671e09b37c33b1"
+    },
+    {
+      "path": "vendor/webots/projects/samples/environments/indoor/worlds/textures/rustic_veneer_wood_normal.jpg",
+      "sha256": "fcadb85eb8267004d0f1f0932ca68009395d87122c4aaa60b964e0ea47a32c96",
+      "bytes": 4844,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "775c5f9203e086dc2ecb3fee361f21a11362c145"
+    },
+    {
+      "path": "vendor/webots/projects/samples/environments/indoor/worlds/textures/rustic_veneer_wood_roughness.jpg",
+      "sha256": "ef190accfd4907dd1828300946616fabe39f064ab49fcd0931bde2f5f48fb9b6",
+      "bytes": 73036,
+      "origin": "webots-R2025a",
+      "upstream_git_sha": "0ea599379aaf8432f8d6fc093e635f090936e9c1"
+    },
+    {
+      "path": "worlds/SAR_large_disaster.wbt",
+      "sha256": "30fb56429fdfcb1554b6d73df0e50ee5f9c89863c461ccf2f110125294332910",
+      "bytes": 22318
+    },
+    {
+      "path": "worlds/SAR_medium_disaster.wbt",
+      "sha256": "9402452ade93b757a8b9cff19037755b8925059a0036ec3e610df4d17059a358",
+      "bytes": 51306
+    },
+    {
+      "path": "worlds/SAR_motion.wbt",
+      "sha256": "8278ad28122b95ec24d4d140f2c75d8ac14e1ce4ebca052e5544cbe68d5de011",
+      "bytes": 755,
+      "origin": "Flat SDUog keyboard and motion acceptance fixture"
+    },
+    {
+      "path": "worlds/SAR_small_disaster.wbt",
+      "sha256": "7c103b393bae97f7386be5e06386bb52c47c371de7ce6fda1865ecca9c06e719",
+      "bytes": 32676
+    },
+    {
+      "path": "worlds/SAR_small_m1.wbt",
+      "sha256": "b5da4674f8c4aba1c1cd58d604a9c062db7b1dda44b5ba759a6a1450dfa02170",
+      "bytes": 33056
+    },
+    {
+      "path": "worlds/SAR_small_m1_flat.wbt",
+      "sha256": "419f891ced3fa00c0bee26251bef603483db8a08127892f3b2143d18bd03e600",
+      "bytes": 32280
+    },
+    {
+      "path": "worlds/SAR_small_m1_shifted.wbt",
+      "sha256": "bc23e989c649d607742b5f6f7324a976cdac9734baa7edfb60aff7d8c9060691",
+      "bytes": 33054
+    },
+    {
+      "path": "worlds/SAR_small_rescue.wbt",
+      "sha256": "e84e16db8b815d1458cd7c13d44fdfc6874db118e2c8a6db9a9383becc35c585",
+      "bytes": 9722
+    },
+    {
+      "path": "worlds/SAR_small_rescue_empty.wbt",
+      "sha256": "cf09902dfd7485cb5c0e75b0a96f44a609d684e31fbc027869df11ab93e3f33e",
+      "bytes": 9779
+    },
+    {
+      "path": "worlds/SAR_small_rescue_shifted.wbt",
+      "sha256": "0e49bdd7857c59f9a2fc10eae8b4bfe11560068f13cbe150b6d911d97c53c84d",
+      "bytes": 9717
+    },
+    {
+      "path": "worlds/SAR_small_showcase.wbt",
+      "sha256": "e91538b9ebba9bcaefaacd6917c27ae9ff7b445531546a0e63343f2898e7f85a",
+      "bytes": 9569
+    },
+    {
+      "path": "worlds/SAR_small_team.wbt",
+      "sha256": "ff02d8d9a0848383f9310c21b24ef8c5d9247016b696a4c538e6eb305a172308",
+      "bytes": 10484,
+      "origin": "M2 commissioning variant of SAR_small_rescue.wbt"
+    },
+    {
+      "path": "worlds/SAR_sduog_skills.wbt",
+      "sha256": "24ac442c9caf3b9b66aa8eb38741c3216255ff074f6ece7daf0ee7b688085cde",
+      "bytes": 748,
+      "origin": "M3.2 independent SDUog motion skill fixture"
+    },
+    {
+      "path": "protos/SarRosbot.proto",
+      "sha256": "5f7be44b1145f13b78cf7bd2fc5431cb9669b785ae5f2cba42c22cd290a0150c",
+      "bytes": 21586,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/Rosbot.proto"
+    },
+    {
+      "path": "protos/rosbot_meshes/black_ports.obj",
+      "sha256": "fb029500410144ee0d7454924ba4bfa1d64ac92cf109dd99e284c8afb1bf0294",
+      "bytes": 127439,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/meshes/black_ports.obj"
+    },
+    {
+      "path": "protos/rosbot_meshes/body.obj",
+      "sha256": "997d237672646860a28ac85328b11ee8b981874fda04c0d4c30c13b4f7e59174",
+      "bytes": 735820,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/meshes/body.obj"
+    },
+    {
+      "path": "protos/rosbot_meshes/cover.obj",
+      "sha256": "1a203b40b936a69d6acc11d2393e32fd657bcac8936a0a86ffa3db70b99d80a5",
+      "bytes": 44474,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/meshes/cover.obj"
+    },
+    {
+      "path": "protos/rosbot_meshes/metallic_connections.obj",
+      "sha256": "ca0994ae2ac2beb6a20482a12f27d1d8dba347c9315fd8cf336e2e370157810a",
+      "bytes": 65187,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/meshes/metallic_connections.obj"
+    },
+    {
+      "path": "protos/rosbot_meshes/proximity_sensors.obj",
+      "sha256": "cb89beb91792644b62cc7e8ef483d170164de52c1294e96753b4079d837b8635",
+      "bytes": 110520,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/meshes/proximity_sensors.obj"
+    },
+    {
+      "path": "protos/rosbot_meshes/screw.obj",
+      "sha256": "cc85443aab215bcbcae288976dc2cffd6e01bfe910e1d954972961f545cc6f48",
+      "bytes": 481057,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/meshes/screw.obj"
+    },
+    {
+      "path": "protos/rosbot_meshes/wheel_rim.obj",
+      "sha256": "08703c25e8e6a88692ece23757817036e78a5b62c827518d292e83b8475d5689",
+      "bytes": 29200,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/meshes/wheel_rim.obj"
+    },
+    {
+      "path": "protos/rosbot_meshes/wheel_tire.obj",
+      "sha256": "ce4dc87831ac30049cc02452fcf61e678f602c6a3664993d95e1adeb3fd740db",
+      "bytes": 300670,
+      "origin": "IEEE-SMCS 2025 phase 1: protos/meshes/wheel_tire.obj"
+    }
+  ]
+}

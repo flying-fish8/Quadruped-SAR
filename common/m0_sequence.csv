@@ -1,0 +1,8 @@
+end_s,phase,vx,vy,wz
+5,stand,0,0,0
+9,forward,0.2,0,0
+12,stop_after_forward,0,0,0
+16,turn_left,0,0,0.35
+19,stop_after_left,0,0,0
+23,turn_right,0,0,-0.35
+28,stop_final,0,0,0

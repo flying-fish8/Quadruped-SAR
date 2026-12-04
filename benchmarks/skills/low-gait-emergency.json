@@ -1,0 +1,9 @@
+{
+  "case": "emergency",
+  "passed": true,
+  "errors": [],
+  "drive_s": 1.96,
+  "drift_after_stop_m": 2.5199314788494052e-05,
+  "last_state": "aborted",
+  "reason": "emergency_stop"
+}

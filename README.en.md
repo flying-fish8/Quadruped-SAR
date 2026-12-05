@@ -37,7 +37,7 @@ The repository provides simulation scenarios from single-robot motion control to
 
 ![Earthquake-damaged research station overview](docs/images/earthquake-station-overview.jpg)
 
-[Download the integrated search-and-rescue demonstration (MP4)](https://github.com/flying-fish8/Quadruped-SAR/releases/download/v1.0.0/Quadruped-SAR.mp4) (available once v1.0.0 is published).
+[Download the integrated search-and-rescue demonstration (MP4)](https://github.com/flying-fish8/Quadruped-SAR/releases/download/v1.0.0/Quadruped-SAR.mp4) 
 
 ## Main features
 

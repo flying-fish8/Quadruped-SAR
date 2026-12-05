@@ -29,7 +29,11 @@ The repository provides simulation scenarios from single-robot motion control to
 
 *Search and rescue at the research station*
 
+![Research station overview](docs/images/research-station-overview.jpg)
+
 *Search and rescue at the earthquake-damaged research station*
+
+![Earthquake-damaged research station overview](docs/images/earthquake-station-overview.jpg)
 
 ## Main features
 
@@ -96,6 +100,8 @@ The system combines layered control with distributed coordination. Each robot ru
 
 Team coordination and the optional language-model command interface build on the robots' onboard autonomy, linking low-level motion to high-level task decisions.
 
+![Distributed architecture for heterogeneous robot search and rescue](docs/images/system-architecture-en.png)
+
 ### System components
 
 | Component | Responsibilities |
@@ -161,6 +167,8 @@ Along with distance, the planner accounts for the robot's footprint, obstacle in
 
 While following a path, the local controller adapts to current lidar readings, body pose, and teammate positions. It can slow down, stop, turn, or replan near obstacles and in narrow passages. When stuck near a wall or an entrance, a local search and motion recovery mechanism seeks observed free space where the robot can safely move and turn.
 
+![Live Webots navigation and onboard sensor views](docs/images/live-navigation.webp)
+
 ### 4. Frontier exploration and visual target confirmation
 
 #### Frontier exploration
@@ -216,6 +224,8 @@ A robot that cannot continue because of a blocked route, motion fault, or anothe
 
 The quadruped supplements its normal gait with specialized policies such as low-clearance walking and active stepping.
 
+![Reinforcement learning and Sim2Sim deployment for specialized locomotion](docs/images/rl-pipeline-en.png)
+
 #### MuJoCo training environment
 
 The MuJoCo model reproduces the simulated SDUog structure and dynamics from Webots, including rigid-body masses and inertias, joints, collision geometry, and actuators. The two simulators use the same joint order and action mapping. The training environments cover low-body locomotion, low passages, and difficult terrain.
@@ -262,6 +272,8 @@ When a skill finishes, the controller initializes the normal gait's observation 
 
 The command module uses language-model tool calls to turn natural-language requests into structured tasks.
 
+![Language-model task command and safety checks](docs/images/ai-command-flow-en.png)
+
 1. The user enters a request in the browser console.
 2. The model calls state and event tools to learn about the current map, robots, and tasks.
 3. A task proposal is generated from the request, with candidate robots evaluated for reachability and task cost.
@@ -272,6 +284,10 @@ The command module uses language-model tool calls to turn natural-language reque
 The interface supports navigation assignments, search at a specified location, area search priorities, cancellation, resumption of autonomous rescue, and a set of approved motion skills. The model interprets requests, reads task information, and proposes assignments. The robots handle planning, avoidance, and motion control.
 
 Users can choose the default Mock backend or configure an OpenAI-compatible model service with tool calling.
+
+![Task proposal in the live API command dashboard](docs/images/ai-command.webp)
+
+*In the live command dashboard, an API-generated task proposal awaits operator approval.*
 
 ### 9. Live visualization and independent physical evaluation
 

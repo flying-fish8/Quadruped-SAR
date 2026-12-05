@@ -37,7 +37,7 @@ Quadruped-SAR 是一个基于 Webots 的异构多机器人自主搜救仿真项�
 
 ![地震研究站全景](docs/images/earthquake-station-overview.jpg)
 
-[下载综合搜救演示视频（MP4）](https://github.com/flying-fish8/Quadruped-SAR/releases/download/v1.0.0/Quadruped-SAR.mp4)（v1.0.0 正式发布后可下载）
+[下载综合搜救演示视频（MP4）](https://github.com/flying-fish8/Quadruped-SAR/releases/download/v1.0.0/Quadruped-SAR.mp4)
 
 ## 主要功能
 

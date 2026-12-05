@@ -1,6 +1,8 @@
-# Quadruped-SAR | 巡天探地 2.0
+# Quadruped-SAR
 
 [简体中文](README.md)
+
+**First release · v1.0.0**
 
 Quadruped-SAR is a Webots simulation project for autonomous search and rescue with heterogeneous robots. It began as a project for the *Intelligent Robotics Technology Practice I* course taken by the 2023 cohort of Robotics Engineering students at Shandong University. It explores how quadrupeds can perceive, move, and work with other robots in complex disaster environments.
 
@@ -34,6 +36,8 @@ The repository provides simulation scenarios from single-robot motion control to
 *Search and rescue at the earthquake-damaged research station*
 
 ![Earthquake-damaged research station overview](docs/images/earthquake-station-overview.jpg)
+
+[Download the integrated search-and-rescue demonstration (MP4)](https://github.com/flying-fish8/Quadruped-SAR/releases/download/v1.0.0/Quadruped-SAR.mp4) (available once v1.0.0 is published).
 
 ## Main features
 

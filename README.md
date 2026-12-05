@@ -1,6 +1,8 @@
-# Quadruped-SAR | 巡天探地 2.0
+# Quadruped-SAR
 
 [English](README.en.md)
+
+**首个正式发行版本 · v1.0.0**
 
 Quadruped-SAR 是一个基于 Webots 的异构多机器人自主搜救仿真项目，源于山东大学2023级机器人工程专业《智能机器人技术实践 I》课程大作业，旨在探索四足机器人在复杂灾害环境中的自主感知、运动控制及多机器人协同作业能力。
 
@@ -34,6 +36,8 @@ Quadruped-SAR 是一个基于 Webots 的异构多机器人自主搜救仿真项�
 *地震研究站搜救场景*
 
 ![地震研究站全景](docs/images/earthquake-station-overview.jpg)
+
+[下载综合搜救演示视频（MP4）](https://github.com/flying-fish8/Quadruped-SAR/releases/download/v1.0.0/Quadruped-SAR.mp4)（v1.0.0 正式发布后可下载）
 
 ## 主要功能
 

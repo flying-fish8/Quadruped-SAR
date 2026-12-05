@@ -6,11 +6,11 @@
 
 | 资源                   | 来源与许可                                                                                                      |
 | -------------------- | ---------------------------------------------------------------------------------------------------------- |
-| SDUog 四足机器人模型及基础步态策略 | 山东大学课程教学资源，公开分发授权以资源提供方许可为准                                                                                |
+| SDUog 四足机器人模型及基础步态策略 | 山东大学课程教学资源                                                                            |
 | 灾害场景及搜救目标            | [IEEE-SMCS 2025 搜救竞赛项目](https://github.com/IEEE-SMCS/2025-ieee-smcs-competition-phase-1)，MIT License       |
 | Webots 场景模型、纹理及网格    | [Cyberbotics Webots](https://github.com/cyberbotics/webots)，遵循各资产原有许可                                      |
-| ROSbot 轮式机器人模型       | 来自 IEEE 搜救竞赛项目，沿用原有 Webots 资产许可                                                                            |
-| ONNX Runtime         | [Microsoft ONNX Runtime 1.20.1](https://github.com/microsoft/onnxruntime/releases/tag/v1.20.1)，MIT License |
+| ROSbot 轮式机器人模型       | 来自 IEEE-SMCS 2025 搜救竞赛项目，沿用原有 Webots 资产许可                                                                            |
+| ONNX Runtime         | [Microsoft ONNX Runtime 1.20.1](https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.20.1)，MIT License |
 
 ## 2. 强化学习相关软件
 
@@ -33,8 +33,6 @@
 - [IEEE 资源来源清单](ieee-upstream.json)
 - [Webots 资源来源清单](webots-assets-lock.json)
 - [项目资产清单](asset-manifest.json)
-
-第三方资源遵循其各自的许可证及版权声明。项目自有代码目前尚未声明统一许可证。
 
 感谢上述项目及课程资源提供方。
 
